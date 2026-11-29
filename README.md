@@ -1,21 +1,21 @@
 
-# CareerLens | Employee Salary Prediction & Career Analytics Dashboard
+# CareerLens — Employee Salary Prediction & Career Analytics Dashboard
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-ANN-orange)
-![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-red)
+![ANN](https://img.shields.io/badge/Deep%20Learning-ANN-orange)
+![Keras](https://img.shields.io/badge/Keras-Neural%20Network-red)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Regression-green)
 
 ## Project Overview
 
-CareerLens is an educational machine learning application designed to estimate employee salaries using Artificial Neural Networks (ANN) and provide interactive career analytics.
+CareerLens is an end-to-end educational machine learning project that predicts employee salaries using Artificial Neural Networks (ANN) and provides an interactive career analytics dashboard.
 
-The application combines historical salary data, data preprocessing, exploratory data analysis, neural network training, model evaluation, job-listing collection and an interactive Streamlit dashboard.
+The project combines historical salary datasets, data preprocessing, exploratory data analysis, neural network training, hyperparameter tuning, model evaluation, web scraping functionality and Streamlit deployment.
 
 ## Dashboard Preview
 
-![Salary Prediction Dashboard](reports/screenshots/salary-dashboard.png)
+![CareerLens Dashboard](reports/screenshots/Dashboard.png)
 
 ## Project Objectives
 
@@ -25,53 +25,59 @@ The application combines historical salary data, data preprocessing, exploratory
 - Develop an ANN regression model.
 - Evaluate and optimize model performance.
 - Build an interactive career analytics dashboard.
+- Develop a portfolio-level machine learning project.
 
 ## Key Features
 
-- Annual and monthly salary prediction in INR.
-- Adjustable USD-to-INR currency conversion.
+- Employee salary prediction using ANN.
+- Annual and monthly salary estimation in INR.
+- Adjustable USD-to-INR exchange rate.
 - Interactive career analytics dashboard.
-- Experience-level and job-role analysis.
-- Location-based salary comparison.
+- Experience-level salary analysis.
+- Job-role and location-based salary comparison.
+- Company-size and employment-type analysis.
 - Remote-work analysis.
-- Correlation heatmap.
+- Salary distribution visualization.
+- Numeric correlation heatmap.
 - CSV dataset upload and exploration.
 - Missing value and duplicate detection.
-- Web scraping module for authorized HTML job pages.
+- Authorized HTML web scraping module.
 - Model performance visualization.
-- Downloadable salary predictions.
-- Professional dark-themed interface.
+- Downloadable salary prediction results.
+- Professional dark-themed user interface.
 
 ## Dataset Information
 
-| Data Source | Records | Purpose |
+| Dataset | Records | Purpose |
 |---|---:|---|
-| Kaggle Salary Dataset | 3,755 | Historical salary data |
+| Kaggle Salary Dataset | 3,755 | Historical salary observations |
 | Prepared Dataset | 2,583 | ANN development |
-| BLS Salary Dataset | 831 | Occupational benchmarking |
+| BLS Salary Dataset | 831 | Occupational salary benchmarking |
 | Remote OK API | 100 | Job-listing analytics |
+
+The prepared dataset contains 93 different job roles.
 
 ### Data Sources
 
-- [Kaggle Data Science Salaries](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023)
+- [Kaggle Data Science Salaries 2023](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023)
 - [U.S. Bureau of Labor Statistics](https://www.bls.gov/oes/2023/may/oes_nat.htm)
 - [Remote OK API](https://remoteok.com/api)
 
-The prepared historical dataset includes 93 job roles. BLS and Remote OK data provide contextual analytics and are kept separate from individual salary training observations.
+BLS and Remote OK data are used for contextual career analytics and benchmarking rather than being treated as individual employee salary observations.
 
 ## Input Features
 
 | Feature | Description |
 |---|---|
-| Job Title | Employee job role |
+| Job Title | Employee professional role |
 | Experience Level | Entry, Mid, Senior or Executive |
 | Company Size | Small, Medium or Large |
-| Location | Company location |
+| Location | Company country |
 | Employment Type | Full-time, Part-time, Contract or Freelance |
 | Work Year | Historical salary year |
 | Remote Ratio | Percentage of remote work |
 
-Target variable: Annual salary in USD.
+**Target Variable:** Annual salary in USD.
 
 ## Machine Learning Workflow
 
@@ -79,17 +85,31 @@ Target variable: Annual salary in USD.
 flowchart TD
     A[Data Collection] --> B[Data Cleaning]
     B --> C[Exploratory Data Analysis]
-    C --> D[Train Validation Test Split]
-    D --> E[Feature Encoding and Scaling]
-    E --> F[ANN Model Training]
-    F --> G[Hyperparameter Tuning]
-    G --> H[Model Evaluation]
-    H --> I[Save Trained Model]
-    I --> J[Streamlit Application]
-    K[Job Listing Collection] --> L[Contextual Role Matching]
-    M[BLS Benchmarks] --> L
-    L --> J
+    C --> D[Feature Engineering]
+    D --> E[Train Validation Test Split]
+    E --> F[Encoding and Scaling]
+    F --> G[ANN Model Training]
+    G --> H[Hyperparameter Tuning]
+    H --> I[Model Evaluation]
+    I --> J[Save Trained Model]
+    J --> K[Streamlit Application]
+    L[Job Listing Collection] --> M[Contextual Role Matching]
+    N[BLS Salary Benchmarks] --> M
+    M --> K
 ```
+
+## Data Preprocessing
+
+The preprocessing pipeline includes:
+
+- Missing value handling.
+- Duplicate removal.
+- Data type conversion.
+- Salary validation and standardization.
+- Outlier identification.
+- Categorical feature encoding.
+- Numerical feature scaling.
+- Train, validation and test splitting.
 
 ## Exploratory Data Analysis
 
@@ -111,7 +131,7 @@ flowchart TD
 
 ### Experience Level vs Salary
 
-![Experience Level Analysis](reports/graphs/experience_level_salary.png)
+![Experience Salary Analysis](reports/graphs/experience_level_salary.png)
 
 ### Correlation Heatmap
 
@@ -119,9 +139,11 @@ flowchart TD
 
 ## ANN Architecture
 
+The salary prediction model uses a dense Artificial Neural Network designed for regression.
+
 | Parameter | Configuration |
 |---|---|
-| Model Type | Artificial Neural Network |
+| Model | Artificial Neural Network |
 | Hidden Layer | Dense layer with 32 neurons |
 | Activation Function | ReLU |
 | Output Layer | Linear |
@@ -130,17 +152,20 @@ flowchart TD
 | Batch Size | 64 |
 | Recorded Epochs | 9 |
 | Loss Function | Mean Squared Error |
-| Saved Training Backend | Keras with PyTorch |
+| Training Backend | Keras with PyTorch |
 
 ### Dataset Split
 
 | Dataset | Records |
 |---|---:|
-| Training | 1,652 |
-| Validation | 414 |
-| Testing | 517 |
+| Training Dataset | 1,652 |
+| Validation Dataset | 414 |
+| Testing Dataset | 517 |
+| Total | 2,583 |
 
-## Model Performance
+## Model Evaluation
+
+The ANN model is evaluated using standard regression performance metrics.
 
 | Evaluation Metric | ANN Result | Mean Baseline |
 |---|---:|---:|
@@ -149,91 +174,121 @@ flowchart TD
 | RMSE (USD) | 54,352.17 | 67,129.03 |
 | R² Score | 0.3395 | -0.0075 |
 
-The ANN performs better than the mean salary baseline. However, prediction errors remain substantial, and R² should not be interpreted as classification accuracy.
+The ANN performs better than the mean salary baseline. However, prediction errors remain substantial, and further optimization is required.
+
+R² is a regression evaluation metric and should not be interpreted as percentage accuracy.
 
 ### Training and Validation Loss
 
-![Training Loss](reports/graphs/training_loss.png)
-
-### Model Performance Dashboard
-
-![Model Performance](reports/screenshots/model-performance.png)
+![Training and Validation Loss](reports/graphs/training_loss.png)
 
 ## Application Screenshots
 
-### Salary Prediction
+### 1. Salary Prediction Dashboard
 
-![Salary Prediction](reports/screenshots/salary-prediction.png)
+![Salary Prediction Dashboard](reports/screenshots/Dashboard.png)
 
-### Career Analytics Dashboard
+### 2. Career Analytics and Graphs
 
-![Career Analytics](reports/screenshots/career-analytics.png)
+![Career Analytics Dashboard](reports/screenshots/graphs.png)
 
-### Interactive Correlation Heatmap
+### 3. Dataset Explorer
 
-![Interactive Heatmap](reports/screenshots/correlation-heatmap.png)
+![Dataset Explorer](reports/screenshots/data_preview.png)
 
-### Dataset Explorer
+### 4. Web Scraping Interface
 
-![Dataset Explorer](reports/screenshots/dataset-explorer.png)
+![Web Scraping Interface](reports/screenshots/web_scraping.png)
 
-### Web Scraping Interface
+The module supports structured job information extraction from authorized HTML pages. Actual HTML collection and integration results require separate verification.
 
-![Web Scraping](reports/screenshots/web-scraping.png)
+### 5. Python Source Code
 
-The web scraping interface supports extraction from authorized HTML job pages. Actual HTML collection must be demonstrated separately.
+![Python Source Code](reports/screenshots/code.png)
+
+### 6. Development Environment
+
+![Development Environment](reports/screenshots/code_environment.png)
 
 ## Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| Python | Core programming |
-| Pandas | Data processing |
-| NumPy | Numerical operations |
+| Python 3.12 | Core programming |
+| Pandas | Data manipulation |
+| NumPy | Numerical computation |
 | Scikit-learn | Preprocessing and evaluation |
 | Keras | ANN development |
 | TensorFlow / PyTorch | Deep learning backends |
 | Matplotlib | Data visualization |
-| Plotly | Interactive charts |
+| Plotly | Interactive analytics |
 | Streamlit | Web application |
 | BeautifulSoup | HTML extraction |
-| Requests | API collection |
-| Joblib | Preprocessing artifact storage |
+| Requests | Web data collection |
+| Joblib | Model preprocessing artifacts |
 | ReportLab | PDF report generation |
-| GitHub | Version control |
+| Git and GitHub | Version control |
 
 ## Installation and Setup
 
 Python 3.12 is recommended.
 
-### Step 1: Clone Repository
+### Step 1 — Clone the Repository
 
 ```powershell
 git clone https://github.com/hrushikeshvarma102-cell/CareerLens-Employee-Salary-Prediction.git
 cd CareerLens-Employee-Salary-Prediction
 ```
 
-### Step 2: Create Virtual Environment
+### Step 2 — Create Virtual Environment
 
 ```powershell
 py -3.12 -m venv .venv
 ```
 
-### Step 3: Install Dependencies
+### Step 3 — Install Dependencies
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### Step 4: Run Application
+### Step 4 — Run the Application
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Open http://localhost:8501 in your browser.
+Open the application in your browser:
 
-The packaged model and preprocessing artifacts allow prediction without retraining.
+http://localhost:8501
+
+The project includes a saved ANN model, so retraining is not required to launch the application.
+
+## Application Modules
+
+### Salary Prediction
+
+Allows users to enter professional information and estimate annual and monthly salaries.
+
+### Career Analytics Dashboard
+
+Provides interactive visualizations and salary comparisons across professional categories.
+
+### Dataset Explorer
+
+Allows users to inspect, upload, filter and download salary datasets.
+
+### Model Performance
+
+Displays regression metrics, training history, hyperparameter comparisons and model evaluation results.
+
+### Web Scraping
+
+Supports authorized HTML job-page extraction, dataset inspection and contextual career analytics.
+
+### About Project
+
+Provides information about the project objectives, methodology, model and limitations.
 
 ## Project Structure
 
@@ -245,9 +300,11 @@ CareerLens-Employee-Salary-Prediction/
 |-- requirements.txt
 |
 |-- assets/
+|
 |-- data/
 |   |-- raw/
 |   |-- processed/
+|   |-- bls_salary_benchmarks.csv
 |
 |-- models/
 |   |-- salary_ann.keras
@@ -270,23 +327,19 @@ CareerLens-Employee-Salary-Prediction/
 |   |-- report.py
 |
 |-- notebooks/
+|
 |-- reports/
 |   |-- Project_Report.pdf
+|   |-- test_results.txt
 |   |-- graphs/
 |   |-- screenshots/
-|   |-- test_results.txt
-|
-|-- tests/
+|       |-- Dashboard.png
+|       |-- graphs.png
+|       |-- data_preview.png
+|       |-- web_scraping.png
+|       |-- code.png
+|       |-- code_environment.png
 ```
-
-## Real-World Applications
-
-- HR Analytics
-- Salary Benchmarking
-- Career Planning
-- Workforce Analytics
-- Recruitment Research
-- Compensation Analysis
 
 ## Project Documentation
 
@@ -294,31 +347,40 @@ CareerLens-Employee-Salary-Prediction/
 - [Model Metadata](models/metadata.json)
 - [Hyperparameter Tuning Results](models/tuning.csv)
 - [Training History](models/history.csv)
-- [Test Results](reports/test_results.txt)
+- [Automated Test Results](reports/test_results.txt)
 
-## Limitations
+## Real-World Applications
 
-- The model uses historical salary records from 2020 to 2023.
-- INR predictions are currency conversions, not India-specific salary forecasts.
-- Individual employee skills, education and exact experience years are unavailable in the training dataset.
-- Prediction accuracy varies across job roles and locations.
-- Actual HTML scraping and related dataset integration require further demonstration.
+- HR Analytics
+- Salary Benchmarking
+- Career Planning
+- Recruitment Research
+- Workforce Analytics
+- Employee Compensation Analysis
+
+## Project Limitations
+
+- The ANN uses historical salary data from 2020 to 2023.
+- INR estimates are currency conversions, not India-specific salary forecasts.
+- Education, individual employee skills and exact experience years are unavailable in the historical training dataset.
+- Prediction performance varies across job roles and locations.
+- Actual HTML scraping results and dataset integration require further verification.
 - The existing PDF report predates the HTML scraping module.
-- This project is intended for educational use, not automated hiring or compensation decisions.
+- Salary predictions are educational estimates and are not guaranteed employment offers.
 
 ## Future Enhancements
 
 - India-specific salary prediction.
-- Real-time salary data integration.
+- Current salary dataset integration.
+- Advanced feature engineering.
 - Skill gap analysis.
-- Advanced model optimization.
 - Career recommendation system.
-- Expanded salary benchmarking.
+- Improved ANN model performance.
 - Cloud deployment.
 
 ## Academic Project
 
-Developed as an assisted educational project for the Employee Salary Prediction and Career Analytics Dashboard using ANN assignment.
+This assisted educational project was developed for the Employee Salary Prediction and Career Analytics Dashboard using Artificial Neural Networks assignment.
 
 ## Acknowledgments
 
