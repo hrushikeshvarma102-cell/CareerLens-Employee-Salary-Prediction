@@ -1,0 +1,4 @@
+layers,learning_rate,batch_size,optimizer,validation_MAE,epochs
+[32],0.003,64,adam,38726.99609375,9
+"[64, 32]",0.002,64,adam,39244.296875,11
+"[64, 32, 16]",0.001,32,rmsprop,38953.375,11

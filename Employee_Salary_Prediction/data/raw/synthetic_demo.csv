@@ -1,0 +1,1613 @@
+experience_years,skill_count,job_title,education,company_size,location,employment_type,skills,salary_usd,source
+12,3,Data Analyst,PhD,Medium,GB,Full-time,"SQL, Power BI, Cloud",84664.56,synthetic_demo
+12,2,Python Developer,PhD,Large,GB,Full-time,"Python, SQL",113394.34,synthetic_demo
+10,2,Python Developer,Master,Large,GB,Full-time,"Python, TensorFlow",87878.94,synthetic_demo
+13,2,BI Analyst,Master,Medium,US,Full-time,"Python, Git",121863.76,synthetic_demo
+12,3,Python Developer,Diploma,Small,IN,Full-time,"Python, TensorFlow, Cloud",41911.57,synthetic_demo
+11,2,BI Analyst,,Large,GB,Full-time,"Python, ML",105517.78,synthetic_demo
+2,2,ML Engineer,,Medium,IN,Full-time,"Python, ML",43335.23,synthetic_demo
+13,2,Python Developer,,Large,DE,Full-time,"Python, TensorFlow",109868.76,synthetic_demo
+3,2,Python Developer,,Small,CA,Full-time,"Python, Git",54380.63,synthetic_demo
+7,2,Data Engineer,,Medium,US,Full-time,"Python, SQL",131146.23,synthetic_demo
+9,2,BI Analyst,,Large,GB,Full-time,"SQL, Spark",91210.78,synthetic_demo
+0,2,Data Engineer,Master,Medium,DE,Full-time,"Python, ML",60933.7,synthetic_demo
+0,2,Python Developer,Diploma,Small,DE,Full-time,"Python, ML",46068.32,synthetic_demo
+10,3,BI Analyst,Master,Medium,GB,Full-time,"Python, Git, Cloud",85866.1,synthetic_demo
+11,3,Python Developer,PhD,Medium,CA,Full-time,"Python, SQL, Cloud",109563.25,synthetic_demo
+7,2,ML Engineer,Bachelor,Medium,IN,Full-time,"Python, ML",30213.1,synthetic_demo
+1,3,ML Engineer,Master,Large,IN,Full-time,"SQL, Power BI, Cloud",50013.83,synthetic_demo
+12,3,Data Scientist,Master,Large,CA,Full-time,"Python, TensorFlow, Cloud",120459.74,synthetic_demo
+7,3,Data Analyst,PhD,Small,CA,Full-time,"Python, ML, Cloud",68858.54,synthetic_demo
+12,2,Data Analyst,Master,Large,CA,Full-time,"Python, TensorFlow",98432.15,synthetic_demo
+1,3,Data Engineer,Diploma,Medium,CA,Full-time,"Python, SQL, Cloud",72325.97,synthetic_demo
+1,2,Python Developer,Bachelor,Medium,CA,Contract,"Python, ML",49868.67,synthetic_demo
+9,2,Data Engineer,Master,Small,US,Full-time,"SQL, Power BI",128005.01,synthetic_demo
+7,2,Data Scientist,PhD,Medium,GB,Full-time,"SQL, Power BI",96833.69,synthetic_demo
+5,2,BI Analyst,PhD,Medium,DE,Full-time,"Python, TensorFlow",78056.39,synthetic_demo
+2,3,Data Engineer,Master,Medium,IN,Full-time,"Python, SQL, Cloud",37035.49,synthetic_demo
+11,3,Python Developer,Diploma,Large,IN,Contract,"Python, SQL, Cloud",36316.77,synthetic_demo
+8,3,Data Analyst,PhD,Medium,IN,Contract,"Python, Git, Cloud",46444.68,synthetic_demo
+4,3,Data Engineer,PhD,Medium,DE,Contract,"Python, ML, Cloud",93286.53,synthetic_demo
+6,2,Data Scientist,Diploma,Large,US,Full-time,"SQL, Power BI",107250.89,synthetic_demo
+8,2,Data Analyst,Master,Small,US,Full-time,"Python, Git",94530.05,synthetic_demo
+11,3,Python Developer,Master,Small,US,Full-time,"SQL, Power BI, Cloud",130989.33,synthetic_demo
+2,3,BI Analyst,PhD,Small,IN,Contract,"SQL, Spark, Cloud",23598.08,synthetic_demo
+12,3,BI Analyst,Master,Large,GB,Full-time,"SQL, Spark, Cloud",113751.85,synthetic_demo
+2,2,Data Scientist,Bachelor,Large,DE,Full-time,"Python, SQL",67369.5,synthetic_demo
+3,3,ML Engineer,Diploma,Large,US,Full-time,"Python, Git, Cloud",106226.64,synthetic_demo
+4,3,BI Analyst,Bachelor,Medium,GB,Part-time,"SQL, Spark, Cloud",29739.16,synthetic_demo
+0,3,ML Engineer,PhD,Medium,US,Full-time,"SQL, Spark, Cloud",108325.83,synthetic_demo
+15,2,Data Analyst,Bachelor,Medium,US,Contract,"SQL, Power BI",120354.34,synthetic_demo
+0,3,BI Analyst,PhD,Small,IN,Full-time,"Python, Git, Cloud",24773.67,synthetic_demo
+9,2,Python Developer,Diploma,Large,CA,Full-time,"SQL, Spark",97634.89,synthetic_demo
+10,3,Data Analyst,Diploma,Large,IN,Full-time,"Python, TensorFlow, Cloud",27800.72,synthetic_demo
+13,3,BI Analyst,Diploma,Small,DE,Full-time,"Python, SQL, Cloud",102709.58,synthetic_demo
+4,3,Data Scientist,Diploma,Small,DE,Full-time,"SQL, Power BI, Cloud",71169.42,synthetic_demo
+1,3,ML Engineer,PhD,Small,CA,Full-time,"Python, SQL, Cloud",92333.31,synthetic_demo
+10,2,Data Engineer,Diploma,Medium,DE,Full-time,"Python, ML",88627.54,synthetic_demo
+0,2,Data Engineer,Master,Small,DE,Full-time,"Python, ML",69886.77,synthetic_demo
+0,2,Data Scientist,Bachelor,Medium,DE,Full-time,"SQL, Spark",65301.99,synthetic_demo
+14,2,ML Engineer,PhD,Small,DE,Contract,"SQL, Power BI",130042.2,synthetic_demo
+12,2,Data Engineer,PhD,Medium,CA,Full-time,"Python, Git",121072.5,synthetic_demo
+13,3,BI Analyst,Diploma,Medium,CA,Full-time,"Python, TensorFlow, Cloud",92557.68,synthetic_demo
+7,2,ML Engineer,Bachelor,Medium,CA,Full-time,"Python, ML",96473.8,synthetic_demo
+6,2,ML Engineer,Bachelor,Large,IN,Contract,"Python, ML",59936.69,synthetic_demo
+5,2,Python Developer,Master,Medium,DE,Full-time,"SQL, Power BI",71627.43,synthetic_demo
+10,2,Python Developer,Bachelor,Small,US,Full-time,"Python, Git",101474.79,synthetic_demo
+9,2,BI Analyst,PhD,Small,CA,Full-time,"Python, Git",89768.37,synthetic_demo
+15,2,BI Analyst,Bachelor,Large,GB,Full-time,"SQL, Spark",96410.26,synthetic_demo
+4,3,Data Analyst,PhD,Medium,US,Full-time,"Python, SQL, Cloud",97542.5,synthetic_demo
+9,2,Data Analyst,Master,Medium,CA,Full-time,"SQL, Spark",95348.68,synthetic_demo
+9,3,Data Scientist,Bachelor,Large,DE,Full-time,"Python, SQL, Cloud",106386.85,synthetic_demo
+6,2,Python Developer,Diploma,Large,IN,Full-time,"Python, Git",34845.21,synthetic_demo
+4,3,Data Engineer,Diploma,Medium,GB,Full-time,"Python, ML, Cloud",83112.59,synthetic_demo
+7,2,Data Engineer,PhD,Medium,US,Full-time,"Python, Git",125018.45,synthetic_demo
+7,2,Data Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI",96064.93,synthetic_demo
+13,2,Data Scientist,Diploma,Medium,US,Full-time,"Python, SQL",129463.04,synthetic_demo
+7,2,Data Analyst,PhD,Large,GB,Full-time,"Python, ML",86509.09,synthetic_demo
+14,2,Data Engineer,PhD,Large,GB,Part-time,"Python, SQL",65637.99,synthetic_demo
+13,2,Python Developer,Bachelor,Small,CA,Full-time,"SQL, Power BI",102029.06,synthetic_demo
+14,2,Python Developer,Diploma,Small,IN,Full-time,"Python, ML",46744.23,synthetic_demo
+14,3,Data Analyst,Master,Medium,DE,Full-time,"Python, SQL, Cloud",83095.52,synthetic_demo
+12,2,BI Analyst,Diploma,Small,IN,Full-time,"SQL, Power BI",33910.93,synthetic_demo
+12,3,Data Analyst,Diploma,Large,DE,Full-time,"SQL, Power BI, Cloud",101148.69,synthetic_demo
+10,3,Data Engineer,Bachelor,Large,GB,Full-time,"Python, SQL, Cloud",102825.87,synthetic_demo
+11,2,Data Analyst,PhD,Large,CA,Full-time,"SQL, Spark",106053.58,synthetic_demo
+14,3,Data Scientist,Master,Large,GB,Full-time,"Python, ML, Cloud",113745.98,synthetic_demo
+7,3,Data Engineer,PhD,Large,IN,Full-time,"SQL, Spark, Cloud",58130.29,synthetic_demo
+4,2,Data Engineer,Master,Medium,GB,Full-time,"Python, Git",84421.02,synthetic_demo
+8,3,ML Engineer,PhD,Medium,DE,Full-time,"Python, TensorFlow, Cloud",113361.52,synthetic_demo
+4,2,Data Analyst,PhD,Medium,CA,Full-time,"SQL, Spark",63717.05,synthetic_demo
+3,2,BI Analyst,Diploma,Medium,CA,Full-time,"Python, ML",73265.85,synthetic_demo
+3,2,Data Analyst,Bachelor,Medium,IN,Full-time,"SQL, Spark",25142.61,synthetic_demo
+5,2,Data Engineer,Bachelor,Large,IN,Full-time,"SQL, Spark",59631.39,synthetic_demo
+8,2,BI Analyst,Diploma,Large,GB,Contract,"SQL, Power BI",80986.02,synthetic_demo
+12,3,Data Scientist,Bachelor,Small,GB,Full-time,"SQL, Power BI, Cloud",105866.68,synthetic_demo
+13,3,BI Analyst,Diploma,Small,US,Full-time,"Python, ML, Cloud",118584.38,synthetic_demo
+11,2,Data Analyst,Diploma,Small,GB,Contract,"Python, Git",83392.44,synthetic_demo
+9,2,Data Scientist,PhD,Small,GB,Part-time,"Python, TensorFlow",57447.27,synthetic_demo
+4,2,ML Engineer,Diploma,Large,US,Full-time,"Python, Git",110111.19,synthetic_demo
+3,2,Python Developer,Diploma,Medium,GB,Full-time,"Python, SQL",69659.5,synthetic_demo
+8,2,BI Analyst,Bachelor,Large,DE,Full-time,"SQL, Power BI",80139.71,synthetic_demo
+1,3,Data Scientist,Diploma,Large,US,Full-time,"Python, TensorFlow, Cloud",83171.02,synthetic_demo
+14,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, ML",116086.5,synthetic_demo
+7,2,Python Developer,Bachelor,Small,IN,Contract,"Python, ML",32104.59,synthetic_demo
+10,2,ML Engineer,Diploma,Large,CA,Full-time,"Python, SQL",118181.33,synthetic_demo
+13,2,BI Analyst,Master,Medium,GB,Contract,"Python, Git",99322.41,synthetic_demo
+9,2,Data Scientist,Bachelor,Large,IN,Full-time,"Python, TensorFlow",36919.62,synthetic_demo
+6,3,Data Analyst,Diploma,Large,CA,Full-time,"SQL, Spark, Cloud",78706.3,synthetic_demo
+0,2,Data Scientist,PhD,Large,CA,Full-time,"Python, TensorFlow",83286.16,synthetic_demo
+4,2,ML Engineer,Bachelor,Large,GB,Part-time,"SQL, Spark",59661.8,synthetic_demo
+12,2,BI Analyst,PhD,Large,GB,Part-time,"Python, Git",49080.54,synthetic_demo
+1,2,Data Analyst,PhD,Large,DE,Full-time,"Python, TensorFlow",77848.93,synthetic_demo
+15,3,Data Analyst,Bachelor,Small,DE,Full-time,"Python, Git, Cloud",80785.93,synthetic_demo
+0,2,Data Scientist,PhD,Large,DE,Part-time,"Python, TensorFlow",30240.3,synthetic_demo
+6,2,Data Scientist,Bachelor,Large,CA,Full-time,"Python, SQL",98285.05,synthetic_demo
+13,3,ML Engineer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",145982.21,synthetic_demo
+11,2,Python Developer,PhD,Large,US,Full-time,"SQL, Power BI",135133.16,synthetic_demo
+3,2,BI Analyst,Bachelor,Medium,IN,Full-time,"SQL, Power BI",21152.67,synthetic_demo
+0,3,Data Engineer,Diploma,Medium,CA,Full-time,"SQL, Power BI, Cloud",46682.76,synthetic_demo
+5,2,Data Engineer,Diploma,Large,DE,Full-time,"Python, ML",82510.22,synthetic_demo
+14,2,Data Engineer,Diploma,Small,CA,Full-time,"Python, SQL",114157.57,synthetic_demo
+15,2,Data Engineer,PhD,Small,CA,Full-time,"Python, TensorFlow",113144.63,synthetic_demo
+6,2,Data Analyst,Master,Large,IN,Full-time,"Python, TensorFlow",24665.07,synthetic_demo
+3,3,ML Engineer,PhD,Small,IN,Full-time,"Python, TensorFlow, Cloud",37694.67,synthetic_demo
+15,2,BI Analyst,Diploma,Large,GB,Full-time,"SQL, Spark",86974.78,synthetic_demo
+5,2,Data Engineer,Diploma,Large,IN,Full-time,"SQL, Spark",39278.96,synthetic_demo
+4,2,Data Analyst,Diploma,Small,IN,Full-time,"Python, ML",25060.82,synthetic_demo
+8,2,Data Analyst,Master,Large,GB,Full-time,"Python, Git",91211.8,synthetic_demo
+10,3,Data Engineer,Master,Large,CA,Full-time,"SQL, Power BI, Cloud",124186.41,synthetic_demo
+1,2,Data Scientist,Master,Medium,IN,Full-time,"SQL, Power BI",39011.43,synthetic_demo
+15,3,BI Analyst,PhD,Small,IN,Full-time,"Python, SQL, Cloud",40803.75,synthetic_demo
+8,2,Data Scientist,Diploma,Small,US,Full-time,"Python, SQL",111993.39,synthetic_demo
+11,2,BI Analyst,Master,Small,DE,Full-time,"Python, ML",88450.83,synthetic_demo
+1,2,Data Scientist,Master,Large,US,Full-time,"Python, SQL",86192.18,synthetic_demo
+6,3,ML Engineer,PhD,Large,GB,Full-time,"SQL, Power BI, Cloud",91500.1,synthetic_demo
+7,2,BI Analyst,Diploma,Large,IN,Full-time,"Python, ML",24268.71,synthetic_demo
+7,3,ML Engineer,Diploma,Large,US,Full-time,"Python, SQL, Cloud",129125.15,synthetic_demo
+0,2,Data Analyst,Diploma,Small,DE,Full-time,"Python, SQL",44813.96,synthetic_demo
+9,2,Data Analyst,Bachelor,Medium,CA,Full-time,"SQL, Power BI",91404.76,synthetic_demo
+2,2,ML Engineer,Diploma,Large,DE,Full-time,"SQL, Power BI",73799.46,synthetic_demo
+9,3,BI Analyst,Diploma,Large,US,Contract,"Python, TensorFlow, Cloud",118855.01,synthetic_demo
+9,3,Data Analyst,Master,Small,GB,Full-time,"Python, TensorFlow, Cloud",79790.33,synthetic_demo
+5,2,Python Developer,Master,Small,CA,Full-time,"Python, SQL",87286.96,synthetic_demo
+5,3,Python Developer,Bachelor,Large,US,Full-time,"SQL, Spark, Cloud",89752.23,synthetic_demo
+2,3,Data Analyst,Diploma,Medium,US,Full-time,"SQL, Power BI, Cloud",76280.49,synthetic_demo
+9,2,Data Engineer,Master,Small,GB,Contract,"SQL, Power BI",91631.42,synthetic_demo
+4,2,Data Scientist,PhD,Small,GB,Full-time,"SQL, Spark",67450.34,synthetic_demo
+0,3,Data Scientist,Bachelor,Medium,US,Contract,"Python, ML, Cloud",80689.64,synthetic_demo
+8,2,Data Scientist,PhD,Medium,CA,Full-time,"Python, Git",103190.17,synthetic_demo
+15,2,Python Developer,Bachelor,Medium,DE,Full-time,"SQL, Spark",104423.08,synthetic_demo
+6,2,ML Engineer,Diploma,Small,CA,Full-time,"SQL, Power BI",90331.63,synthetic_demo
+15,2,ML Engineer,Master,Small,CA,Contract,"Python, ML",127512.26,synthetic_demo
+7,2,ML Engineer,Diploma,Large,CA,Full-time,"SQL, Power BI",112135.52,synthetic_demo
+11,2,Data Engineer,PhD,Large,DE,Full-time,"SQL, Spark",113336.86,synthetic_demo
+12,3,BI Analyst,PhD,Small,US,Full-time,"Python, ML, Cloud",140140.48,synthetic_demo
+6,3,BI Analyst,Diploma,Large,DE,Full-time,"SQL, Power BI, Cloud",101190.83,synthetic_demo
+9,2,Data Engineer,Master,Medium,US,Contract,"SQL, Spark",140086.81,synthetic_demo
+6,2,ML Engineer,Master,Medium,CA,Full-time,"Python, SQL",85515.26,synthetic_demo
+15,2,Data Analyst,PhD,Small,US,Full-time,"Python, SQL",121451.95,synthetic_demo
+3,3,ML Engineer,Diploma,Small,GB,Full-time,"SQL, Spark, Cloud",77968.91,synthetic_demo
+7,3,Data Analyst,Bachelor,Large,IN,Full-time,"SQL, Spark, Cloud",33816.45,synthetic_demo
+4,2,Data Analyst,Master,Large,IN,Contract,"SQL, Power BI",23499.46,synthetic_demo
+15,2,ML Engineer,PhD,Small,GB,Full-time,"Python, SQL",106346.4,synthetic_demo
+13,3,Python Developer,PhD,Medium,GB,Full-time,"SQL, Spark, Cloud",103664.03,synthetic_demo
+13,2,Data Analyst,Master,Medium,GB,Full-time,"Python, Git",93675.53,synthetic_demo
+12,3,Data Analyst,Bachelor,Large,US,Contract,"Python, ML, Cloud",123170.55,synthetic_demo
+1,2,Python Developer,Master,Small,US,Full-time,"SQL, Power BI",76144.66,synthetic_demo
+3,3,Data Scientist,Diploma,Large,US,Contract,"SQL, Power BI, Cloud",109281.31,synthetic_demo
+3,2,Python Developer,Master,Small,IN,Contract,"Python, SQL",25145.51,synthetic_demo
+8,2,Data Scientist,Master,Medium,GB,Full-time,"SQL, Spark",93503.71,synthetic_demo
+2,3,ML Engineer,Bachelor,Large,US,Part-time,"Python, TensorFlow, Cloud",65711.38,synthetic_demo
+3,2,BI Analyst,Bachelor,Small,DE,Full-time,"Python, SQL",63571.15,synthetic_demo
+9,3,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, TensorFlow, Cloud",59195.24,synthetic_demo
+13,2,Data Analyst,Diploma,Large,IN,Full-time,"Python, TensorFlow",30460.57,synthetic_demo
+0,2,Data Engineer,Diploma,Medium,US,Full-time,"Python, Git",79264.29,synthetic_demo
+3,3,Python Developer,Bachelor,Large,GB,Full-time,"Python, TensorFlow, Cloud",59360.07,synthetic_demo
+4,3,Data Scientist,Diploma,Small,IN,Full-time,"Python, TensorFlow, Cloud",30755.54,synthetic_demo
+6,2,ML Engineer,Bachelor,Large,CA,Full-time,"Python, ML",99787.31,synthetic_demo
+9,3,Data Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI, Cloud",107393.66,synthetic_demo
+13,2,BI Analyst,PhD,Small,DE,Contract,"Python, TensorFlow",111343.3,synthetic_demo
+8,2,ML Engineer,Diploma,Medium,US,Contract,"Python, ML",136234.46,synthetic_demo
+6,2,ML Engineer,Diploma,Medium,US,Full-time,"Python, Git",116790.03,synthetic_demo
+10,3,Data Scientist,Master,Medium,CA,Full-time,"Python, TensorFlow, Cloud",111451.68,synthetic_demo
+10,3,Data Scientist,Bachelor,Medium,CA,Full-time,"SQL, Spark, Cloud",114873.44,synthetic_demo
+12,3,Data Analyst,Diploma,Large,CA,Full-time,"Python, ML, Cloud",91516.2,synthetic_demo
+2,3,Python Developer,Master,Small,IN,Contract,"Python, Git, Cloud",34386.48,synthetic_demo
+11,2,Data Engineer,Diploma,Large,GB,Full-time,"SQL, Spark",110700.26,synthetic_demo
+15,2,Python Developer,PhD,Medium,GB,Full-time,"Python, Git",109968.86,synthetic_demo
+9,3,BI Analyst,Master,Medium,US,Contract,"SQL, Power BI, Cloud",124179.15,synthetic_demo
+7,2,Python Developer,Master,Medium,DE,Full-time,"Python, TensorFlow",85060.76,synthetic_demo
+13,2,Data Scientist,Diploma,Large,US,Full-time,"Python, Git",157161.04,synthetic_demo
+7,3,Data Engineer,PhD,Small,CA,Full-time,"SQL, Spark, Cloud",105564.81,synthetic_demo
+6,3,ML Engineer,Master,Small,CA,Contract,"Python, Git, Cloud",106149.75,synthetic_demo
+5,2,Data Analyst,Master,Large,US,Full-time,"SQL, Power BI",82583.06,synthetic_demo
+6,2,Data Analyst,Master,Large,IN,Full-time,"Python, ML",55968.69,synthetic_demo
+14,2,BI Analyst,Master,Large,CA,Full-time,"Python, SQL",113624.33,synthetic_demo
+14,3,ML Engineer,Bachelor,Medium,GB,Contract,"Python, SQL, Cloud",123708.04,synthetic_demo
+8,2,Data Engineer,Bachelor,Medium,IN,Full-time,"Python, Git",49920.34,synthetic_demo
+1,2,Data Analyst,PhD,Large,US,Full-time,"SQL, Power BI",86112.79,synthetic_demo
+0,2,Data Scientist,Master,Large,CA,Full-time,"Python, TensorFlow",72078.2,synthetic_demo
+6,2,BI Analyst,Master,Small,IN,Contract,"Python, Git",31355.2,synthetic_demo
+2,2,Data Scientist,PhD,Large,DE,Full-time,"Python, SQL",79610.98,synthetic_demo
+0,3,Data Engineer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",78338.76,synthetic_demo
+13,2,Python Developer,Master,Small,US,Contract,"Python, SQL",127321.41,synthetic_demo
+13,3,ML Engineer,Bachelor,Small,GB,Full-time,"Python, TensorFlow, Cloud",112695.82,synthetic_demo
+8,3,Data Scientist,PhD,Large,CA,Full-time,"Python, TensorFlow, Cloud",110277.63,synthetic_demo
+12,3,Data Engineer,Diploma,Small,CA,Full-time,"Python, SQL, Cloud",112738.56,synthetic_demo
+6,2,Data Analyst,PhD,Large,DE,Full-time,"Python, SQL",82644.9,synthetic_demo
+14,3,Data Scientist,Diploma,Large,DE,Full-time,"SQL, Power BI, Cloud",113333.91,synthetic_demo
+4,2,BI Analyst,Master,Large,US,Full-time,"SQL, Spark",108713.94,synthetic_demo
+0,3,ML Engineer,PhD,Small,DE,Full-time,"SQL, Spark, Cloud",74017.18,synthetic_demo
+12,3,Data Scientist,Bachelor,Large,IN,Full-time,"SQL, Spark, Cloud",53004.78,synthetic_demo
+5,3,Data Analyst,Master,Medium,CA,Full-time,"Python, Git, Cloud",60368.9,synthetic_demo
+14,2,Data Engineer,Diploma,Medium,CA,Contract,"Python, ML",126657.13,synthetic_demo
+14,3,BI Analyst,Master,Small,IN,Full-time,"Python, ML, Cloud",36967.74,synthetic_demo
+3,3,Data Analyst,Diploma,Small,GB,Full-time,"Python, ML, Cloud",47618.83,synthetic_demo
+13,2,Data Engineer,Bachelor,Small,IN,Full-time,"Python, TensorFlow",48440.09,synthetic_demo
+9,3,BI Analyst,Master,Small,DE,Contract,"SQL, Power BI, Cloud",78694.33,synthetic_demo
+1,2,Data Analyst,Master,Medium,GB,Contract,"Python, SQL",64645.27,synthetic_demo
+8,3,Python Developer,Bachelor,Large,GB,Full-time,"Python, SQL, Cloud",82044.82,synthetic_demo
+9,2,Data Analyst,Diploma,Large,DE,Part-time,"Python, ML",43284.04,synthetic_demo
+6,3,Python Developer,Diploma,Medium,GB,Full-time,"Python, SQL, Cloud",81601.04,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,GB,Full-time,"Python, TensorFlow",93831.89,synthetic_demo
+14,2,ML Engineer,Diploma,Large,CA,Full-time,"Python, TensorFlow",138958.34,synthetic_demo
+7,3,ML Engineer,Master,Medium,IN,Full-time,"SQL, Spark, Cloud",44981.69,synthetic_demo
+1,3,Data Engineer,Master,Small,GB,Full-time,"Python, Git, Cloud",67558.74,synthetic_demo
+12,2,Python Developer,PhD,Small,GB,Contract,"Python, Git",107602.36,synthetic_demo
+0,2,BI Analyst,PhD,Large,DE,Contract,"Python, TensorFlow",71418.84,synthetic_demo
+0,2,Data Engineer,Diploma,Large,DE,Full-time,"SQL, Spark",50635.08,synthetic_demo
+7,3,Data Scientist,Bachelor,Medium,GB,Full-time,"Python, SQL, Cloud",87096.13,synthetic_demo
+5,2,BI Analyst,Diploma,Medium,US,Full-time,"Python, ML",60966.42,synthetic_demo
+8,3,Data Scientist,Bachelor,Large,US,Contract,"SQL, Power BI, Cloud",124883.19,synthetic_demo
+14,2,BI Analyst,PhD,Medium,US,Contract,"Python, SQL",139819.18,synthetic_demo
+15,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, TensorFlow",116159.99,synthetic_demo
+12,2,BI Analyst,Bachelor,Large,US,Full-time,"Python, ML",119776.46,synthetic_demo
+8,2,BI Analyst,PhD,Medium,GB,Full-time,"Python, Git",84530.02,synthetic_demo
+9,3,Python Developer,Bachelor,Small,GB,Full-time,"Python, TensorFlow, Cloud",78803.53,synthetic_demo
+3,2,Data Engineer,Master,Medium,US,Contract,"Python, SQL",109401.77,synthetic_demo
+15,2,ML Engineer,Bachelor,Small,GB,Contract,"SQL, Spark",116810.14,synthetic_demo
+6,2,Data Analyst,Master,Small,IN,Part-time,"SQL, Spark",18534.5,synthetic_demo
+11,2,Data Scientist,PhD,Small,GB,Full-time,"SQL, Power BI",94340.94,synthetic_demo
+1,2,BI Analyst,Master,Small,US,Full-time,"SQL, Power BI",64643.16,synthetic_demo
+9,2,BI Analyst,PhD,Medium,CA,Full-time,"Python, TensorFlow",100520.0,synthetic_demo
+3,2,Python Developer,PhD,Small,US,Full-time,"SQL, Power BI",94276.72,synthetic_demo
+13,3,Data Engineer,Bachelor,Large,CA,Contract,"SQL, Power BI, Cloud",133214.66,synthetic_demo
+8,2,Data Scientist,Master,Medium,DE,Part-time,"SQL, Power BI",29467.56,synthetic_demo
+7,3,ML Engineer,Diploma,Medium,IN,Full-time,"Python, TensorFlow, Cloud",32572.46,synthetic_demo
+12,3,Data Engineer,PhD,Medium,US,Full-time,"SQL, Power BI, Cloud",151597.7,synthetic_demo
+3,2,BI Analyst,Master,Large,DE,Full-time,"Python, ML",60801.44,synthetic_demo
+3,3,Data Analyst,PhD,Small,IN,Full-time,"Python, SQL, Cloud",33592.36,synthetic_demo
+14,2,ML Engineer,Master,Medium,CA,Full-time,"SQL, Spark",146736.85,synthetic_demo
+13,3,Data Engineer,PhD,Large,US,Full-time,"Python, TensorFlow, Cloud",169063.92,synthetic_demo
+15,3,Data Engineer,Diploma,Medium,IN,Full-time,"Python, Git, Cloud",61084.49,synthetic_demo
+10,2,Data Scientist,Bachelor,Large,US,Full-time,"Python, TensorFlow",135963.99,synthetic_demo
+14,2,Python Developer,Diploma,Small,DE,Full-time,"Python, SQL",91172.41,synthetic_demo
+6,2,BI Analyst,Master,Large,US,Full-time,"Python, TensorFlow",105584.73,synthetic_demo
+9,2,Python Developer,Bachelor,Small,CA,Full-time,"SQL, Spark",94135.52,synthetic_demo
+14,2,ML Engineer,Master,Medium,CA,Contract,"Python, SQL",133470.99,synthetic_demo
+6,3,BI Analyst,Master,Medium,US,Full-time,"SQL, Power BI, Cloud",100058.56,synthetic_demo
+10,2,Python Developer,Diploma,Large,CA,Full-time,"Python, TensorFlow",92452.05,synthetic_demo
+11,3,Data Analyst,Master,Medium,GB,Full-time,"Python, ML, Cloud",95736.35,synthetic_demo
+10,3,ML Engineer,Bachelor,Large,IN,Full-time,"SQL, Power BI, Cloud",38917.9,synthetic_demo
+2,2,Python Developer,Master,Small,IN,Full-time,"Python, ML",29204.55,synthetic_demo
+11,3,Data Scientist,Diploma,Small,CA,Full-time,"Python, TensorFlow, Cloud",100780.93,synthetic_demo
+4,3,Data Scientist,Master,Small,CA,Full-time,"SQL, Spark, Cloud",75662.09,synthetic_demo
+12,2,Data Scientist,PhD,Large,US,Full-time,"Python, Git",146403.17,synthetic_demo
+5,3,ML Engineer,Bachelor,Small,IN,Full-time,"Python, TensorFlow, Cloud",38329.93,synthetic_demo
+5,3,Data Scientist,Bachelor,Small,IN,Full-time,"Python, SQL, Cloud",18845.27,synthetic_demo
+3,2,BI Analyst,PhD,Large,US,Full-time,"SQL, Power BI",81123.75,synthetic_demo
+15,2,Data Engineer,Master,Medium,GB,Contract,"SQL, Power BI",133064.43,synthetic_demo
+1,2,Python Developer,PhD,Small,GB,Full-time,"Python, TensorFlow",63471.13,synthetic_demo
+8,2,Python Developer,PhD,Large,DE,Full-time,"Python, SQL",82981.22,synthetic_demo
+15,2,Python Developer,PhD,Large,US,Full-time,"SQL, Power BI",149160.33,synthetic_demo
+9,3,Python Developer,PhD,Large,GB,Full-time,"Python, TensorFlow, Cloud",103238.07,synthetic_demo
+3,2,Data Scientist,PhD,Small,CA,Full-time,"SQL, Power BI",78471.03,synthetic_demo
+3,2,Python Developer,PhD,Small,IN,Full-time,"Python, Git",31429.39,synthetic_demo
+10,2,Data Scientist,Diploma,Large,GB,Full-time,"Python, ML",98796.48,synthetic_demo
+6,2,Data Analyst,Diploma,Medium,CA,Full-time,"Python, ML",62312.49,synthetic_demo
+13,2,Python Developer,Diploma,Small,CA,Full-time,"Python, SQL",94563.81,synthetic_demo
+3,2,Data Scientist,Diploma,Medium,CA,Full-time,"Python, Git",58910.69,synthetic_demo
+5,2,Data Analyst,Bachelor,Small,US,Full-time,"Python, ML",60720.24,synthetic_demo
+10,2,Data Engineer,PhD,Large,US,Full-time,"SQL, Power BI",146908.81,synthetic_demo
+3,2,Data Analyst,Diploma,Large,US,Full-time,"Python, Git",60225.89,synthetic_demo
+2,2,Data Scientist,Master,Medium,IN,Full-time,"Python, ML",29794.59,synthetic_demo
+4,2,Data Engineer,PhD,Small,US,Full-time,"Python, ML",111057.03,synthetic_demo
+3,3,BI Analyst,Master,Large,CA,Full-time,"Python, TensorFlow, Cloud",78060.46,synthetic_demo
+12,2,ML Engineer,Bachelor,Small,IN,Contract,"SQL, Power BI",63328.02,synthetic_demo
+0,2,Data Engineer,Diploma,Large,GB,Full-time,"Python, ML",66163.7,synthetic_demo
+12,2,Data Analyst,Bachelor,Large,US,Full-time,"Python, Git",112769.75,synthetic_demo
+11,3,BI Analyst,Bachelor,Large,US,Full-time,"Python, Git, Cloud",108763.15,synthetic_demo
+8,2,Data Scientist,PhD,Medium,GB,Full-time,"SQL, Spark",93915.18,synthetic_demo
+3,3,Python Developer,Diploma,Large,IN,Full-time,"Python, Git, Cloud",32892.79,synthetic_demo
+15,2,ML Engineer,Bachelor,Large,DE,Part-time,"SQL, Power BI",70458.7,synthetic_demo
+7,2,Data Engineer,Bachelor,Large,IN,Full-time,"Python, SQL",44045.65,synthetic_demo
+12,3,Data Engineer,PhD,Medium,CA,Contract,"SQL, Power BI, Cloud",128303.06,synthetic_demo
+5,3,Data Scientist,Bachelor,Medium,IN,Contract,"SQL, Spark, Cloud",26393.14,synthetic_demo
+11,3,BI Analyst,Master,Medium,CA,Full-time,"Python, TensorFlow, Cloud",93799.47,synthetic_demo
+0,2,Python Developer,Diploma,Medium,GB,Full-time,"SQL, Power BI",45558.0,synthetic_demo
+13,2,Data Engineer,Bachelor,Large,CA,Full-time,"SQL, Power BI",116291.85,synthetic_demo
+3,2,Python Developer,Diploma,Small,GB,Part-time,"Python, SQL",30560.76,synthetic_demo
+11,2,ML Engineer,Diploma,Medium,US,Full-time,"Python, TensorFlow",139399.37,synthetic_demo
+14,3,Data Analyst,Diploma,Large,US,Full-time,"Python, TensorFlow, Cloud",113198.53,synthetic_demo
+14,3,Data Scientist,PhD,Large,DE,Full-time,"Python, ML, Cloud",139018.52,synthetic_demo
+1,3,Data Scientist,Master,Small,US,Full-time,"SQL, Power BI, Cloud",81675.76,synthetic_demo
+9,2,Python Developer,Bachelor,Large,US,Contract,"SQL, Spark",116793.0,synthetic_demo
+11,3,BI Analyst,Master,Medium,CA,Full-time,"Python, TensorFlow, Cloud",91547.97,synthetic_demo
+4,3,Python Developer,Master,Small,CA,Contract,"Python, ML, Cloud",82616.26,synthetic_demo
+13,3,Data Engineer,Diploma,Small,DE,Full-time,"Python, Git, Cloud",97883.92,synthetic_demo
+14,2,Data Engineer,Bachelor,Small,DE,Full-time,"SQL, Spark",122319.55,synthetic_demo
+9,2,ML Engineer,Bachelor,Medium,DE,Full-time,"Python, SQL",97199.34,synthetic_demo
+1,3,Data Engineer,Diploma,Medium,US,Full-time,"Python, TensorFlow, Cloud",76357.97,synthetic_demo
+11,2,Python Developer,Diploma,Small,DE,Full-time,"Python, Git",71397.27,synthetic_demo
+7,2,Data Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI",82660.55,synthetic_demo
+11,2,BI Analyst,Bachelor,Small,GB,Full-time,"SQL, Spark",86778.09,synthetic_demo
+7,3,Data Engineer,Diploma,Large,GB,Full-time,"Python, TensorFlow, Cloud",78695.32,synthetic_demo
+0,3,Data Engineer,PhD,Medium,IN,Full-time,"Python, Git, Cloud",31506.56,synthetic_demo
+2,3,BI Analyst,Bachelor,Large,DE,Full-time,"Python, ML, Cloud",63884.59,synthetic_demo
+6,2,Data Scientist,Master,Large,US,Contract,"Python, ML",127199.55,synthetic_demo
+13,3,ML Engineer,Master,Large,DE,Full-time,"Python, ML, Cloud",132241.42,synthetic_demo
+9,2,Data Engineer,Diploma,Large,US,Full-time,"SQL, Power BI",105938.48,synthetic_demo
+14,3,ML Engineer,Master,Small,IN,Contract,"SQL, Spark, Cloud",64315.04,synthetic_demo
+15,3,Data Scientist,Master,Large,DE,Full-time,"SQL, Power BI, Cloud",119861.38,synthetic_demo
+8,2,Data Engineer,Bachelor,Medium,US,Full-time,"SQL, Spark",126426.23,synthetic_demo
+5,2,Python Developer,Master,Small,GB,Full-time,"Python, SQL",58547.63,synthetic_demo
+3,3,Data Analyst,Bachelor,Large,DE,Full-time,"SQL, Spark, Cloud",58947.66,synthetic_demo
+10,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, SQL",91610.79,synthetic_demo
+13,2,Data Analyst,Bachelor,Small,GB,Full-time,"SQL, Spark",93668.1,synthetic_demo
+12,2,ML Engineer,PhD,Large,US,Full-time,"Python, SQL",159433.77,synthetic_demo
+2,2,Python Developer,Diploma,Small,DE,Full-time,"SQL, Spark",43004.22,synthetic_demo
+7,3,BI Analyst,PhD,Small,DE,Full-time,"Python, TensorFlow, Cloud",88918.84,synthetic_demo
+5,2,Data Analyst,Master,Large,IN,Full-time,"Python, SQL",23516.52,synthetic_demo
+12,2,Data Engineer,PhD,Large,IN,Full-time,"Python, Git",44594.62,synthetic_demo
+3,2,Python Developer,Bachelor,Small,DE,Full-time,"Python, ML",55280.24,synthetic_demo
+13,3,Data Analyst,PhD,Large,GB,Contract,"Python, ML, Cloud",116653.52,synthetic_demo
+15,2,Data Engineer,PhD,Small,DE,Part-time,"Python, Git",61076.53,synthetic_demo
+8,2,Data Scientist,Diploma,Small,US,Full-time,"SQL, Power BI",98671.61,synthetic_demo
+9,2,Data Engineer,PhD,Small,CA,Full-time,"Python, Git",90701.96,synthetic_demo
+7,2,Data Engineer,PhD,Medium,GB,Part-time,"Python, ML",59868.4,synthetic_demo
+2,2,BI Analyst,Master,Small,CA,Contract,"Python, TensorFlow",53336.63,synthetic_demo
+13,2,BI Analyst,PhD,Medium,US,Full-time,"SQL, Power BI",119403.05,synthetic_demo
+4,3,Data Analyst,Bachelor,Large,CA,Full-time,"SQL, Power BI, Cloud",63951.71,synthetic_demo
+5,3,BI Analyst,Master,Small,GB,Full-time,"Python, TensorFlow, Cloud",55208.81,synthetic_demo
+13,2,Data Analyst,PhD,Medium,IN,Full-time,"SQL, Power BI",40619.07,synthetic_demo
+1,3,Data Scientist,Master,Large,CA,Full-time,"Python, TensorFlow, Cloud",78950.9,synthetic_demo
+0,2,Data Analyst,PhD,Small,GB,Full-time,"Python, SQL",48033.33,synthetic_demo
+4,2,Data Scientist,Master,Small,CA,Full-time,"SQL, Spark",66443.63,synthetic_demo
+0,2,ML Engineer,Master,Small,IN,Full-time,"Python, TensorFlow",32623.38,synthetic_demo
+8,3,BI Analyst,Bachelor,Medium,US,Full-time,"Python, SQL, Cloud",92649.75,synthetic_demo
+1,2,Python Developer,Bachelor,Large,DE,Full-time,"SQL, Power BI",63262.94,synthetic_demo
+4,2,BI Analyst,Diploma,Large,GB,Contract,"SQL, Spark",64843.43,synthetic_demo
+7,2,ML Engineer,Diploma,Medium,GB,Full-time,"Python, SQL",88478.44,synthetic_demo
+7,2,Data Analyst,Bachelor,Large,GB,Full-time,"Python, ML",78122.38,synthetic_demo
+2,2,Data Analyst,Bachelor,Small,CA,Full-time,"SQL, Power BI",44019.6,synthetic_demo
+6,3,Data Engineer,Bachelor,Large,CA,Part-time,"SQL, Spark, Cloud",53628.16,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,US,Contract,"Python, ML",122951.34,synthetic_demo
+15,2,BI Analyst,Bachelor,Small,CA,Full-time,"Python, ML",106324.69,synthetic_demo
+10,2,Python Developer,Master,Small,GB,Full-time,"Python, Git",90690.3,synthetic_demo
+11,2,Data Scientist,Master,Medium,CA,Contract,"Python, TensorFlow",119853.04,synthetic_demo
+14,3,Data Analyst,Master,Medium,CA,Full-time,"Python, SQL, Cloud",125613.51,synthetic_demo
+11,2,Python Developer,Master,Small,IN,Contract,"Python, Git",37360.95,synthetic_demo
+11,2,ML Engineer,PhD,Large,GB,Full-time,"Python, TensorFlow",120923.82,synthetic_demo
+2,3,Python Developer,Master,Medium,IN,Contract,"Python, SQL, Cloud",28204.18,synthetic_demo
+1,3,BI Analyst,Diploma,Small,IN,Full-time,"Python, ML, Cloud",10955.96,synthetic_demo
+6,3,BI Analyst,Master,Medium,DE,Full-time,"Python, TensorFlow, Cloud",80856.47,synthetic_demo
+3,2,Data Scientist,Master,Large,GB,Contract,"SQL, Power BI",84806.47,synthetic_demo
+5,2,BI Analyst,Bachelor,Large,US,Contract,"Python, Git",104070.11,synthetic_demo
+12,3,Data Analyst,PhD,Large,CA,Contract,"Python, ML, Cloud",127513.76,synthetic_demo
+12,2,ML Engineer,Bachelor,Small,IN,Full-time,"SQL, Spark",43643.51,synthetic_demo
+9,2,Python Developer,PhD,Large,IN,Full-time,"Python, SQL",47650.74,synthetic_demo
+7,2,Data Engineer,Master,Small,DE,Full-time,"Python, TensorFlow",91180.27,synthetic_demo
+14,2,BI Analyst,Diploma,Medium,CA,Full-time,"Python, ML",96655.37,synthetic_demo
+8,2,ML Engineer,Bachelor,Small,CA,Full-time,"Python, TensorFlow",107815.7,synthetic_demo
+4,2,BI Analyst,PhD,Large,US,Part-time,"Python, Git",52627.8,synthetic_demo
+8,3,BI Analyst,PhD,Small,IN,Full-time,"Python, Git, Cloud",35177.65,synthetic_demo
+1,2,BI Analyst,Master,Medium,IN,Full-time,"Python, Git",32937.55,synthetic_demo
+1,3,Data Analyst,PhD,Medium,IN,Full-time,"Python, ML, Cloud",17890.42,synthetic_demo
+14,2,Data Scientist,Master,Small,IN,Full-time,"Python, ML",43154.11,synthetic_demo
+2,2,ML Engineer,PhD,Small,CA,Full-time,"SQL, Power BI",94209.37,synthetic_demo
+14,2,Python Developer,Diploma,Small,DE,Contract,"Python, SQL",92421.0,synthetic_demo
+5,2,Data Scientist,PhD,Medium,CA,Full-time,"Python, TensorFlow",94203.59,synthetic_demo
+11,3,ML Engineer,PhD,Small,GB,Full-time,"Python, SQL, Cloud",117861.45,synthetic_demo
+1,3,ML Engineer,Diploma,Large,DE,Contract,"Python, Git, Cloud",82494.19,synthetic_demo
+5,2,BI Analyst,Diploma,Medium,GB,Full-time,"Python, ML",61134.44,synthetic_demo
+6,2,Data Engineer,Bachelor,Small,CA,Full-time,"Python, ML",78318.88,synthetic_demo
+8,2,Python Developer,Diploma,Large,US,Full-time,"Python, TensorFlow",100245.22,synthetic_demo
+14,2,Data Analyst,Diploma,Large,IN,Full-time,"Python, SQL",49066.68,synthetic_demo
+7,2,Python Developer,Bachelor,Small,GB,Full-time,"SQL, Spark",69727.41,synthetic_demo
+11,2,Data Analyst,Diploma,Large,GB,Full-time,"SQL, Spark",75703.65,synthetic_demo
+13,2,Data Engineer,Bachelor,Small,US,Full-time,"SQL, Spark",133818.32,synthetic_demo
+6,3,ML Engineer,Bachelor,Small,DE,Full-time,"Python, TensorFlow, Cloud",83408.45,synthetic_demo
+14,2,ML Engineer,PhD,Large,US,Full-time,"Python, ML",164352.05,synthetic_demo
+9,2,Data Engineer,Bachelor,Small,CA,Full-time,"Python, ML",89327.01,synthetic_demo
+0,2,BI Analyst,Diploma,Large,DE,Full-time,"SQL, Power BI",33749.86,synthetic_demo
+6,2,BI Analyst,Bachelor,Small,CA,Full-time,"SQL, Spark",73463.4,synthetic_demo
+15,2,Data Engineer,Diploma,Small,IN,Full-time,"Python, TensorFlow",53564.93,synthetic_demo
+2,3,Data Scientist,Bachelor,Large,DE,Contract,"Python, TensorFlow, Cloud",75991.62,synthetic_demo
+6,3,Data Analyst,PhD,Small,IN,Part-time,"Python, ML, Cloud",32934.26,synthetic_demo
+9,2,Data Analyst,Master,Medium,DE,Full-time,"SQL, Spark",81655.67,synthetic_demo
+6,2,Python Developer,Bachelor,Large,IN,Full-time,"SQL, Power BI",22077.29,synthetic_demo
+2,2,Data Scientist,PhD,Small,GB,Full-time,"Python, Git",82613.94,synthetic_demo
+13,3,BI Analyst,PhD,Large,US,Full-time,"Python, SQL, Cloud",134979.83,synthetic_demo
+3,2,Python Developer,Master,Medium,CA,Full-time,"Python, TensorFlow",69910.01,synthetic_demo
+15,2,BI Analyst,Master,Small,GB,Full-time,"Python, Git",99897.51,synthetic_demo
+10,2,Data Analyst,Diploma,Large,CA,Full-time,"Python, ML",81666.82,synthetic_demo
+7,2,Data Scientist,Master,Small,CA,Full-time,"Python, ML",96180.62,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,GB,Full-time,"Python, SQL",80867.94,synthetic_demo
+2,2,ML Engineer,PhD,Small,US,Full-time,"Python, SQL",114076.2,synthetic_demo
+11,2,ML Engineer,Bachelor,Small,DE,Full-time,"SQL, Spark",104251.31,synthetic_demo
+9,3,Data Scientist,Bachelor,Large,DE,Full-time,"Python, ML, Cloud",109435.66,synthetic_demo
+9,2,Data Engineer,Bachelor,Large,CA,Contract,"Python, Git",94946.9,synthetic_demo
+8,2,Data Engineer,PhD,Small,DE,Contract,"Python, ML",96828.61,synthetic_demo
+6,3,ML Engineer,Bachelor,Medium,DE,Full-time,"Python, TensorFlow, Cloud",91857.7,synthetic_demo
+1,2,Data Analyst,Diploma,Large,CA,Full-time,"Python, SQL",65199.3,synthetic_demo
+14,2,Data Analyst,Diploma,Large,US,Full-time,"Python, SQL",117106.36,synthetic_demo
+13,2,Data Analyst,Diploma,Large,DE,Full-time,"SQL, Spark",85967.32,synthetic_demo
+9,2,Data Analyst,Bachelor,Medium,GB,Full-time,"Python, TensorFlow",78031.76,synthetic_demo
+3,3,Data Analyst,PhD,Medium,IN,Full-time,"Python, TensorFlow, Cloud",27968.62,synthetic_demo
+9,2,BI Analyst,Diploma,Medium,IN,Full-time,"SQL, Spark",27599.54,synthetic_demo
+9,3,Python Developer,Diploma,Medium,US,Full-time,"SQL, Spark, Cloud",98463.3,synthetic_demo
+13,3,BI Analyst,PhD,Large,IN,Full-time,"Python, SQL, Cloud",38204.19,synthetic_demo
+13,2,BI Analyst,Master,Medium,DE,Full-time,"SQL, Spark",79863.2,synthetic_demo
+11,3,Data Analyst,Master,Medium,IN,Full-time,"Python, TensorFlow, Cloud",47990.31,synthetic_demo
+5,3,Data Analyst,Diploma,Large,IN,Full-time,"SQL, Spark, Cloud",37445.65,synthetic_demo
+13,3,Data Analyst,Diploma,Medium,DE,Contract,"Python, Git, Cloud",78260.97,synthetic_demo
+15,2,BI Analyst,Bachelor,Medium,US,Contract,"Python, SQL",137069.39,synthetic_demo
+8,3,BI Analyst,PhD,Small,CA,Full-time,"Python, Git, Cloud",86058.35,synthetic_demo
+15,2,Python Developer,Master,Large,CA,Full-time,"Python, ML",112484.33,synthetic_demo
+8,3,Data Analyst,Diploma,Medium,DE,Full-time,"Python, TensorFlow, Cloud",54347.22,synthetic_demo
+3,2,Python Developer,Master,Large,IN,Full-time,"Python, SQL",26392.31,synthetic_demo
+2,2,ML Engineer,Master,Medium,DE,Full-time,"Python, TensorFlow",80454.14,synthetic_demo
+14,2,BI Analyst,Bachelor,Large,DE,Full-time,"Python, Git",105533.71,synthetic_demo
+11,2,Data Engineer,PhD,Small,US,Full-time,"SQL, Power BI",135913.4,synthetic_demo
+0,3,Data Scientist,Diploma,Medium,IN,Full-time,"SQL, Spark, Cloud",27107.0,synthetic_demo
+15,2,Data Analyst,Master,Small,CA,Full-time,"Python, ML",117700.13,synthetic_demo
+10,3,Data Analyst,Diploma,Large,IN,Full-time,"Python, ML, Cloud",38566.31,synthetic_demo
+7,2,Data Scientist,Diploma,Small,DE,Full-time,"SQL, Spark",82390.37,synthetic_demo
+9,2,Python Developer,Master,Medium,GB,Full-time,"Python, SQL",91693.04,synthetic_demo
+0,2,ML Engineer,PhD,Medium,CA,Contract,"Python, Git",76927.61,synthetic_demo
+11,3,Data Scientist,Diploma,Large,DE,Contract,"Python, SQL, Cloud",98125.77,synthetic_demo
+1,3,ML Engineer,PhD,Small,IN,Full-time,"Python, SQL, Cloud",33009.13,synthetic_demo
+7,2,Data Scientist,Bachelor,Medium,DE,Contract,"Python, Git",100288.32,synthetic_demo
+14,2,Python Developer,Master,Small,IN,Contract,"Python, TensorFlow",50119.13,synthetic_demo
+10,3,BI Analyst,PhD,Medium,CA,Full-time,"Python, Git, Cloud",116180.12,synthetic_demo
+3,2,Python Developer,Diploma,Medium,US,Contract,"Python, TensorFlow",60275.77,synthetic_demo
+12,2,Data Scientist,Bachelor,Small,US,Full-time,"Python, TensorFlow",137320.99,synthetic_demo
+14,2,BI Analyst,Master,Large,DE,Full-time,"SQL, Power BI",101507.7,synthetic_demo
+6,3,Data Analyst,PhD,Medium,IN,Full-time,"Python, TensorFlow, Cloud",38964.49,synthetic_demo
+7,2,Data Engineer,Diploma,Large,GB,Full-time,"SQL, Spark",81521.8,synthetic_demo
+3,2,Data Engineer,Bachelor,Large,IN,Full-time,"Python, ML",38628.47,synthetic_demo
+13,2,Data Scientist,Master,Small,DE,Full-time,"SQL, Power BI",113873.47,synthetic_demo
+13,2,Data Scientist,Bachelor,Large,US,Contract,"Python, TensorFlow",144574.38,synthetic_demo
+14,3,BI Analyst,Bachelor,Medium,GB,Full-time,"SQL, Spark, Cloud",108244.54,synthetic_demo
+6,2,Python Developer,Diploma,Medium,GB,Full-time,"Python, ML",64884.01,synthetic_demo
+1,2,Data Engineer,PhD,Medium,IN,Full-time,"Python, TensorFlow",31232.19,synthetic_demo
+7,2,ML Engineer,Master,Medium,IN,Full-time,"SQL, Spark",57324.01,synthetic_demo
+5,2,Data Analyst,PhD,Large,GB,Full-time,"SQL, Power BI",75198.93,synthetic_demo
+11,2,Python Developer,Master,Small,CA,Full-time,"Python, Git",86481.08,synthetic_demo
+6,3,ML Engineer,Bachelor,Large,IN,Contract,"SQL, Power BI, Cloud",57036.1,synthetic_demo
+0,2,Data Engineer,Diploma,Medium,DE,Full-time,"SQL, Power BI",60096.75,synthetic_demo
+12,3,Python Developer,PhD,Large,US,Contract,"Python, TensorFlow, Cloud",145244.91,synthetic_demo
+10,3,Data Engineer,Diploma,Large,US,Full-time,"Python, ML, Cloud",140792.72,synthetic_demo
+3,2,BI Analyst,Master,Medium,GB,Full-time,"SQL, Power BI",61818.48,synthetic_demo
+12,2,BI Analyst,Master,Medium,CA,Full-time,"Python, TensorFlow",95306.51,synthetic_demo
+2,3,Data Scientist,Bachelor,Medium,GB,Full-time,"SQL, Power BI, Cloud",76430.5,synthetic_demo
+5,2,Data Analyst,PhD,Small,GB,Full-time,"Python, TensorFlow",78826.24,synthetic_demo
+9,2,Data Analyst,Diploma,Small,IN,Full-time,"SQL, Power BI",37295.08,synthetic_demo
+12,3,ML Engineer,Bachelor,Small,CA,Full-time,"Python, ML, Cloud",126411.74,synthetic_demo
+11,2,Data Analyst,PhD,Large,US,Contract,"Python, SQL",141785.09,synthetic_demo
+11,2,Data Engineer,PhD,Large,GB,Full-time,"SQL, Spark",123233.68,synthetic_demo
+5,2,Data Engineer,Bachelor,Small,GB,Full-time,"SQL, Power BI",79642.48,synthetic_demo
+15,3,Python Developer,Master,Small,IN,Contract,"Python, Git, Cloud",49115.85,synthetic_demo
+5,3,Data Engineer,PhD,Medium,GB,Full-time,"SQL, Spark, Cloud",100744.95,synthetic_demo
+1,2,Python Developer,Bachelor,Medium,IN,Full-time,"Python, TensorFlow",19536.97,synthetic_demo
+8,3,Python Developer,PhD,Large,GB,Contract,"Python, TensorFlow, Cloud",93249.0,synthetic_demo
+15,2,Data Scientist,Diploma,Large,US,Full-time,"SQL, Spark",138444.62,synthetic_demo
+12,2,Python Developer,Master,Large,US,Full-time,"Python, TensorFlow",124247.82,synthetic_demo
+3,3,Data Scientist,PhD,Small,GB,Full-time,"Python, Git, Cloud",79863.79,synthetic_demo
+13,2,Data Scientist,Bachelor,Large,GB,Full-time,"Python, SQL",112139.0,synthetic_demo
+9,2,Python Developer,Master,Medium,US,Full-time,"SQL, Power BI",116275.8,synthetic_demo
+15,3,BI Analyst,Diploma,Large,DE,Full-time,"Python, Git, Cloud",100447.65,synthetic_demo
+11,2,Data Engineer,Bachelor,Small,DE,Full-time,"Python, TensorFlow",103173.67,synthetic_demo
+10,3,ML Engineer,Diploma,Medium,GB,Full-time,"Python, ML, Cloud",98079.6,synthetic_demo
+6,2,ML Engineer,PhD,Medium,CA,Full-time,"Python, ML",114933.82,synthetic_demo
+1,2,Data Engineer,Bachelor,Large,CA,Full-time,"Python, TensorFlow",74590.13,synthetic_demo
+5,2,ML Engineer,PhD,Large,IN,Full-time,"SQL, Power BI",51954.85,synthetic_demo
+6,2,BI Analyst,PhD,Medium,IN,Full-time,"Python, ML",42828.44,synthetic_demo
+6,2,BI Analyst,PhD,Medium,IN,Full-time,"SQL, Power BI",19745.48,synthetic_demo
+0,3,Data Analyst,Master,Small,DE,Full-time,"Python, SQL, Cloud",45435.93,synthetic_demo
+8,2,Data Scientist,PhD,Small,US,Full-time,"Python, SQL",127622.98,synthetic_demo
+8,3,ML Engineer,Master,Small,GB,Contract,"Python, SQL, Cloud",107226.67,synthetic_demo
+2,2,Data Scientist,Diploma,Large,GB,Full-time,"SQL, Spark",63970.19,synthetic_demo
+15,2,ML Engineer,Master,Small,DE,Full-time,"SQL, Spark",128834.64,synthetic_demo
+2,2,Data Scientist,Master,Large,GB,Full-time,"Python, TensorFlow",84905.17,synthetic_demo
+14,2,ML Engineer,Master,Medium,CA,Full-time,"Python, Git",135188.59,synthetic_demo
+7,3,Data Analyst,Master,Small,DE,Contract,"Python, ML, Cloud",70084.07,synthetic_demo
+15,3,Python Developer,PhD,Small,DE,Full-time,"Python, SQL, Cloud",100650.88,synthetic_demo
+10,2,Data Scientist,Master,Medium,GB,Full-time,"Python, TensorFlow",103531.11,synthetic_demo
+9,3,BI Analyst,PhD,Large,DE,Full-time,"Python, Git, Cloud",91651.07,synthetic_demo
+3,2,BI Analyst,PhD,Small,US,Full-time,"SQL, Power BI",76949.71,synthetic_demo
+4,2,Data Engineer,PhD,Medium,US,Full-time,"Python, ML",110784.65,synthetic_demo
+2,2,BI Analyst,Bachelor,Large,US,Contract,"Python, SQL",77623.53,synthetic_demo
+2,2,Python Developer,PhD,Small,IN,Contract,"Python, ML",25272.44,synthetic_demo
+1,3,BI Analyst,PhD,Medium,US,Full-time,"Python, ML, Cloud",78216.41,synthetic_demo
+9,3,Data Analyst,Diploma,Small,IN,Full-time,"Python, TensorFlow, Cloud",39695.71,synthetic_demo
+8,2,BI Analyst,Master,Large,US,Full-time,"SQL, Spark",111091.04,synthetic_demo
+9,3,Data Scientist,Diploma,Small,CA,Full-time,"Python, SQL, Cloud",84220.92,synthetic_demo
+0,2,ML Engineer,Diploma,Medium,DE,Full-time,"Python, SQL",62590.03,synthetic_demo
+4,2,Data Analyst,Diploma,Medium,DE,Full-time,"SQL, Spark",47471.07,synthetic_demo
+15,3,BI Analyst,Diploma,Small,CA,Full-time,"Python, Git, Cloud",85049.3,synthetic_demo
+1,3,Data Analyst,Master,Large,CA,Full-time,"SQL, Spark, Cloud",65101.59,synthetic_demo
+4,3,Data Scientist,Master,Large,GB,Full-time,"Python, Git, Cloud",95352.23,synthetic_demo
+15,2,Python Developer,Bachelor,Small,GB,Full-time,"Python, ML",76591.24,synthetic_demo
+7,3,Data Engineer,Bachelor,Medium,US,Full-time,"Python, ML, Cloud",129507.55,synthetic_demo
+9,3,Data Analyst,PhD,Medium,GB,Full-time,"Python, Git, Cloud",72454.41,synthetic_demo
+15,3,Data Analyst,Bachelor,Large,CA,Full-time,"SQL, Spark, Cloud",107888.58,synthetic_demo
+6,2,BI Analyst,Bachelor,Large,CA,Full-time,"Python, Git",69089.45,synthetic_demo
+7,2,Data Scientist,Master,Medium,CA,Full-time,"SQL, Power BI",107728.86,synthetic_demo
+10,2,Python Developer,Bachelor,Large,CA,Full-time,"SQL, Spark",97964.28,synthetic_demo
+3,3,BI Analyst,PhD,Small,IN,Full-time,"SQL, Spark, Cloud",30012.66,synthetic_demo
+5,2,Data Scientist,Bachelor,Medium,DE,Full-time,"Python, TensorFlow",86555.58,synthetic_demo
+0,2,Data Scientist,PhD,Large,US,Full-time,"Python, Git",98877.12,synthetic_demo
+5,3,Data Engineer,Bachelor,Medium,US,Full-time,"SQL, Spark, Cloud",124378.18,synthetic_demo
+10,3,Data Scientist,Master,Large,DE,Full-time,"Python, Git, Cloud",106952.31,synthetic_demo
+8,2,Python Developer,Diploma,Large,IN,Contract,"SQL, Power BI",28261.47,synthetic_demo
+7,3,Data Analyst,Diploma,Small,IN,Full-time,"Python, SQL, Cloud",23257.42,synthetic_demo
+15,2,BI Analyst,Bachelor,Small,US,Full-time,"SQL, Power BI",125574.87,synthetic_demo
+5,3,Data Engineer,PhD,Medium,GB,Contract,"Python, ML, Cloud",97208.73,synthetic_demo
+11,3,ML Engineer,PhD,Medium,US,Full-time,"Python, TensorFlow, Cloud",148762.02,synthetic_demo
+4,3,Python Developer,Diploma,Small,CA,Full-time,"Python, SQL, Cloud",74717.48,synthetic_demo
+3,2,Data Analyst,PhD,Small,IN,Full-time,"SQL, Spark",17703.39,synthetic_demo
+6,2,Data Analyst,Bachelor,Large,GB,Full-time,"Python, SQL",71169.9,synthetic_demo
+13,3,Data Engineer,PhD,Small,US,Full-time,"Python, Git, Cloud",151582.03,synthetic_demo
+15,2,ML Engineer,Bachelor,Small,IN,Full-time,"Python, Git",58315.59,synthetic_demo
+13,2,Data Analyst,Master,Small,IN,Full-time,"Python, SQL",47619.24,synthetic_demo
+2,2,ML Engineer,Master,Small,US,Full-time,"Python, SQL",106814.61,synthetic_demo
+15,2,Python Developer,Bachelor,Large,DE,Full-time,"Python, SQL",104279.51,synthetic_demo
+1,2,Data Scientist,Bachelor,Small,GB,Full-time,"Python, SQL",56524.11,synthetic_demo
+11,2,Data Scientist,PhD,Large,GB,Full-time,"Python, Git",123237.16,synthetic_demo
+0,2,Python Developer,Bachelor,Medium,CA,Full-time,"SQL, Power BI",47446.21,synthetic_demo
+0,3,Data Analyst,Diploma,Small,DE,Contract,"Python, Git, Cloud",47966.51,synthetic_demo
+3,2,Data Scientist,PhD,Small,IN,Full-time,"SQL, Spark",36694.11,synthetic_demo
+8,2,Data Scientist,PhD,Small,GB,Contract,"Python, SQL",103842.01,synthetic_demo
+14,3,Python Developer,PhD,Medium,GB,Full-time,"SQL, Power BI, Cloud",104445.18,synthetic_demo
+1,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, TensorFlow",77363.57,synthetic_demo
+2,3,Python Developer,Diploma,Large,IN,Full-time,"Python, TensorFlow, Cloud",25132.78,synthetic_demo
+4,3,BI Analyst,PhD,Large,US,Full-time,"Python, Git, Cloud",106463.88,synthetic_demo
+10,2,BI Analyst,Master,Small,IN,Full-time,"SQL, Spark",58649.11,synthetic_demo
+8,2,Data Analyst,Master,Small,GB,Full-time,"Python, SQL",75496.37,synthetic_demo
+5,2,Data Scientist,PhD,Small,CA,Full-time,"SQL, Power BI",83128.33,synthetic_demo
+1,2,Data Analyst,Diploma,Medium,IN,Contract,"Python, TensorFlow",26322.66,synthetic_demo
+15,3,Data Analyst,PhD,Medium,GB,Full-time,"Python, ML, Cloud",97013.56,synthetic_demo
+1,3,Data Analyst,Diploma,Small,IN,Full-time,"SQL, Spark, Cloud",10946.21,synthetic_demo
+1,3,Data Scientist,Bachelor,Medium,DE,Full-time,"Python, TensorFlow, Cloud",70050.03,synthetic_demo
+15,2,ML Engineer,Master,Small,DE,Full-time,"SQL, Power BI",132598.05,synthetic_demo
+11,3,Data Engineer,PhD,Large,US,Full-time,"Python, TensorFlow, Cloud",156131.72,synthetic_demo
+10,3,Data Engineer,Master,Small,US,Full-time,"Python, ML, Cloud",129329.65,synthetic_demo
+10,2,Data Analyst,Bachelor,Medium,US,Full-time,"Python, SQL",86464.6,synthetic_demo
+9,2,Python Developer,PhD,Medium,IN,Part-time,"Python, TensorFlow",8999.46,synthetic_demo
+7,3,BI Analyst,Bachelor,Small,US,Full-time,"SQL, Power BI, Cloud",95824.68,synthetic_demo
+0,2,BI Analyst,Bachelor,Small,GB,Full-time,"SQL, Spark",41362.15,synthetic_demo
+8,2,Data Engineer,Diploma,Medium,GB,Full-time,"Python, ML",94397.28,synthetic_demo
+1,2,Data Analyst,Diploma,Small,IN,Full-time,"Python, SQL",10819.52,synthetic_demo
+9,2,Data Engineer,Bachelor,Large,DE,Contract,"Python, TensorFlow",97133.09,synthetic_demo
+15,2,Data Analyst,Master,Small,CA,Full-time,"Python, SQL",93002.48,synthetic_demo
+8,3,ML Engineer,PhD,Large,DE,Full-time,"Python, ML, Cloud",115356.3,synthetic_demo
+2,2,ML Engineer,Bachelor,Small,CA,Full-time,"SQL, Spark",87003.6,synthetic_demo
+12,3,BI Analyst,Master,Medium,DE,Full-time,"Python, SQL, Cloud",105608.75,synthetic_demo
+7,2,Data Scientist,Master,Medium,GB,Full-time,"SQL, Spark",85164.64,synthetic_demo
+5,3,BI Analyst,Bachelor,Medium,IN,Full-time,"SQL, Spark, Cloud",27025.93,synthetic_demo
+11,2,Data Engineer,Master,Medium,IN,Full-time,"Python, SQL",42131.05,synthetic_demo
+13,3,BI Analyst,Bachelor,Small,IN,Full-time,"SQL, Spark, Cloud",45037.03,synthetic_demo
+7,2,Data Engineer,Master,Large,US,Contract,"Python, ML",137331.15,synthetic_demo
+3,2,Data Engineer,PhD,Large,DE,Contract,"SQL, Spark",96635.4,synthetic_demo
+2,2,BI Analyst,Master,Large,IN,Full-time,"SQL, Power BI",39147.2,synthetic_demo
+1,3,BI Analyst,PhD,Small,US,Full-time,"Python, Git, Cloud",85980.81,synthetic_demo
+8,2,ML Engineer,Master,Large,US,Contract,"SQL, Power BI",147597.93,synthetic_demo
+8,2,BI Analyst,PhD,Small,CA,Full-time,"SQL, Spark",84843.41,synthetic_demo
+4,3,ML Engineer,PhD,Small,GB,Full-time,"SQL, Spark, Cloud",106554.42,synthetic_demo
+13,3,Data Scientist,Master,Medium,IN,Full-time,"SQL, Spark, Cloud",54574.44,synthetic_demo
+1,2,Python Developer,Diploma,Large,CA,Contract,"SQL, Power BI",61640.11,synthetic_demo
+15,3,BI Analyst,Master,Small,CA,Full-time,"Python, SQL, Cloud",110054.9,synthetic_demo
+0,3,ML Engineer,PhD,Medium,IN,Full-time,"Python, ML, Cloud",27020.19,synthetic_demo
+14,3,Data Analyst,Bachelor,Medium,US,Full-time,"Python, Git, Cloud",105009.82,synthetic_demo
+11,2,Data Analyst,Diploma,Medium,CA,Full-time,"Python, SQL",77612.23,synthetic_demo
+15,2,Data Scientist,Bachelor,Large,US,Full-time,"Python, SQL",145648.73,synthetic_demo
+0,2,ML Engineer,Master,Small,CA,Full-time,"Python, Git",72688.32,synthetic_demo
+4,2,ML Engineer,Diploma,Large,DE,Full-time,"Python, TensorFlow",93448.73,synthetic_demo
+8,2,ML Engineer,PhD,Medium,DE,Contract,"Python, Git",122436.3,synthetic_demo
+7,2,Data Scientist,Master,Large,US,Full-time,"SQL, Power BI",137268.97,synthetic_demo
+3,2,Python Developer,PhD,Medium,IN,Full-time,"SQL, Spark",15530.42,synthetic_demo
+2,2,ML Engineer,PhD,Large,IN,Full-time,"Python, Git",49695.33,synthetic_demo
+6,2,BI Analyst,Diploma,Medium,IN,Full-time,"Python, SQL",20942.47,synthetic_demo
+7,2,Python Developer,Master,Large,CA,Full-time,"Python, Git",97557.06,synthetic_demo
+15,2,Data Analyst,Bachelor,Large,GB,Full-time,"SQL, Power BI",103269.62,synthetic_demo
+8,3,Data Analyst,Diploma,Large,GB,Contract,"SQL, Spark, Cloud",79827.59,synthetic_demo
+8,2,Python Developer,Diploma,Medium,CA,Full-time,"Python, SQL",85516.74,synthetic_demo
+0,2,ML Engineer,Diploma,Small,US,Full-time,"Python, TensorFlow",86769.8,synthetic_demo
+3,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, SQL",91457.69,synthetic_demo
+14,2,Data Engineer,Master,Small,US,Full-time,"Python, ML",158811.16,synthetic_demo
+1,3,Data Analyst,Bachelor,Large,GB,Full-time,"SQL, Power BI, Cloud",53500.39,synthetic_demo
+4,2,Data Scientist,Bachelor,Large,DE,Contract,"Python, TensorFlow",87087.82,synthetic_demo
+11,2,Data Engineer,PhD,Medium,US,Full-time,"SQL, Power BI",150680.32,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,GB,Full-time,"SQL, Power BI",91389.92,synthetic_demo
+4,2,Data Scientist,Diploma,Medium,IN,Full-time,"Python, ML",31445.62,synthetic_demo
+11,2,Python Developer,Bachelor,Small,US,Full-time,"Python, Git",117777.09,synthetic_demo
+14,2,ML Engineer,Diploma,Large,DE,Full-time,"Python, TensorFlow",125821.72,synthetic_demo
+12,3,ML Engineer,Bachelor,Small,IN,Full-time,"Python, Git, Cloud",57570.78,synthetic_demo
+13,3,Data Engineer,PhD,Large,IN,Full-time,"SQL, Power BI, Cloud",55904.26,synthetic_demo
+8,3,Data Analyst,Diploma,Small,GB,Full-time,"SQL, Power BI, Cloud",52133.17,synthetic_demo
+3,2,Data Engineer,Master,Small,IN,Full-time,"SQL, Spark",32737.69,synthetic_demo
+9,3,BI Analyst,PhD,Large,GB,Full-time,"Python, TensorFlow, Cloud",87048.24,synthetic_demo
+9,2,Data Engineer,Bachelor,Small,CA,Contract,"Python, TensorFlow",103817.06,synthetic_demo
+14,3,Python Developer,Bachelor,Large,DE,Full-time,"SQL, Spark, Cloud",117431.62,synthetic_demo
+9,2,Data Engineer,Diploma,Medium,GB,Full-time,"SQL, Spark",75131.2,synthetic_demo
+12,2,Data Scientist,PhD,Medium,CA,Full-time,"Python, ML",111581.25,synthetic_demo
+0,3,ML Engineer,PhD,Large,IN,Full-time,"Python, TensorFlow, Cloud",53837.76,synthetic_demo
+4,3,Python Developer,Diploma,Small,DE,Full-time,"Python, ML, Cloud",67319.63,synthetic_demo
+2,3,Data Engineer,Diploma,Medium,CA,Full-time,"SQL, Power BI, Cloud",75674.13,synthetic_demo
+14,3,ML Engineer,Bachelor,Large,IN,Full-time,"Python, ML, Cloud",57082.6,synthetic_demo
+6,3,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, TensorFlow, Cloud",66162.74,synthetic_demo
+12,3,BI Analyst,Diploma,Large,IN,Full-time,"Python, ML, Cloud",38952.24,synthetic_demo
+11,3,Data Analyst,Bachelor,Small,DE,Full-time,"Python, TensorFlow, Cloud",88305.96,synthetic_demo
+5,3,Data Engineer,Master,Large,CA,Full-time,"SQL, Spark, Cloud",87247.78,synthetic_demo
+1,3,Data Engineer,Diploma,Medium,IN,Full-time,"Python, Git, Cloud",24659.48,synthetic_demo
+0,2,ML Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI",84232.75,synthetic_demo
+0,2,Data Engineer,Bachelor,Small,CA,Full-time,"Python, ML",56842.6,synthetic_demo
+13,2,Python Developer,Bachelor,Large,DE,Full-time,"SQL, Power BI",112695.53,synthetic_demo
+11,2,ML Engineer,Master,Large,DE,Full-time,"SQL, Power BI",119988.4,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,CA,Full-time,"Python, Git",86821.28,synthetic_demo
+11,2,Data Engineer,Bachelor,Large,GB,Contract,"SQL, Power BI",123994.92,synthetic_demo
+2,2,BI Analyst,PhD,Large,IN,Full-time,"Python, ML",39165.86,synthetic_demo
+3,3,Data Engineer,Master,Small,US,Full-time,"SQL, Power BI, Cloud",92344.5,synthetic_demo
+4,3,Data Scientist,Diploma,Large,CA,Full-time,"Python, ML, Cloud",84388.26,synthetic_demo
+7,3,Python Developer,Bachelor,Large,CA,Full-time,"Python, TensorFlow, Cloud",92630.07,synthetic_demo
+14,3,Data Analyst,Bachelor,Small,US,Full-time,"SQL, Power BI, Cloud",104922.33,synthetic_demo
+0,2,Python Developer,Master,Large,DE,Full-time,"SQL, Spark",65494.19,synthetic_demo
+15,2,Data Engineer,Master,Large,GB,Contract,"Python, Git",152886.48,synthetic_demo
+11,3,ML Engineer,PhD,Small,DE,Part-time,"Python, Git, Cloud",75690.34,synthetic_demo
+14,2,Data Scientist,Master,Small,IN,Contract,"SQL, Spark",51647.51,synthetic_demo
+5,3,BI Analyst,PhD,Large,US,Full-time,"Python, ML, Cloud",107071.42,synthetic_demo
+8,2,Data Analyst,Bachelor,Medium,GB,Full-time,"SQL, Spark",67931.41,synthetic_demo
+0,3,Data Analyst,Master,Small,US,Full-time,"Python, ML, Cloud",64642.39,synthetic_demo
+10,2,ML Engineer,Diploma,Medium,CA,Full-time,"SQL, Power BI",104603.78,synthetic_demo
+9,2,BI Analyst,Bachelor,Small,CA,Full-time,"Python, TensorFlow",73627.98,synthetic_demo
+10,2,Data Analyst,Diploma,Large,CA,Full-time,"Python, Git",79925.84,synthetic_demo
+11,2,Data Engineer,Master,Medium,IN,Full-time,"Python, ML",33127.8,synthetic_demo
+7,3,Data Engineer,Master,Medium,CA,Full-time,"Python, TensorFlow, Cloud",94116.6,synthetic_demo
+10,2,Python Developer,Diploma,Small,CA,Full-time,"Python, Git",79520.63,synthetic_demo
+10,2,Data Engineer,Bachelor,Medium,US,Full-time,"SQL, Power BI",126176.25,synthetic_demo
+3,2,Data Engineer,Bachelor,Small,GB,Full-time,"Python, TensorFlow",69367.63,synthetic_demo
+9,2,ML Engineer,Master,Small,IN,Full-time,"Python, Git",42089.29,synthetic_demo
+7,2,Data Analyst,Diploma,Small,DE,Full-time,"Python, Git",53068.55,synthetic_demo
+9,2,Data Scientist,Bachelor,Small,US,Full-time,"SQL, Spark",105237.95,synthetic_demo
+1,3,Data Analyst,Diploma,Small,GB,Full-time,"SQL, Power BI, Cloud",56135.82,synthetic_demo
+0,2,Data Analyst,Diploma,Medium,IN,Contract,"Python, Git",6732.86,synthetic_demo
+15,2,Data Scientist,Bachelor,Small,GB,Contract,"SQL, Power BI",113699.16,synthetic_demo
+2,2,Data Engineer,Diploma,Medium,GB,Full-time,"SQL, Spark",44830.83,synthetic_demo
+4,3,Python Developer,Bachelor,Medium,DE,Full-time,"Python, SQL, Cloud",65801.06,synthetic_demo
+11,2,Python Developer,Bachelor,Medium,US,Full-time,"Python, TensorFlow",110697.55,synthetic_demo
+8,2,Data Engineer,PhD,Large,US,Full-time,"SQL, Spark",136089.97,synthetic_demo
+6,2,Data Engineer,Bachelor,Small,GB,Full-time,"SQL, Spark",81598.32,synthetic_demo
+3,3,ML Engineer,Diploma,Large,US,Contract,"Python, TensorFlow, Cloud",128154.79,synthetic_demo
+8,2,Data Scientist,PhD,Large,US,Contract,"Python, SQL",131614.09,synthetic_demo
+8,3,Data Scientist,PhD,Small,CA,Full-time,"Python, TensorFlow, Cloud",103081.12,synthetic_demo
+7,3,ML Engineer,Diploma,Small,IN,Full-time,"Python, SQL, Cloud",29034.54,synthetic_demo
+2,2,Python Developer,Bachelor,Large,IN,Full-time,"Python, ML",25574.61,synthetic_demo
+6,3,Data Analyst,Master,Large,CA,Full-time,"SQL, Power BI, Cloud",68609.93,synthetic_demo
+15,3,Data Scientist,Bachelor,Large,CA,Full-time,"Python, SQL, Cloud",128375.3,synthetic_demo
+11,2,Data Analyst,Diploma,Small,DE,Full-time,"Python, TensorFlow",70529.6,synthetic_demo
+6,2,Data Scientist,Bachelor,Small,CA,Full-time,"SQL, Power BI",94418.92,synthetic_demo
+1,2,Data Engineer,PhD,Small,DE,Full-time,"Python, SQL",72051.16,synthetic_demo
+1,2,ML Engineer,PhD,Medium,US,Full-time,"SQL, Spark",98749.23,synthetic_demo
+3,2,ML Engineer,Bachelor,Medium,US,Part-time,"SQL, Power BI",58998.37,synthetic_demo
+1,3,Python Developer,Diploma,Small,US,Full-time,"Python, ML, Cloud",83270.54,synthetic_demo
+5,2,Python Developer,Bachelor,Small,CA,Full-time,"Python, Git",87439.58,synthetic_demo
+8,3,Data Scientist,PhD,Small,US,Full-time,"Python, TensorFlow, Cloud",119889.63,synthetic_demo
+4,2,Data Scientist,Diploma,Small,US,Full-time,"SQL, Power BI",92126.66,synthetic_demo
+4,3,Data Engineer,Diploma,Medium,DE,Full-time,"Python, SQL, Cloud",70995.67,synthetic_demo
+5,2,ML Engineer,Master,Large,CA,Contract,"Python, Git",112963.9,synthetic_demo
+7,2,Data Engineer,PhD,Large,IN,Full-time,"SQL, Spark",43905.28,synthetic_demo
+1,2,Python Developer,Bachelor,Medium,CA,Contract,"Python, ML",71345.48,synthetic_demo
+7,2,BI Analyst,PhD,Large,CA,Contract,"Python, SQL",99239.78,synthetic_demo
+3,2,Data Engineer,Master,Small,IN,Full-time,"Python, TensorFlow",41500.92,synthetic_demo
+8,3,Data Scientist,Master,Medium,CA,Contract,"Python, Git, Cloud",104222.54,synthetic_demo
+6,3,Data Analyst,Master,Large,GB,Full-time,"SQL, Power BI, Cloud",69098.23,synthetic_demo
+1,2,Data Scientist,Bachelor,Large,CA,Full-time,"Python, ML",78894.8,synthetic_demo
+6,3,Python Developer,Master,Medium,CA,Full-time,"Python, TensorFlow, Cloud",81120.88,synthetic_demo
+10,2,ML Engineer,Master,Medium,US,Full-time,"Python, SQL",142019.39,synthetic_demo
+11,2,Data Scientist,Bachelor,Small,GB,Contract,"SQL, Spark",94685.52,synthetic_demo
+1,2,Data Analyst,PhD,Small,GB,Full-time,"Python, SQL",43169.56,synthetic_demo
+3,2,Data Analyst,Bachelor,Small,IN,Full-time,"SQL, Spark",19799.78,synthetic_demo
+4,2,ML Engineer,PhD,Medium,GB,Full-time,"SQL, Spark",95495.67,synthetic_demo
+11,3,BI Analyst,Bachelor,Large,GB,Full-time,"SQL, Power BI, Cloud",101886.4,synthetic_demo
+12,2,BI Analyst,PhD,Medium,IN,Full-time,"Python, Git",31550.12,synthetic_demo
+5,2,BI Analyst,PhD,Medium,CA,Full-time,"SQL, Power BI",81251.16,synthetic_demo
+15,2,ML Engineer,PhD,Small,US,Full-time,"SQL, Spark",163293.3,synthetic_demo
+11,2,Data Engineer,Diploma,Medium,US,Full-time,"Python, TensorFlow",120990.65,synthetic_demo
+8,2,Data Analyst,Bachelor,Large,CA,Full-time,"Python, Git",76478.49,synthetic_demo
+0,3,Python Developer,Bachelor,Medium,GB,Full-time,"Python, TensorFlow, Cloud",49097.2,synthetic_demo
+6,2,Python Developer,Bachelor,Medium,DE,Full-time,"Python, ML",77867.68,synthetic_demo
+9,2,Python Developer,Bachelor,Small,GB,Full-time,"SQL, Power BI",72036.74,synthetic_demo
+8,2,Data Engineer,PhD,Small,GB,Full-time,"SQL, Power BI",78685.76,synthetic_demo
+0,2,Python Developer,Diploma,Medium,IN,Full-time,"SQL, Spark",14403.02,synthetic_demo
+15,2,Data Scientist,Master,Small,CA,Full-time,"Python, Git",126819.94,synthetic_demo
+10,2,BI Analyst,PhD,Large,US,Full-time,"Python, Git",112270.01,synthetic_demo
+14,3,ML Engineer,Diploma,Large,CA,Full-time,"Python, SQL, Cloud",120249.28,synthetic_demo
+1,3,Data Scientist,Master,Large,DE,Contract,"SQL, Spark, Cloud",84908.31,synthetic_demo
+1,3,BI Analyst,Bachelor,Large,CA,Full-time,"Python, ML, Cloud",71527.02,synthetic_demo
+1,3,BI Analyst,Bachelor,Medium,US,Full-time,"Python, Git, Cloud",74168.12,synthetic_demo
+7,2,Data Engineer,PhD,Small,CA,Full-time,"Python, Git",106899.26,synthetic_demo
+9,2,Data Engineer,Bachelor,Small,US,Full-time,"Python, Git",117653.7,synthetic_demo
+2,3,ML Engineer,Master,Small,CA,Full-time,"Python, TensorFlow, Cloud",78834.03,synthetic_demo
+9,2,Python Developer,Diploma,Small,DE,Full-time,"SQL, Spark",70167.17,synthetic_demo
+11,2,ML Engineer,Master,Large,CA,Full-time,"Python, SQL",153543.37,synthetic_demo
+10,2,Data Engineer,PhD,Large,DE,Full-time,"Python, Git",131955.43,synthetic_demo
+4,2,ML Engineer,Master,Large,IN,Full-time,"Python, SQL",36094.15,synthetic_demo
+2,3,Data Scientist,Bachelor,Small,GB,Contract,"SQL, Spark, Cloud",75497.02,synthetic_demo
+7,2,Data Engineer,PhD,Large,DE,Part-time,"Python, ML",60689.2,synthetic_demo
+13,2,Data Engineer,Diploma,Large,CA,Full-time,"SQL, Spark",120724.43,synthetic_demo
+12,2,Data Analyst,PhD,Large,GB,Contract,"Python, TensorFlow",101247.3,synthetic_demo
+0,2,BI Analyst,PhD,Medium,DE,Full-time,"SQL, Power BI",60633.72,synthetic_demo
+5,3,BI Analyst,Bachelor,Medium,CA,Contract,"Python, SQL, Cloud",73161.94,synthetic_demo
+3,3,BI Analyst,PhD,Large,DE,Full-time,"SQL, Spark, Cloud",72053.46,synthetic_demo
+9,2,Python Developer,PhD,Large,GB,Full-time,"Python, TensorFlow",99890.33,synthetic_demo
+11,2,Data Scientist,Diploma,Medium,IN,Part-time,"Python, Git",21079.96,synthetic_demo
+2,2,Data Scientist,Master,Medium,US,Contract,"Python, TensorFlow",101938.92,synthetic_demo
+12,2,BI Analyst,Bachelor,Small,CA,Full-time,"Python, Git",99648.17,synthetic_demo
+12,2,Python Developer,Bachelor,Large,CA,Contract,"Python, TensorFlow",135615.33,synthetic_demo
+0,2,Python Developer,Diploma,Small,DE,Full-time,"SQL, Spark",39453.0,synthetic_demo
+14,2,Data Scientist,Diploma,Small,CA,Full-time,"SQL, Power BI",116738.6,synthetic_demo
+1,2,Python Developer,Master,Small,DE,Full-time,"Python, SQL",57609.08,synthetic_demo
+1,2,Data Analyst,PhD,Medium,US,Full-time,"Python, ML",73977.06,synthetic_demo
+14,3,ML Engineer,PhD,Medium,GB,Full-time,"Python, Git, Cloud",126792.31,synthetic_demo
+0,3,Data Engineer,Master,Large,IN,Part-time,"Python, Git, Cloud",6000.0,synthetic_demo
+11,2,Data Engineer,PhD,Small,CA,Full-time,"SQL, Spark",109311.69,synthetic_demo
+7,3,ML Engineer,Diploma,Medium,GB,Full-time,"Python, SQL, Cloud",101225.75,synthetic_demo
+8,2,ML Engineer,Bachelor,Small,DE,Full-time,"SQL, Spark",98829.8,synthetic_demo
+14,3,Python Developer,Bachelor,Small,DE,Full-time,"SQL, Spark, Cloud",109907.59,synthetic_demo
+13,2,Data Analyst,PhD,Large,GB,Full-time,"Python, ML",96934.95,synthetic_demo
+3,2,Data Engineer,Bachelor,Large,IN,Full-time,"SQL, Spark",28984.41,synthetic_demo
+2,2,Data Engineer,Master,Large,IN,Full-time,"Python, SQL",50135.56,synthetic_demo
+0,2,Data Engineer,PhD,Small,CA,Full-time,"Python, TensorFlow",74781.97,synthetic_demo
+14,2,ML Engineer,Diploma,Small,GB,Full-time,"Python, TensorFlow",111654.39,synthetic_demo
+4,3,Data Engineer,Diploma,Large,DE,Full-time,"SQL, Spark, Cloud",83819.1,synthetic_demo
+4,2,Data Scientist,PhD,Small,GB,Full-time,"SQL, Spark",82545.14,synthetic_demo
+2,3,Data Engineer,PhD,Small,US,Full-time,"Python, ML, Cloud",105676.08,synthetic_demo
+13,2,Python Developer,Bachelor,Medium,CA,Full-time,"SQL, Spark",107440.35,synthetic_demo
+4,2,Data Scientist,Master,Small,GB,Full-time,"Python, SQL",74675.02,synthetic_demo
+1,2,Data Engineer,Diploma,Medium,CA,Full-time,"Python, TensorFlow",69433.68,synthetic_demo
+13,2,Data Analyst,PhD,Large,CA,Full-time,"SQL, Spark",100044.78,synthetic_demo
+2,2,Python Developer,PhD,Medium,IN,Contract,"Python, SQL",29153.51,synthetic_demo
+5,3,ML Engineer,Bachelor,Large,CA,Full-time,"Python, ML, Cloud",97734.03,synthetic_demo
+15,2,BI Analyst,Diploma,Small,US,Full-time,"SQL, Power BI",121889.15,synthetic_demo
+7,2,BI Analyst,Bachelor,Medium,IN,Full-time,"SQL, Spark",14368.46,synthetic_demo
+7,2,ML Engineer,Diploma,Medium,DE,Full-time,"Python, Git",94020.32,synthetic_demo
+12,2,Data Scientist,Bachelor,Small,CA,Full-time,"Python, ML",108970.02,synthetic_demo
+15,2,Data Scientist,PhD,Small,US,Full-time,"Python, ML",143614.68,synthetic_demo
+13,2,Data Scientist,Bachelor,Large,GB,Full-time,"Python, SQL",101095.23,synthetic_demo
+2,2,Data Analyst,Master,Medium,CA,Full-time,"Python, TensorFlow",68177.34,synthetic_demo
+9,3,Python Developer,Diploma,Medium,DE,Full-time,"SQL, Power BI, Cloud",79958.77,synthetic_demo
+6,3,Data Engineer,Diploma,Small,CA,Full-time,"Python, Git, Cloud",86072.27,synthetic_demo
+12,2,BI Analyst,Diploma,Large,GB,Full-time,"Python, Git",85226.57,synthetic_demo
+3,2,BI Analyst,Diploma,Medium,CA,Full-time,"Python, Git",45815.1,synthetic_demo
+8,3,Data Engineer,Bachelor,Small,US,Contract,"SQL, Spark, Cloud",136209.59,synthetic_demo
+0,2,BI Analyst,Bachelor,Small,GB,Full-time,"SQL, Power BI",47905.14,synthetic_demo
+15,3,Python Developer,Bachelor,Small,US,Full-time,"Python, Git, Cloud",130893.99,synthetic_demo
+0,2,Data Scientist,Master,Large,IN,Full-time,"Python, ML",22321.11,synthetic_demo
+0,3,ML Engineer,Master,Large,CA,Full-time,"SQL, Power BI, Cloud",85863.93,synthetic_demo
+2,2,Data Analyst,PhD,Medium,DE,Full-time,"Python, Git",69009.39,synthetic_demo
+4,2,Data Engineer,Bachelor,Large,DE,Full-time,"Python, SQL",87823.47,synthetic_demo
+13,2,Data Scientist,Diploma,Small,DE,Full-time,"Python, TensorFlow",101741.57,synthetic_demo
+13,2,BI Analyst,PhD,Large,CA,Full-time,"Python, Git",118486.44,synthetic_demo
+10,2,Data Analyst,Bachelor,Large,DE,Full-time,"Python, ML",88221.09,synthetic_demo
+3,3,ML Engineer,Bachelor,Large,DE,Full-time,"Python, TensorFlow, Cloud",94667.72,synthetic_demo
+9,2,ML Engineer,Master,Large,CA,Full-time,"SQL, Power BI",107034.55,synthetic_demo
+13,2,BI Analyst,Diploma,Small,CA,Part-time,"Python, SQL",55115.8,synthetic_demo
+10,3,Data Analyst,PhD,Medium,DE,Full-time,"Python, ML, Cloud",100977.91,synthetic_demo
+7,2,Data Engineer,PhD,Medium,IN,Contract,"Python, ML",43470.15,synthetic_demo
+1,3,Data Engineer,PhD,Medium,IN,Full-time,"SQL, Power BI, Cloud",34491.94,synthetic_demo
+4,2,ML Engineer,Bachelor,Medium,CA,Full-time,"Python, ML",83010.72,synthetic_demo
+5,3,BI Analyst,Bachelor,Large,US,Full-time,"Python, ML, Cloud",95438.19,synthetic_demo
+7,2,Data Analyst,Master,Small,IN,Part-time,"Python, ML",25190.93,synthetic_demo
+4,3,Python Developer,Diploma,Medium,IN,Contract,"SQL, Power BI, Cloud",8239.28,synthetic_demo
+13,3,Python Developer,Master,Large,US,Full-time,"Python, SQL, Cloud",133092.38,synthetic_demo
+14,2,Python Developer,Master,Medium,US,Full-time,"Python, SQL",136631.99,synthetic_demo
+5,3,BI Analyst,Master,Large,CA,Full-time,"Python, ML, Cloud",87207.82,synthetic_demo
+4,3,BI Analyst,Bachelor,Medium,CA,Full-time,"Python, SQL, Cloud",73446.22,synthetic_demo
+13,2,Python Developer,PhD,Large,DE,Full-time,"Python, SQL",115770.99,synthetic_demo
+7,3,Data Scientist,Master,Large,CA,Full-time,"Python, Git, Cloud",101925.03,synthetic_demo
+13,2,Python Developer,Master,Medium,IN,Full-time,"Python, Git",41773.27,synthetic_demo
+12,2,BI Analyst,Master,Large,DE,Full-time,"Python, TensorFlow",100880.64,synthetic_demo
+4,3,BI Analyst,Diploma,Small,GB,Full-time,"Python, TensorFlow, Cloud",60082.47,synthetic_demo
+3,3,ML Engineer,Master,Medium,GB,Full-time,"SQL, Power BI, Cloud",102951.67,synthetic_demo
+9,2,ML Engineer,Bachelor,Medium,IN,Full-time,"Python, SQL",46247.12,synthetic_demo
+9,3,BI Analyst,Diploma,Small,CA,Contract,"Python, TensorFlow, Cloud",98893.04,synthetic_demo
+6,3,Python Developer,Bachelor,Small,GB,Full-time,"SQL, Power BI, Cloud",61944.1,synthetic_demo
+11,2,ML Engineer,Diploma,Large,US,Full-time,"Python, SQL",146969.0,synthetic_demo
+3,3,Data Analyst,Master,Large,IN,Full-time,"Python, ML, Cloud",22043.3,synthetic_demo
+9,2,Data Engineer,Master,Large,DE,Full-time,"Python, SQL",97844.79,synthetic_demo
+7,2,Data Scientist,Diploma,Large,IN,Full-time,"SQL, Spark",34431.66,synthetic_demo
+14,2,BI Analyst,Master,Medium,DE,Contract,"SQL, Spark",101829.63,synthetic_demo
+4,2,Python Developer,PhD,Medium,US,Full-time,"SQL, Spark",91215.5,synthetic_demo
+6,3,Data Scientist,PhD,Small,US,Full-time,"Python, TensorFlow, Cloud",109140.53,synthetic_demo
+1,2,ML Engineer,Diploma,Small,CA,Full-time,"SQL, Spark",77801.49,synthetic_demo
+9,2,Data Scientist,Master,Large,DE,Full-time,"SQL, Power BI",105021.34,synthetic_demo
+10,2,Data Analyst,Master,Medium,DE,Full-time,"Python, SQL",85856.46,synthetic_demo
+2,2,Data Scientist,Diploma,Small,GB,Contract,"Python, TensorFlow",59835.29,synthetic_demo
+3,2,Data Analyst,Master,Small,IN,Contract,"Python, TensorFlow",24447.06,synthetic_demo
+9,2,Python Developer,Master,Medium,GB,Full-time,"SQL, Spark",84285.77,synthetic_demo
+15,2,ML Engineer,PhD,Medium,US,Full-time,"Python, SQL",172342.78,synthetic_demo
+8,2,BI Analyst,Master,Large,GB,Full-time,"Python, ML",90035.49,synthetic_demo
+6,2,Data Scientist,Diploma,Small,DE,Full-time,"Python, TensorFlow",85035.39,synthetic_demo
+4,2,Data Analyst,Bachelor,Large,CA,Full-time,"Python, Git",69363.05,synthetic_demo
+0,2,ML Engineer,Diploma,Small,DE,Contract,"Python, SQL",70664.82,synthetic_demo
+6,2,Python Developer,Master,Medium,US,Full-time,"Python, ML",95451.49,synthetic_demo
+12,3,Python Developer,Bachelor,Small,IN,Contract,"Python, Git, Cloud",36378.76,synthetic_demo
+15,3,Data Analyst,PhD,Medium,CA,Full-time,"SQL, Spark, Cloud",110796.71,synthetic_demo
+14,3,Data Analyst,Master,Small,DE,Full-time,"Python, Git, Cloud",87434.69,synthetic_demo
+3,3,ML Engineer,Bachelor,Medium,DE,Full-time,"SQL, Spark, Cloud",99159.58,synthetic_demo
+9,2,Data Scientist,PhD,Medium,IN,Full-time,"SQL, Spark",46863.37,synthetic_demo
+5,3,BI Analyst,PhD,Small,DE,Full-time,"SQL, Spark, Cloud",68486.43,synthetic_demo
+13,2,Data Analyst,Diploma,Small,US,Full-time,"Python, Git",115308.9,synthetic_demo
+4,2,BI Analyst,Master,Medium,GB,Full-time,"Python, ML",56086.14,synthetic_demo
+8,3,BI Analyst,PhD,Large,CA,Full-time,"Python, Git, Cloud",103018.32,synthetic_demo
+14,3,BI Analyst,Bachelor,Large,DE,Contract,"SQL, Spark, Cloud",117672.56,synthetic_demo
+3,2,ML Engineer,Diploma,Small,IN,Full-time,"Python, TensorFlow",25714.26,synthetic_demo
+13,2,Data Analyst,Master,Large,US,Contract,"Python, Git",132808.1,synthetic_demo
+4,3,Python Developer,PhD,Large,CA,Full-time,"Python, TensorFlow, Cloud",104874.8,synthetic_demo
+11,2,Data Scientist,Master,Small,GB,Full-time,"Python, Git",99466.53,synthetic_demo
+10,2,ML Engineer,PhD,Small,CA,Full-time,"Python, TensorFlow",121674.98,synthetic_demo
+13,2,ML Engineer,Master,Small,IN,Part-time,"SQL, Spark",34381.39,synthetic_demo
+9,3,Data Analyst,Master,Large,DE,Full-time,"SQL, Spark, Cloud",78914.69,synthetic_demo
+3,2,Data Engineer,Diploma,Large,CA,Full-time,"Python, ML",64890.28,synthetic_demo
+5,2,Data Analyst,PhD,Large,IN,Full-time,"Python, SQL",22011.32,synthetic_demo
+3,3,Data Scientist,Master,Small,US,Full-time,"Python, TensorFlow, Cloud",91699.55,synthetic_demo
+10,2,Data Engineer,Diploma,Small,US,Contract,"Python, ML",118962.59,synthetic_demo
+7,2,Data Analyst,PhD,Small,CA,Contract,"Python, Git",69405.66,synthetic_demo
+4,2,Data Engineer,Diploma,Small,IN,Full-time,"Python, ML",23884.48,synthetic_demo
+14,2,Data Scientist,Master,Small,GB,Contract,"Python, SQL",105185.67,synthetic_demo
+9,2,Data Engineer,Master,Small,DE,Full-time,"Python, ML",101223.96,synthetic_demo
+3,3,ML Engineer,PhD,Medium,IN,Full-time,"Python, Git, Cloud",45215.87,synthetic_demo
+12,3,Data Engineer,PhD,Medium,DE,Full-time,"Python, Git, Cloud",122794.96,synthetic_demo
+3,2,Data Analyst,Diploma,Large,CA,Full-time,"Python, ML",64345.15,synthetic_demo
+9,2,ML Engineer,Diploma,Medium,GB,Contract,"SQL, Power BI",101737.2,synthetic_demo
+10,2,Data Scientist,Master,Medium,CA,Full-time,"Python, TensorFlow",101721.04,synthetic_demo
+0,2,Data Analyst,Diploma,Large,US,Full-time,"Python, SQL",68574.53,synthetic_demo
+14,3,ML Engineer,Diploma,Small,GB,Full-time,"SQL, Power BI, Cloud",109074.19,synthetic_demo
+5,3,Data Scientist,PhD,Medium,GB,Part-time,"Python, ML, Cloud",59546.37,synthetic_demo
+2,2,BI Analyst,PhD,Large,DE,Full-time,"Python, ML",87771.43,synthetic_demo
+13,2,Data Engineer,PhD,Small,US,Full-time,"SQL, Spark",150197.39,synthetic_demo
+2,2,Data Engineer,PhD,Small,DE,Full-time,"Python, ML",77430.16,synthetic_demo
+9,3,BI Analyst,Bachelor,Medium,IN,Full-time,"Python, ML, Cloud",45194.76,synthetic_demo
+7,2,Data Scientist,Diploma,Medium,GB,Full-time,"SQL, Power BI",81292.66,synthetic_demo
+5,2,Data Analyst,Diploma,Large,DE,Full-time,"Python, ML",66036.43,synthetic_demo
+14,2,BI Analyst,Bachelor,Medium,GB,Full-time,"Python, Git",91563.49,synthetic_demo
+6,2,Python Developer,Bachelor,Large,DE,Full-time,"Python, TensorFlow",75789.08,synthetic_demo
+11,2,Data Analyst,Diploma,Medium,CA,Contract,"Python, Git",89329.42,synthetic_demo
+0,3,Python Developer,Diploma,Medium,CA,Full-time,"Python, Git, Cloud",55824.68,synthetic_demo
+8,2,Data Engineer,PhD,Large,IN,Full-time,"Python, ML",43299.0,synthetic_demo
+1,3,Data Analyst,Bachelor,Large,US,Full-time,"SQL, Spark, Cloud",72097.93,synthetic_demo
+9,2,Python Developer,PhD,Small,US,Full-time,"Python, TensorFlow",113677.17,synthetic_demo
+7,3,Data Engineer,Bachelor,Small,CA,Part-time,"SQL, Power BI, Cloud",56416.8,synthetic_demo
+3,3,Data Engineer,Master,Medium,IN,Full-time,"SQL, Power BI, Cloud",32906.07,synthetic_demo
+3,3,BI Analyst,Master,Large,CA,Full-time,"SQL, Spark, Cloud",86436.28,synthetic_demo
+5,2,Data Scientist,Master,Large,US,Full-time,"SQL, Power BI",114139.05,synthetic_demo
+10,3,Data Analyst,Bachelor,Small,DE,Full-time,"Python, TensorFlow, Cloud",76778.23,synthetic_demo
+5,2,ML Engineer,PhD,Medium,IN,Full-time,"Python, TensorFlow",34406.88,synthetic_demo
+2,2,Data Engineer,Diploma,Medium,CA,Full-time,"SQL, Spark",81031.1,synthetic_demo
+1,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, Git",64939.6,synthetic_demo
+2,2,Python Developer,Diploma,Small,IN,Full-time,"Python, ML",20357.9,synthetic_demo
+10,3,ML Engineer,PhD,Medium,GB,Full-time,"Python, SQL, Cloud",108018.92,synthetic_demo
+0,2,Data Scientist,PhD,Medium,GB,Full-time,"SQL, Power BI",66344.08,synthetic_demo
+1,2,Python Developer,Bachelor,Large,US,Part-time,"SQL, Power BI",52920.8,synthetic_demo
+12,3,Python Developer,Bachelor,Medium,DE,Full-time,"Python, ML, Cloud",87247.61,synthetic_demo
+2,3,ML Engineer,PhD,Small,DE,Contract,"Python, SQL, Cloud",86236.49,synthetic_demo
+7,2,BI Analyst,Diploma,Small,US,Contract,"SQL, Power BI",76622.33,synthetic_demo
+6,3,Data Scientist,PhD,Small,IN,Full-time,"Python, ML, Cloud",33268.5,synthetic_demo
+1,3,BI Analyst,Master,Small,GB,Full-time,"Python, TensorFlow, Cloud",56608.48,synthetic_demo
+3,2,ML Engineer,Bachelor,Small,DE,Contract,"Python, Git",82108.84,synthetic_demo
+11,2,Python Developer,PhD,Medium,CA,Full-time,"Python, ML",109512.51,synthetic_demo
+2,2,Data Scientist,Diploma,Small,US,Full-time,"Python, ML",75775.44,synthetic_demo
+8,2,Data Analyst,Master,Small,GB,Contract,"Python, SQL",77428.88,synthetic_demo
+4,2,ML Engineer,Bachelor,Large,GB,Contract,"Python, Git",91427.22,synthetic_demo
+6,3,Python Developer,PhD,Small,DE,Full-time,"SQL, Spark, Cloud",80703.37,synthetic_demo
+5,2,BI Analyst,Master,Small,CA,Contract,"Python, ML",87904.99,synthetic_demo
+15,2,ML Engineer,PhD,Large,GB,Contract,"Python, Git",145063.01,synthetic_demo
+9,2,BI Analyst,Diploma,Large,CA,Full-time,"Python, ML",81161.03,synthetic_demo
+15,2,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, ML",92758.6,synthetic_demo
+4,2,BI Analyst,PhD,Medium,CA,Full-time,"Python, ML",82005.17,synthetic_demo
+12,3,BI Analyst,Diploma,Medium,IN,Full-time,"SQL, Power BI, Cloud",55740.04,synthetic_demo
+8,3,Python Developer,Bachelor,Medium,CA,Full-time,"Python, Git, Cloud",84260.49,synthetic_demo
+15,2,Data Analyst,PhD,Small,DE,Full-time,"Python, ML",101587.42,synthetic_demo
+10,2,Data Scientist,PhD,Medium,US,Full-time,"Python, TensorFlow",138561.61,synthetic_demo
+5,3,Python Developer,Master,Small,CA,Contract,"SQL, Spark, Cloud",79184.55,synthetic_demo
+2,3,Data Engineer,Diploma,Medium,IN,Full-time,"SQL, Power BI, Cloud",28885.39,synthetic_demo
+11,2,Data Scientist,Master,Small,GB,Full-time,"Python, SQL",105527.78,synthetic_demo
+10,3,Python Developer,Master,Large,IN,Full-time,"Python, ML, Cloud",53671.99,synthetic_demo
+9,2,Python Developer,Diploma,Small,IN,Full-time,"Python, SQL",35966.5,synthetic_demo
+3,2,Python Developer,Master,Large,GB,Full-time,"Python, Git",70124.02,synthetic_demo
+14,2,Data Scientist,PhD,Medium,IN,Full-time,"Python, TensorFlow",50870.53,synthetic_demo
+1,2,Data Analyst,Diploma,Small,CA,Contract,"SQL, Power BI",38575.85,synthetic_demo
+12,2,ML Engineer,Bachelor,Large,US,Full-time,"Python, ML",147555.71,synthetic_demo
+9,2,Data Engineer,Bachelor,Medium,GB,Full-time,"Python, Git",106340.28,synthetic_demo
+13,3,Data Engineer,Bachelor,Small,DE,Full-time,"Python, Git, Cloud",96180.23,synthetic_demo
+12,2,Data Analyst,PhD,Small,US,Full-time,"Python, ML",106522.78,synthetic_demo
+6,2,ML Engineer,Diploma,Large,US,Full-time,"Python, TensorFlow",126179.99,synthetic_demo
+5,3,Data Scientist,Master,Large,US,Full-time,"Python, SQL, Cloud",119986.48,synthetic_demo
+2,3,Python Developer,Bachelor,Medium,IN,Full-time,"Python, Git, Cloud",18956.54,synthetic_demo
+13,3,Data Engineer,Diploma,Small,US,Full-time,"Python, Git, Cloud",137518.0,synthetic_demo
+7,2,Data Scientist,Master,Small,US,Full-time,"SQL, Power BI",111719.38,synthetic_demo
+7,2,BI Analyst,Diploma,Large,US,Contract,"Python, SQL",94992.89,synthetic_demo
+13,2,Data Scientist,PhD,Large,US,Full-time,"SQL, Spark",156676.96,synthetic_demo
+6,3,Data Scientist,Master,Large,IN,Contract,"Python, SQL, Cloud",49642.64,synthetic_demo
+2,2,Python Developer,Bachelor,Small,IN,Contract,"Python, Git",10295.11,synthetic_demo
+4,2,ML Engineer,Bachelor,Large,GB,Full-time,"Python, TensorFlow",90497.59,synthetic_demo
+9,2,Data Analyst,PhD,Large,DE,Contract,"Python, ML",100451.41,synthetic_demo
+10,3,Data Analyst,Master,Small,US,Full-time,"Python, SQL, Cloud",109365.77,synthetic_demo
+11,3,Python Developer,Master,Small,IN,Full-time,"Python, Git, Cloud",41989.92,synthetic_demo
+1,3,Python Developer,Master,Medium,CA,Contract,"Python, SQL, Cloud",73713.82,synthetic_demo
+2,2,Data Analyst,Diploma,Small,US,Full-time,"Python, TensorFlow",52803.67,synthetic_demo
+0,2,Data Analyst,Master,Medium,DE,Contract,"Python, TensorFlow",51081.36,synthetic_demo
+2,2,Python Developer,PhD,Medium,CA,Full-time,"Python, Git",87669.97,synthetic_demo
+5,3,BI Analyst,Master,Large,IN,Part-time,"Python, ML, Cloud",22091.87,synthetic_demo
+4,2,Data Engineer,Diploma,Small,CA,Full-time,"SQL, Spark",71171.02,synthetic_demo
+6,2,ML Engineer,Diploma,Large,US,Full-time,"SQL, Spark",122234.87,synthetic_demo
+5,3,Python Developer,Master,Small,IN,Full-time,"SQL, Power BI, Cloud",30059.9,synthetic_demo
+9,2,Data Engineer,PhD,Medium,IN,Full-time,"Python, ML",48428.48,synthetic_demo
+14,2,BI Analyst,Diploma,Small,US,Part-time,"Python, ML",47385.32,synthetic_demo
+13,2,ML Engineer,Diploma,Medium,DE,Contract,"Python, TensorFlow",120270.97,synthetic_demo
+9,2,Data Scientist,Master,Medium,CA,Part-time,"Python, SQL",62504.18,synthetic_demo
+9,2,ML Engineer,Bachelor,Medium,GB,Part-time,"Python, ML",59724.96,synthetic_demo
+7,3,Data Analyst,Diploma,Small,DE,Full-time,"Python, SQL, Cloud",61693.19,synthetic_demo
+14,3,Data Scientist,Diploma,Small,GB,Full-time,"Python, ML, Cloud",111245.12,synthetic_demo
+5,3,Data Scientist,PhD,Small,IN,Contract,"Python, ML, Cloud",34229.14,synthetic_demo
+2,3,BI Analyst,PhD,Small,GB,Full-time,"SQL, Power BI, Cloud",64615.86,synthetic_demo
+13,2,ML Engineer,Diploma,Small,US,Part-time,"Python, SQL",61761.8,synthetic_demo
+12,2,Python Developer,Master,Large,GB,Full-time,"Python, TensorFlow",116164.13,synthetic_demo
+15,2,ML Engineer,Bachelor,Medium,US,Full-time,"Python, ML",157993.54,synthetic_demo
+12,2,Data Engineer,Master,Medium,GB,Full-time,"Python, SQL",99760.11,synthetic_demo
+6,3,Data Analyst,Bachelor,Medium,GB,Full-time,"Python, TensorFlow, Cloud",62908.84,synthetic_demo
+14,2,ML Engineer,PhD,Medium,GB,Full-time,"SQL, Spark",119150.98,synthetic_demo
+11,2,Data Scientist,PhD,Small,GB,Full-time,"Python, Git",104808.04,synthetic_demo
+3,3,BI Analyst,Bachelor,Medium,US,Full-time,"SQL, Power BI, Cloud",70213.0,synthetic_demo
+4,2,Data Scientist,PhD,Medium,US,Full-time,"SQL, Spark",115070.08,synthetic_demo
+12,3,Data Engineer,Bachelor,Small,CA,Full-time,"Python, ML, Cloud",104702.81,synthetic_demo
+1,2,Data Analyst,Diploma,Small,GB,Full-time,"Python, Git",35048.38,synthetic_demo
+9,2,Data Scientist,Bachelor,Medium,US,Full-time,"Python, Git",104471.42,synthetic_demo
+1,2,Python Developer,Diploma,Medium,IN,Contract,"Python, ML",30314.97,synthetic_demo
+5,2,Data Scientist,Master,Small,DE,Contract,"Python, ML",85636.99,synthetic_demo
+11,3,Python Developer,PhD,Medium,GB,Full-time,"Python, SQL, Cloud",93853.32,synthetic_demo
+11,2,BI Analyst,Diploma,Small,GB,Full-time,"SQL, Power BI",70221.74,synthetic_demo
+13,2,Data Engineer,PhD,Medium,CA,Full-time,"SQL, Spark",128156.82,synthetic_demo
+9,2,BI Analyst,Master,Large,IN,Contract,"Python, TensorFlow",45476.25,synthetic_demo
+9,3,Python Developer,Diploma,Medium,DE,Full-time,"Python, SQL, Cloud",79656.54,synthetic_demo
+14,2,Data Analyst,Master,Medium,US,Full-time,"Python, SQL",133298.28,synthetic_demo
+1,2,Data Scientist,PhD,Large,CA,Full-time,"SQL, Power BI",98044.92,synthetic_demo
+1,2,BI Analyst,Diploma,Large,CA,Full-time,"SQL, Spark",45755.48,synthetic_demo
+0,2,Python Developer,PhD,Medium,GB,Full-time,"Python, Git",54073.82,synthetic_demo
+1,3,Data Engineer,Master,Small,GB,Part-time,"Python, Git, Cloud",34708.59,synthetic_demo
+12,2,Python Developer,Master,Small,IN,Contract,"Python, SQL",44267.07,synthetic_demo
+10,3,Python Developer,Diploma,Small,GB,Full-time,"SQL, Power BI, Cloud",77664.22,synthetic_demo
+10,2,Data Analyst,Diploma,Large,CA,Part-time,"Python, SQL",51169.21,synthetic_demo
+14,2,Data Analyst,Bachelor,Medium,IN,Full-time,"Python, Git",41665.65,synthetic_demo
+10,2,ML Engineer,PhD,Small,US,Part-time,"Python, ML",83717.85,synthetic_demo
+0,3,Data Scientist,Diploma,Medium,IN,Full-time,"Python, Git, Cloud",47404.94,synthetic_demo
+2,3,Data Scientist,PhD,Medium,GB,Full-time,"Python, ML, Cloud",84260.52,synthetic_demo
+11,2,ML Engineer,Master,Large,DE,Full-time,"Python, TensorFlow",105392.74,synthetic_demo
+5,3,Data Engineer,Diploma,Large,DE,Contract,"Python, Git, Cloud",96425.1,synthetic_demo
+3,2,Data Scientist,Master,Small,CA,Full-time,"Python, Git",83637.91,synthetic_demo
+15,3,ML Engineer,Diploma,Large,US,Contract,"Python, TensorFlow, Cloud",157386.2,synthetic_demo
+14,2,Python Developer,Diploma,Large,CA,Full-time,"Python, Git",101688.73,synthetic_demo
+2,2,ML Engineer,Bachelor,Small,DE,Full-time,"Python, Git",78551.02,synthetic_demo
+10,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, TensorFlow",111340.76,synthetic_demo
+8,3,Data Engineer,Master,Large,DE,Contract,"Python, Git, Cloud",113518.84,synthetic_demo
+8,2,Python Developer,Diploma,Small,CA,Full-time,"Python, Git",76220.37,synthetic_demo
+4,2,Data Scientist,Master,Small,IN,Full-time,"Python, TensorFlow",26455.52,synthetic_demo
+11,2,ML Engineer,Bachelor,Small,GB,Full-time,"Python, TensorFlow",117606.14,synthetic_demo
+8,3,ML Engineer,PhD,Large,IN,Full-time,"Python, Git, Cloud",54174.78,synthetic_demo
+8,2,Data Engineer,Bachelor,Small,DE,Full-time,"SQL, Power BI",93270.67,synthetic_demo
+6,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, ML",80349.88,synthetic_demo
+15,2,Python Developer,Diploma,Small,CA,Full-time,"Python, SQL",86703.01,synthetic_demo
+0,2,Data Analyst,Diploma,Small,GB,Contract,"Python, SQL",39251.2,synthetic_demo
+8,2,ML Engineer,Diploma,Small,GB,Full-time,"SQL, Spark",75704.26,synthetic_demo
+10,3,BI Analyst,PhD,Small,IN,Full-time,"Python, Git, Cloud",51740.96,synthetic_demo
+10,3,Data Engineer,PhD,Small,GB,Full-time,"Python, SQL, Cloud",91436.14,synthetic_demo
+9,3,Data Engineer,Master,Small,US,Full-time,"Python, Git, Cloud",128965.77,synthetic_demo
+12,3,ML Engineer,PhD,Large,IN,Full-time,"Python, TensorFlow, Cloud",61170.1,synthetic_demo
+13,2,Python Developer,Diploma,Small,US,Full-time,"SQL, Power BI",103817.35,synthetic_demo
+0,2,Data Engineer,PhD,Large,IN,Contract,"Python, SQL",33447.37,synthetic_demo
+13,2,Data Scientist,PhD,Small,CA,Full-time,"Python, SQL",117518.12,synthetic_demo
+10,2,Data Engineer,Bachelor,Medium,GB,Full-time,"Python, ML",116247.87,synthetic_demo
+8,2,Data Engineer,PhD,Small,CA,Full-time,"Python, ML",100361.46,synthetic_demo
+13,2,Python Developer,Bachelor,Small,GB,Full-time,"Python, TensorFlow",94455.94,synthetic_demo
+8,2,Data Scientist,Master,Small,GB,Contract,"Python, Git",91624.47,synthetic_demo
+15,3,Data Analyst,PhD,Small,DE,Full-time,"Python, ML, Cloud",106042.85,synthetic_demo
+3,2,Data Analyst,PhD,Medium,CA,Contract,"SQL, Spark",79854.56,synthetic_demo
+2,3,Python Developer,Master,Large,DE,Full-time,"Python, SQL, Cloud",65831.74,synthetic_demo
+5,2,Data Engineer,Diploma,Medium,DE,Full-time,"Python, TensorFlow",74295.12,synthetic_demo
+6,2,Data Engineer,Bachelor,Medium,DE,Full-time,"SQL, Spark",74325.61,synthetic_demo
+0,2,BI Analyst,Bachelor,Small,DE,Full-time,"Python, TensorFlow",66626.85,synthetic_demo
+12,2,Data Analyst,Bachelor,Small,IN,Full-time,"SQL, Spark",28999.63,synthetic_demo
+8,2,Python Developer,Master,Large,US,Full-time,"SQL, Power BI",102686.45,synthetic_demo
+2,2,BI Analyst,Bachelor,Medium,DE,Full-time,"SQL, Spark",62181.69,synthetic_demo
+10,2,Data Engineer,PhD,Medium,GB,Full-time,"Python, SQL",114664.07,synthetic_demo
+1,2,Data Engineer,Master,Large,CA,Contract,"SQL, Power BI",88425.09,synthetic_demo
+9,2,Python Developer,Diploma,Large,US,Contract,"SQL, Power BI",117069.08,synthetic_demo
+0,2,Data Engineer,Bachelor,Medium,CA,Contract,"SQL, Spark",87406.27,synthetic_demo
+12,3,ML Engineer,Diploma,Large,DE,Full-time,"Python, SQL, Cloud",127204.5,synthetic_demo
+2,2,BI Analyst,Master,Large,GB,Contract,"Python, Git",68124.59,synthetic_demo
+2,3,Python Developer,PhD,Large,US,Contract,"SQL, Power BI, Cloud",120633.13,synthetic_demo
+14,3,Data Engineer,Bachelor,Small,GB,Full-time,"Python, TensorFlow, Cloud",106644.32,synthetic_demo
+15,3,BI Analyst,Master,Large,GB,Full-time,"SQL, Power BI, Cloud",115790.15,synthetic_demo
+7,2,ML Engineer,Diploma,Small,CA,Part-time,"Python, Git",49100.52,synthetic_demo
+6,2,Python Developer,PhD,Small,IN,Full-time,"Python, ML",40453.05,synthetic_demo
+13,3,Data Analyst,Diploma,Small,IN,Full-time,"Python, SQL, Cloud",40659.15,synthetic_demo
+12,3,Data Scientist,Bachelor,Large,CA,Full-time,"SQL, Spark, Cloud",115837.03,synthetic_demo
+5,3,Python Developer,Diploma,Large,IN,Full-time,"Python, TensorFlow, Cloud",31898.69,synthetic_demo
+14,2,ML Engineer,Bachelor,Small,GB,Full-time,"Python, SQL",110991.02,synthetic_demo
+10,3,Python Developer,PhD,Medium,DE,Contract,"Python, SQL, Cloud",106690.84,synthetic_demo
+9,2,Data Analyst,PhD,Small,DE,Contract,"Python, SQL",96123.43,synthetic_demo
+5,2,BI Analyst,Bachelor,Large,CA,Full-time,"Python, SQL",58174.58,synthetic_demo
+15,2,Data Scientist,PhD,Medium,GB,Full-time,"Python, SQL",121938.26,synthetic_demo
+8,2,Data Engineer,PhD,Small,GB,Contract,"SQL, Power BI",90970.95,synthetic_demo
+15,3,Data Scientist,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",140820.08,synthetic_demo
+4,2,ML Engineer,Bachelor,Large,GB,Full-time,"Python, TensorFlow",89919.54,synthetic_demo
+13,2,Data Engineer,Master,Small,IN,Full-time,"Python, SQL",37118.23,synthetic_demo
+1,2,BI Analyst,Bachelor,Small,GB,Full-time,"Python, ML",28685.95,synthetic_demo
+4,3,Data Analyst,Master,Medium,IN,Full-time,"Python, Git, Cloud",11639.0,synthetic_demo
+15,3,Data Scientist,PhD,Small,DE,Full-time,"Python, ML, Cloud",125391.14,synthetic_demo
+1,2,Python Developer,Master,Medium,IN,Full-time,"SQL, Spark",33407.35,synthetic_demo
+14,2,Python Developer,Diploma,Large,CA,Full-time,"Python, Git",104566.21,synthetic_demo
+6,3,BI Analyst,Bachelor,Small,GB,Full-time,"Python, TensorFlow, Cloud",60685.01,synthetic_demo
+11,2,Data Analyst,Bachelor,Medium,DE,Full-time,"Python, TensorFlow",80193.32,synthetic_demo
+9,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, TensorFlow",109429.09,synthetic_demo
+6,2,Data Engineer,Diploma,Medium,CA,Part-time,"Python, TensorFlow",59153.28,synthetic_demo
+5,2,BI Analyst,Diploma,Medium,US,Full-time,"Python, SQL",82350.46,synthetic_demo
+3,2,Python Developer,Bachelor,Large,US,Full-time,"Python, Git",75842.04,synthetic_demo
+13,3,Data Analyst,Bachelor,Small,DE,Full-time,"Python, ML, Cloud",86013.61,synthetic_demo
+12,2,ML Engineer,PhD,Small,DE,Part-time,"Python, TensorFlow",70892.11,synthetic_demo
+2,3,Data Scientist,Diploma,Large,IN,Full-time,"Python, TensorFlow, Cloud",26250.74,synthetic_demo
+0,3,Data Engineer,Master,Large,IN,Full-time,"Python, TensorFlow, Cloud",37830.0,synthetic_demo
+8,2,Data Engineer,Master,Large,IN,Full-time,"Python, ML",34877.83,synthetic_demo
+9,2,Data Scientist,Bachelor,Small,GB,Full-time,"SQL, Spark",80829.82,synthetic_demo
+7,2,Data Scientist,Master,Medium,GB,Full-time,"SQL, Power BI",80811.95,synthetic_demo
+5,2,ML Engineer,Bachelor,Small,CA,Full-time,"Python, TensorFlow",83324.35,synthetic_demo
+10,3,BI Analyst,Bachelor,Small,GB,Full-time,"Python, SQL, Cloud",88866.17,synthetic_demo
+15,2,Data Scientist,PhD,Large,IN,Full-time,"SQL, Spark",51731.91,synthetic_demo
+6,2,ML Engineer,Master,Medium,IN,Contract,"SQL, Power BI",64718.53,synthetic_demo
+7,3,BI Analyst,PhD,Small,US,Full-time,"SQL, Power BI, Cloud",98290.19,synthetic_demo
+7,3,Python Developer,Master,Large,US,Contract,"Python, SQL, Cloud",116709.64,synthetic_demo
+7,3,Python Developer,Bachelor,Small,CA,Full-time,"SQL, Spark, Cloud",66323.36,synthetic_demo
+3,2,Data Engineer,PhD,Medium,US,Full-time,"Python, Git",105465.77,synthetic_demo
+6,2,Python Developer,Master,Small,DE,Full-time,"SQL, Power BI",65690.9,synthetic_demo
+5,2,Data Scientist,Master,Large,GB,Contract,"Python, Git",111191.45,synthetic_demo
+2,3,Data Engineer,Bachelor,Large,IN,Full-time,"Python, Git, Cloud",19180.77,synthetic_demo
+3,2,Python Developer,Diploma,Medium,DE,Full-time,"SQL, Spark",48640.23,synthetic_demo
+11,3,Data Analyst,Master,Large,US,Full-time,"Python, TensorFlow, Cloud",111925.14,synthetic_demo
+15,2,Data Analyst,Diploma,Small,US,Full-time,"Python, Git",121913.97,synthetic_demo
+7,2,BI Analyst,PhD,Medium,DE,Full-time,"Python, ML",94129.03,synthetic_demo
+9,2,Data Engineer,Master,Small,DE,Full-time,"SQL, Power BI",90897.64,synthetic_demo
+8,2,Data Scientist,Master,Medium,DE,Full-time,"Python, Git",79749.49,synthetic_demo
+2,2,ML Engineer,PhD,Large,GB,Contract,"SQL, Power BI",113261.76,synthetic_demo
+4,2,ML Engineer,Diploma,Medium,DE,Full-time,"SQL, Power BI",85698.71,synthetic_demo
+12,3,BI Analyst,PhD,Large,US,Full-time,"Python, Git, Cloud",131910.54,synthetic_demo
+8,2,Data Analyst,Diploma,Medium,GB,Full-time,"Python, TensorFlow",64703.96,synthetic_demo
+13,2,BI Analyst,Diploma,Medium,CA,Full-time,"Python, TensorFlow",87623.96,synthetic_demo
+15,3,Data Scientist,Master,Large,DE,Full-time,"Python, ML, Cloud",128733.06,synthetic_demo
+4,2,Data Scientist,Diploma,Medium,GB,Contract,"Python, Git",75237.51,synthetic_demo
+2,2,Data Engineer,Bachelor,Large,GB,Full-time,"Python, ML",71449.18,synthetic_demo
+2,2,ML Engineer,PhD,Medium,DE,Full-time,"Python, ML",87867.69,synthetic_demo
+12,3,ML Engineer,Master,Small,US,Contract,"SQL, Spark, Cloud",164270.64,synthetic_demo
+0,2,Data Analyst,Bachelor,Medium,US,Full-time,"Python, ML",48175.28,synthetic_demo
+10,2,ML Engineer,Bachelor,Small,GB,Full-time,"Python, SQL",107898.39,synthetic_demo
+8,2,Data Engineer,Diploma,Small,US,Full-time,"Python, TensorFlow",96684.88,synthetic_demo
+5,3,Data Analyst,PhD,Medium,CA,Full-time,"Python, Git, Cloud",77187.44,synthetic_demo
+1,2,Data Scientist,Bachelor,Medium,US,Full-time,"Python, TensorFlow",86187.52,synthetic_demo
+1,2,Data Scientist,PhD,Large,GB,Full-time,"SQL, Spark",88004.86,synthetic_demo
+13,2,BI Analyst,Bachelor,Medium,CA,Contract,"Python, TensorFlow",107564.21,synthetic_demo
+3,2,BI Analyst,Bachelor,Small,IN,Full-time,"Python, Git",25303.95,synthetic_demo
+4,2,Data Analyst,Bachelor,Small,DE,Full-time,"Python, TensorFlow",45078.18,synthetic_demo
+7,3,Python Developer,Bachelor,Large,DE,Full-time,"SQL, Spark, Cloud",98084.35,synthetic_demo
+11,3,Data Scientist,PhD,Small,US,Contract,"SQL, Spark, Cloud",133017.5,synthetic_demo
+15,2,Data Engineer,Diploma,Large,CA,Full-time,"Python, TensorFlow",127373.47,synthetic_demo
+1,3,Data Engineer,Bachelor,Small,DE,Full-time,"Python, Git, Cloud",83347.41,synthetic_demo
+12,2,Python Developer,Bachelor,Medium,DE,Full-time,"SQL, Power BI",90299.41,synthetic_demo
+4,3,BI Analyst,Bachelor,Medium,GB,Part-time,"Python, SQL, Cloud",31823.45,synthetic_demo
+13,2,Data Scientist,PhD,Small,IN,Full-time,"SQL, Power BI",35640.2,synthetic_demo
+5,2,Data Scientist,Bachelor,Medium,CA,Full-time,"SQL, Power BI",83241.97,synthetic_demo
+12,2,BI Analyst,Bachelor,Small,DE,Full-time,"SQL, Power BI",96226.8,synthetic_demo
+12,3,Python Developer,Bachelor,Small,CA,Full-time,"Python, ML, Cloud",88832.22,synthetic_demo
+11,2,Data Engineer,Diploma,Medium,CA,Full-time,"Python, ML",107299.79,synthetic_demo
+0,3,ML Engineer,Diploma,Small,US,Part-time,"Python, TensorFlow, Cloud",44405.46,synthetic_demo
+8,2,Data Analyst,Bachelor,Small,IN,Part-time,"Python, ML",8748.55,synthetic_demo
+7,2,Data Engineer,PhD,Small,GB,Full-time,"Python, SQL",87846.58,synthetic_demo
+14,3,Data Scientist,Bachelor,Small,US,Full-time,"SQL, Power BI, Cloud",134177.09,synthetic_demo
+0,2,BI Analyst,Bachelor,Medium,US,Full-time,"Python, Git",73884.17,synthetic_demo
+13,2,Data Analyst,Diploma,Small,DE,Full-time,"Python, SQL",83562.53,synthetic_demo
+14,3,Data Engineer,PhD,Small,US,Full-time,"Python, TensorFlow, Cloud",144075.93,synthetic_demo
+7,2,Data Engineer,Diploma,Large,CA,Full-time,"SQL, Spark",93502.24,synthetic_demo
+11,2,Data Scientist,Bachelor,Medium,DE,Full-time,"SQL, Spark",114224.89,synthetic_demo
+12,2,BI Analyst,Master,Large,US,Contract,"SQL, Power BI",146456.72,synthetic_demo
+2,2,Data Scientist,Master,Medium,CA,Full-time,"Python, ML",56556.3,synthetic_demo
+8,2,Data Scientist,PhD,Small,CA,Full-time,"Python, Git",110865.11,synthetic_demo
+4,3,BI Analyst,Master,Small,US,Full-time,"Python, TensorFlow, Cloud",87524.98,synthetic_demo
+2,3,ML Engineer,Diploma,Large,US,Contract,"Python, SQL, Cloud",117123.46,synthetic_demo
+0,3,Data Scientist,Master,Large,GB,Full-time,"Python, ML, Cloud",89415.39,synthetic_demo
+2,3,Python Developer,Master,Medium,US,Full-time,"SQL, Power BI, Cloud",80825.02,synthetic_demo
+4,2,ML Engineer,Bachelor,Small,US,Full-time,"Python, TensorFlow",99796.84,synthetic_demo
+9,3,Data Engineer,Master,Small,IN,Full-time,"Python, Git, Cloud",44303.69,synthetic_demo
+9,2,Data Engineer,Bachelor,Large,GB,Full-time,"Python, ML",105373.2,synthetic_demo
+6,3,Data Analyst,PhD,Small,CA,Full-time,"Python, Git, Cloud",76559.26,synthetic_demo
+1,3,Data Analyst,Bachelor,Small,IN,Contract,"Python, SQL, Cloud",19045.59,synthetic_demo
+15,2,Data Engineer,PhD,Large,GB,Full-time,"SQL, Spark",123336.36,synthetic_demo
+15,2,Python Developer,PhD,Large,IN,Full-time,"Python, TensorFlow",53444.08,synthetic_demo
+13,2,Python Developer,Diploma,Small,CA,Contract,"Python, Git",107314.76,synthetic_demo
+13,2,BI Analyst,Bachelor,Medium,IN,Full-time,"Python, ML",36336.11,synthetic_demo
+2,2,Data Analyst,Master,Medium,DE,Full-time,"SQL, Power BI",59227.79,synthetic_demo
+14,2,Data Analyst,Master,Medium,US,Full-time,"Python, Git",123615.39,synthetic_demo
+14,3,Python Developer,Master,Medium,GB,Full-time,"Python, TensorFlow, Cloud",106041.43,synthetic_demo
+13,3,BI Analyst,Master,Medium,US,Full-time,"Python, ML, Cloud",124276.29,synthetic_demo
+8,3,Data Engineer,Diploma,Small,IN,Part-time,"SQL, Spark, Cloud",11630.19,synthetic_demo
+7,3,BI Analyst,Master,Small,GB,Full-time,"SQL, Spark, Cloud",81407.22,synthetic_demo
+13,2,Data Engineer,Diploma,Small,US,Full-time,"SQL, Spark",103926.04,synthetic_demo
+13,2,ML Engineer,PhD,Medium,IN,Full-time,"Python, TensorFlow",49898.51,synthetic_demo
+2,3,Data Analyst,Master,Medium,US,Full-time,"Python, TensorFlow, Cloud",73340.51,synthetic_demo
+9,2,Data Analyst,PhD,Large,GB,Contract,"SQL, Spark",104277.17,synthetic_demo
+15,3,Data Engineer,Bachelor,Small,DE,Full-time,"SQL, Spark, Cloud",126699.92,synthetic_demo
+5,3,Data Analyst,Master,Small,CA,Full-time,"Python, SQL, Cloud",55236.0,synthetic_demo
+8,3,Data Analyst,Diploma,Medium,US,Full-time,"Python, Git, Cloud",85966.26,synthetic_demo
+14,2,Data Engineer,Master,Medium,DE,Full-time,"Python, SQL",120105.35,synthetic_demo
+3,2,BI Analyst,Diploma,Small,IN,Contract,"SQL, Spark",22454.56,synthetic_demo
+10,2,Python Developer,Bachelor,Large,IN,Contract,"Python, TensorFlow",48169.69,synthetic_demo
+9,2,Data Analyst,Diploma,Medium,DE,Full-time,"SQL, Power BI",75229.14,synthetic_demo
+8,2,Data Analyst,Bachelor,Medium,GB,Full-time,"Python, Git",82577.98,synthetic_demo
+0,2,Data Scientist,PhD,Medium,US,Full-time,"SQL, Spark",90877.73,synthetic_demo
+13,2,Data Scientist,Master,Medium,CA,Full-time,"Python, ML",115367.36,synthetic_demo
+8,3,Data Scientist,PhD,Large,DE,Full-time,"Python, ML, Cloud",107615.57,synthetic_demo
+10,2,Data Scientist,Master,Medium,DE,Contract,"Python, TensorFlow",109710.17,synthetic_demo
+15,3,Data Analyst,PhD,Medium,DE,Full-time,"Python, Git, Cloud",99248.67,synthetic_demo
+1,3,Data Analyst,PhD,Medium,IN,Full-time,"Python, ML, Cloud",13207.06,synthetic_demo
+15,3,Data Analyst,Master,Medium,DE,Full-time,"SQL, Power BI, Cloud",113399.26,synthetic_demo
+8,2,ML Engineer,PhD,Small,CA,Full-time,"SQL, Power BI",129610.8,synthetic_demo
+9,3,Data Engineer,Bachelor,Small,CA,Full-time,"SQL, Power BI, Cloud",104683.07,synthetic_demo
+10,2,Data Scientist,Master,Large,DE,Full-time,"SQL, Power BI",96030.13,synthetic_demo
+5,2,Data Analyst,Master,Medium,CA,Full-time,"Python, SQL",72859.7,synthetic_demo
+15,2,ML Engineer,Master,Large,DE,Full-time,"Python, TensorFlow",132654.13,synthetic_demo
+5,3,Data Analyst,Diploma,Small,US,Full-time,"Python, ML, Cloud",68513.97,synthetic_demo
+14,2,Python Developer,Master,Small,US,Full-time,"Python, ML",123985.32,synthetic_demo
+0,2,Python Developer,Master,Medium,CA,Full-time,"SQL, Spark",48744.52,synthetic_demo
+5,3,Data Analyst,Bachelor,Small,GB,Full-time,"SQL, Spark, Cloud",65300.86,synthetic_demo
+1,2,BI Analyst,Diploma,Small,DE,Full-time,"SQL, Spark",37827.6,synthetic_demo
+15,2,Python Developer,Diploma,Medium,CA,Full-time,"Python, ML",114218.2,synthetic_demo
+5,3,ML Engineer,Diploma,Small,CA,Full-time,"Python, ML, Cloud",96446.23,synthetic_demo
+0,2,Data Engineer,Diploma,Medium,GB,Full-time,"SQL, Power BI",56631.6,synthetic_demo
+5,2,BI Analyst,Bachelor,Medium,CA,Full-time,"Python, Git",64138.84,synthetic_demo
+5,2,Data Engineer,Master,Large,IN,Full-time,"SQL, Spark",45325.58,synthetic_demo
+10,2,Data Analyst,Bachelor,Small,CA,Full-time,"SQL, Spark",82758.04,synthetic_demo
+8,2,ML Engineer,PhD,Medium,IN,Full-time,"Python, ML",44179.12,synthetic_demo
+15,2,Data Analyst,PhD,Small,GB,Full-time,"Python, Git",96657.46,synthetic_demo
+11,3,Data Analyst,Bachelor,Large,DE,Full-time,"SQL, Spark, Cloud",105107.4,synthetic_demo
+7,2,BI Analyst,PhD,Medium,IN,Full-time,"SQL, Spark",27197.98,synthetic_demo
+11,2,BI Analyst,Diploma,Large,DE,Full-time,"SQL, Power BI",98999.08,synthetic_demo
+10,2,BI Analyst,Master,Large,US,Full-time,"Python, TensorFlow",105403.06,synthetic_demo
+14,2,Data Scientist,Master,Medium,IN,Full-time,"Python, ML",53350.55,synthetic_demo
+9,2,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, ML",82915.44,synthetic_demo
+5,3,BI Analyst,PhD,Small,DE,Full-time,"SQL, Power BI, Cloud",81292.63,synthetic_demo
+3,2,BI Analyst,Diploma,Large,US,Part-time,"Python, Git",40108.36,synthetic_demo
+12,3,ML Engineer,Diploma,Small,DE,Full-time,"SQL, Spark, Cloud",108273.5,synthetic_demo
+0,2,Data Engineer,Diploma,Small,US,Contract,"Python, ML",68275.58,synthetic_demo
+13,2,Data Analyst,Diploma,Large,GB,Contract,"Python, TensorFlow",73463.04,synthetic_demo
+14,2,Data Analyst,PhD,Medium,US,Contract,"SQL, Spark",125301.89,synthetic_demo
+0,2,Data Analyst,Master,Small,GB,Full-time,"SQL, Spark",44021.93,synthetic_demo
+11,3,ML Engineer,PhD,Small,DE,Full-time,"SQL, Power BI, Cloud",124018.52,synthetic_demo
+8,2,Data Analyst,PhD,Large,GB,Full-time,"SQL, Power BI",101366.73,synthetic_demo
+4,3,Data Analyst,PhD,Medium,DE,Full-time,"SQL, Power BI, Cloud",83828.6,synthetic_demo
+1,2,ML Engineer,PhD,Small,GB,Full-time,"SQL, Spark",81106.45,synthetic_demo
+14,3,Data Scientist,Bachelor,Medium,US,Full-time,"Python, ML, Cloud",129760.27,synthetic_demo
+15,3,BI Analyst,Bachelor,Medium,IN,Full-time,"Python, ML, Cloud",35276.46,synthetic_demo
+3,2,Data Scientist,PhD,Medium,DE,Full-time,"Python, TensorFlow",70031.22,synthetic_demo
+2,3,BI Analyst,Diploma,Medium,IN,Full-time,"Python, TensorFlow, Cloud",23107.32,synthetic_demo
+0,2,Data Analyst,Master,Medium,US,Full-time,"Python, Git",50446.95,synthetic_demo
+11,2,Data Analyst,Bachelor,Medium,CA,Full-time,"Python, ML",74367.2,synthetic_demo
+7,2,ML Engineer,Diploma,Small,GB,Full-time,"SQL, Power BI",89841.8,synthetic_demo
+13,2,Data Scientist,Master,Large,DE,Full-time,"Python, ML",137902.44,synthetic_demo
+4,2,Data Scientist,Bachelor,Small,DE,Full-time,"Python, ML",66700.14,synthetic_demo
+12,3,ML Engineer,Diploma,Large,US,Full-time,"Python, ML, Cloud",136519.13,synthetic_demo
+0,3,Python Developer,Diploma,Medium,DE,Full-time,"Python, ML, Cloud",48960.01,synthetic_demo
+0,3,ML Engineer,Diploma,Medium,DE,Full-time,"SQL, Spark, Cloud",72318.69,synthetic_demo
+9,2,Data Engineer,PhD,Large,US,Contract,"SQL, Spark",148520.28,synthetic_demo
+11,3,ML Engineer,Diploma,Small,IN,Full-time,"SQL, Spark, Cloud",55341.44,synthetic_demo
+13,2,Data Engineer,Bachelor,Small,DE,Full-time,"SQL, Power BI",120086.83,synthetic_demo
+4,2,ML Engineer,Diploma,Medium,GB,Full-time,"SQL, Spark",84374.01,synthetic_demo
+10,3,ML Engineer,PhD,Small,GB,Full-time,"Python, ML, Cloud",116354.64,synthetic_demo
+11,2,ML Engineer,Bachelor,Large,GB,Contract,"Python, SQL",128748.24,synthetic_demo
+12,2,ML Engineer,Master,Large,IN,Full-time,"SQL, Spark",39628.52,synthetic_demo
+9,2,BI Analyst,Diploma,Large,US,Contract,"Python, Git",105552.23,synthetic_demo
+2,2,Data Analyst,Diploma,Medium,IN,Full-time,"Python, TensorFlow",26362.27,synthetic_demo
+6,3,Data Analyst,Master,Large,CA,Full-time,"Python, ML, Cloud",82609.68,synthetic_demo
+8,3,Data Scientist,Bachelor,Large,US,Full-time,"SQL, Spark, Cloud",128865.2,synthetic_demo
+15,2,BI Analyst,Diploma,Large,GB,Full-time,"Python, ML",106276.33,synthetic_demo
+5,3,ML Engineer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",105646.01,synthetic_demo
+10,2,Data Engineer,Master,Medium,GB,Full-time,"Python, ML",104915.64,synthetic_demo
+15,2,Data Scientist,PhD,Small,GB,Full-time,"SQL, Power BI",123918.71,synthetic_demo
+0,2,BI Analyst,PhD,Large,DE,Full-time,"SQL, Spark",71252.85,synthetic_demo
+2,2,BI Analyst,Master,Medium,GB,Full-time,"SQL, Spark",50277.72,synthetic_demo
+13,3,Data Engineer,Diploma,Small,DE,Full-time,"Python, Git, Cloud",113281.79,synthetic_demo
+3,2,Data Scientist,Master,Small,US,Full-time,"SQL, Spark",99909.03,synthetic_demo
+0,3,Python Developer,Bachelor,Small,DE,Part-time,"Python, ML, Cloud",44097.08,synthetic_demo
+3,2,Python Developer,PhD,Medium,CA,Full-time,"SQL, Spark",75412.35,synthetic_demo
+7,2,Python Developer,Master,Large,DE,Full-time,"SQL, Spark",91429.35,synthetic_demo
+7,2,Data Analyst,PhD,Large,US,Full-time,"SQL, Power BI",114089.26,synthetic_demo
+8,2,Data Engineer,PhD,Medium,IN,Full-time,"SQL, Power BI",41988.92,synthetic_demo
+7,2,Data Scientist,Master,Large,DE,Full-time,"Python, Git",106125.93,synthetic_demo
+8,3,BI Analyst,Bachelor,Small,CA,Full-time,"SQL, Spark, Cloud",78595.83,synthetic_demo
+14,3,ML Engineer,PhD,Medium,IN,Contract,"SQL, Power BI, Cloud",71243.96,synthetic_demo
+11,2,BI Analyst,Bachelor,Large,US,Full-time,"Python, TensorFlow",106564.39,synthetic_demo
+11,2,Data Analyst,Bachelor,Small,CA,Full-time,"Python, SQL",83434.54,synthetic_demo
+12,2,ML Engineer,Diploma,Small,IN,Full-time,"SQL, Spark",47478.66,synthetic_demo
+13,2,Data Analyst,Diploma,Small,GB,Part-time,"SQL, Spark",31882.44,synthetic_demo
+14,2,Data Engineer,Master,Medium,IN,Full-time,"Python, TensorFlow",55336.31,synthetic_demo
+8,3,ML Engineer,Diploma,Medium,US,Full-time,"Python, SQL, Cloud",123283.67,synthetic_demo
+6,3,Data Scientist,PhD,Small,US,Full-time,"Python, TensorFlow, Cloud",112236.22,synthetic_demo
+13,3,BI Analyst,Bachelor,Large,US,Full-time,"Python, TensorFlow, Cloud",136372.49,synthetic_demo
+6,2,ML Engineer,Diploma,Large,DE,Full-time,"Python, Git",98839.36,synthetic_demo
+4,2,Data Analyst,PhD,Medium,GB,Contract,"Python, ML",76916.54,synthetic_demo
+6,3,Data Engineer,Diploma,Large,US,Full-time,"SQL, Spark, Cloud",115469.49,synthetic_demo
+8,3,Data Analyst,Master,Small,CA,Full-time,"SQL, Power BI, Cloud",79855.23,synthetic_demo
+5,3,Data Analyst,PhD,Medium,GB,Full-time,"Python, ML, Cloud",68242.71,synthetic_demo
+15,2,Data Engineer,PhD,Medium,US,Full-time,"Python, TensorFlow",157590.38,synthetic_demo
+4,2,Data Analyst,Master,Medium,GB,Full-time,"Python, TensorFlow",65897.49,synthetic_demo
+2,2,ML Engineer,Bachelor,Small,DE,Full-time,"Python, ML",66943.59,synthetic_demo
+4,2,ML Engineer,Bachelor,Large,DE,Contract,"SQL, Spark",96693.26,synthetic_demo
+1,2,Data Analyst,Diploma,Large,GB,Full-time,"Python, TensorFlow",49884.71,synthetic_demo
+15,2,Data Engineer,Bachelor,Small,GB,Full-time,"Python, SQL",109518.65,synthetic_demo
+0,3,ML Engineer,Master,Small,DE,Full-time,"Python, ML, Cloud",64966.94,synthetic_demo
+13,2,BI Analyst,Diploma,Large,GB,Full-time,"Python, TensorFlow",95063.09,synthetic_demo
+8,2,BI Analyst,Master,Small,US,Full-time,"Python, ML",99012.94,synthetic_demo
+15,2,Data Analyst,PhD,Medium,DE,Full-time,"SQL, Spark",113300.27,synthetic_demo
+1,3,Python Developer,Bachelor,Medium,CA,Contract,"SQL, Spark, Cloud",64292.39,synthetic_demo
+7,3,Python Developer,Bachelor,Small,US,Full-time,"Python, SQL, Cloud",75166.46,synthetic_demo
+11,2,Data Analyst,Master,Small,CA,Full-time,"SQL, Power BI",82060.44,synthetic_demo
+13,3,BI Analyst,PhD,Medium,CA,Full-time,"Python, Git, Cloud",108024.92,synthetic_demo
+1,2,BI Analyst,Master,Medium,US,Contract,"Python, ML",86526.84,synthetic_demo
+11,2,BI Analyst,PhD,Small,CA,Full-time,"Python, SQL",102203.6,synthetic_demo
+3,2,Data Engineer,PhD,Small,IN,Full-time,"Python, TensorFlow",39591.8,synthetic_demo
+11,2,Data Engineer,PhD,Large,DE,Full-time,"Python, SQL",128580.66,synthetic_demo
+0,3,Python Developer,PhD,Large,GB,Full-time,"SQL, Power BI, Cloud",74941.92,synthetic_demo
+12,2,BI Analyst,Master,Medium,IN,Contract,"Python, ML",37304.35,synthetic_demo
+6,2,ML Engineer,Master,Medium,US,Full-time,"Python, TensorFlow",119739.46,synthetic_demo
+8,3,Data Engineer,Master,Large,US,Full-time,"SQL, Spark, Cloud",129158.63,synthetic_demo
+4,2,ML Engineer,Diploma,Small,GB,Full-time,"Python, SQL",70440.27,synthetic_demo
+14,2,Data Analyst,PhD,Large,DE,Full-time,"Python, ML",104774.15,synthetic_demo
+8,2,Data Analyst,PhD,Large,GB,Full-time,"Python, ML",65788.67,synthetic_demo
+15,2,ML Engineer,PhD,Large,CA,Full-time,"SQL, Spark",150633.9,synthetic_demo
+0,2,Data Scientist,PhD,Large,GB,Full-time,"Python, Git",75859.22,synthetic_demo
+5,2,BI Analyst,PhD,Small,DE,Full-time,"Python, SQL",69720.02,synthetic_demo
+3,2,Data Scientist,Bachelor,Small,GB,Full-time,"Python, Git",72777.91,synthetic_demo
+1,3,Python Developer,Diploma,Small,IN,Full-time,"Python, TensorFlow, Cloud",33261.37,synthetic_demo
+8,2,Data Engineer,Master,Large,US,Full-time,"Python, SQL",131279.93,synthetic_demo
+10,2,Data Scientist,Master,Large,GB,Full-time,"SQL, Spark",102769.37,synthetic_demo
+1,3,Data Scientist,PhD,Small,IN,Full-time,"SQL, Power BI, Cloud",44289.54,synthetic_demo
+10,2,Data Engineer,Diploma,Large,US,Full-time,"Python, ML",125360.1,synthetic_demo
+14,3,BI Analyst,Bachelor,Small,US,Full-time,"Python, SQL, Cloud",119744.59,synthetic_demo
+0,2,BI Analyst,PhD,Medium,US,Part-time,"SQL, Power BI",46820.65,synthetic_demo
+1,2,Data Engineer,Bachelor,Medium,US,Part-time,"Python, SQL",40898.95,synthetic_demo
+0,3,Python Developer,Diploma,Medium,US,Contract,"Python, ML, Cloud",74570.76,synthetic_demo
+8,2,ML Engineer,Diploma,Medium,US,Part-time,"Python, SQL",57941.18,synthetic_demo
+5,2,Data Analyst,PhD,Large,DE,Contract,"Python, Git",85031.37,synthetic_demo
+4,2,Data Engineer,PhD,Large,GB,Full-time,"Python, TensorFlow",82871.43,synthetic_demo
+8,2,Data Analyst,Master,Medium,GB,Part-time,"SQL, Power BI",39604.04,synthetic_demo
+5,2,ML Engineer,Diploma,Large,GB,Full-time,"Python, Git",87053.07,synthetic_demo
+6,2,Data Scientist,Diploma,Large,IN,Full-time,"Python, ML",43892.28,synthetic_demo
+5,2,Data Engineer,Master,Large,GB,Full-time,"Python, SQL",101038.5,synthetic_demo
+15,2,Data Scientist,PhD,Large,DE,Contract,"Python, SQL",147785.1,synthetic_demo
+14,2,BI Analyst,PhD,Medium,IN,Full-time,"Python, SQL",37983.82,synthetic_demo
+9,3,Data Engineer,Master,Medium,US,Contract,"Python, SQL, Cloud",131927.84,synthetic_demo
+11,3,Python Developer,Bachelor,Small,GB,Full-time,"Python, SQL, Cloud",79952.85,synthetic_demo
+13,3,Python Developer,Diploma,Small,GB,Full-time,"SQL, Spark, Cloud",90189.67,synthetic_demo
+12,2,Data Scientist,Diploma,Large,US,Full-time,"Python, SQL",143195.17,synthetic_demo
+10,2,BI Analyst,PhD,Large,GB,Full-time,"Python, SQL",105968.22,synthetic_demo
+10,2,ML Engineer,PhD,Medium,GB,Full-time,"SQL, Power BI",116822.32,synthetic_demo
+7,2,ML Engineer,Bachelor,Medium,IN,Part-time,"Python, ML",12891.9,synthetic_demo
+15,3,ML Engineer,PhD,Large,GB,Contract,"Python, TensorFlow, Cloud",143475.83,synthetic_demo
+7,3,Python Developer,Master,Large,CA,Full-time,"Python, TensorFlow, Cloud",89242.88,synthetic_demo
+6,3,Data Engineer,Diploma,Small,IN,Full-time,"Python, ML, Cloud",29060.25,synthetic_demo
+1,2,Data Scientist,Bachelor,Medium,DE,Full-time,"Python, SQL",65494.95,synthetic_demo
+6,2,Data Analyst,Diploma,Medium,US,Full-time,"Python, ML",78220.37,synthetic_demo
+6,3,Data Analyst,Master,Large,CA,Full-time,"Python, TensorFlow, Cloud",85703.03,synthetic_demo
+8,3,Data Analyst,Bachelor,Large,CA,Full-time,"Python, Git, Cloud",96331.94,synthetic_demo
+0,3,Data Scientist,PhD,Medium,CA,Full-time,"SQL, Power BI, Cloud",77697.77,synthetic_demo
+9,3,BI Analyst,Master,Small,CA,Full-time,"SQL, Spark, Cloud",100554.01,synthetic_demo
+13,3,Data Analyst,PhD,Medium,GB,Full-time,"Python, Git, Cloud",103837.98,synthetic_demo
+8,2,Data Engineer,Diploma,Medium,GB,Contract,"Python, Git",102860.46,synthetic_demo
+8,2,Data Analyst,Diploma,Medium,US,Contract,"Python, ML",85785.18,synthetic_demo
+14,3,Data Scientist,PhD,Large,DE,Contract,"Python, TensorFlow, Cloud",142913.53,synthetic_demo
+5,3,Data Scientist,Master,Medium,DE,Contract,"Python, TensorFlow, Cloud",91738.5,synthetic_demo
+10,2,ML Engineer,Master,Small,DE,Full-time,"Python, Git",115119.25,synthetic_demo
+0,2,ML Engineer,Bachelor,Small,CA,Part-time,"Python, SQL",31478.74,synthetic_demo
+3,2,ML Engineer,Master,Large,CA,Full-time,"Python, ML",94662.04,synthetic_demo
+8,2,ML Engineer,Diploma,Small,IN,Part-time,"Python, TensorFlow",29462.9,synthetic_demo
+8,3,Python Developer,Diploma,Small,IN,Full-time,"Python, Git, Cloud",38558.41,synthetic_demo
+10,2,BI Analyst,Bachelor,Large,US,Contract,"Python, ML",116539.16,synthetic_demo
+3,3,BI Analyst,PhD,Large,DE,Full-time,"Python, TensorFlow, Cloud",86737.06,synthetic_demo
+12,3,Data Engineer,PhD,Medium,IN,Full-time,"SQL, Power BI, Cloud",54399.54,synthetic_demo
+11,2,Python Developer,PhD,Small,DE,Full-time,"SQL, Spark",93735.55,synthetic_demo
+15,3,ML Engineer,PhD,Medium,CA,Full-time,"SQL, Spark, Cloud",140336.63,synthetic_demo
+15,2,Data Engineer,PhD,Small,DE,Full-time,"Python, Git",129275.17,synthetic_demo
+15,2,Data Analyst,Master,Large,IN,Full-time,"Python, SQL",57720.77,synthetic_demo
+4,2,Data Scientist,Master,Large,IN,Full-time,"Python, Git",38427.82,synthetic_demo
+1,2,Python Developer,Master,Medium,CA,Full-time,"Python, SQL",64677.18,synthetic_demo
+3,2,ML Engineer,Bachelor,Large,IN,Contract,"SQL, Spark",50002.32,synthetic_demo
+4,2,Data Analyst,Diploma,Large,IN,Full-time,"Python, ML",36400.74,synthetic_demo
+9,2,Python Developer,Diploma,Small,CA,Full-time,"Python, SQL",67593.64,synthetic_demo
+0,3,Data Scientist,Diploma,Small,DE,Full-time,"SQL, Spark, Cloud",63057.86,synthetic_demo
+4,2,BI Analyst,Diploma,Small,GB,Full-time,"SQL, Spark",58470.54,synthetic_demo
+15,3,Data Analyst,PhD,Large,US,Full-time,"Python, ML, Cloud",149435.44,synthetic_demo
+0,2,Data Analyst,PhD,Medium,CA,Full-time,"Python, ML",61668.01,synthetic_demo
+8,2,Data Analyst,Master,Large,GB,Full-time,"Python, SQL",77917.6,synthetic_demo
+9,2,ML Engineer,Bachelor,Small,CA,Full-time,"SQL, Power BI",111005.3,synthetic_demo
+15,2,Python Developer,Master,Medium,GB,Full-time,"SQL, Power BI",113878.04,synthetic_demo
+8,2,Data Analyst,Bachelor,Medium,DE,Full-time,"SQL, Power BI",54350.84,synthetic_demo
+14,2,BI Analyst,Diploma,Large,CA,Full-time,"SQL, Power BI",94909.76,synthetic_demo
+10,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, Git",100981.12,synthetic_demo
+2,3,Data Scientist,PhD,Medium,IN,Full-time,"Python, SQL, Cloud",40908.23,synthetic_demo
+1,3,Python Developer,Diploma,Small,IN,Full-time,"SQL, Spark, Cloud",27273.36,synthetic_demo
+3,2,Data Analyst,Bachelor,Medium,DE,Full-time,"Python, ML",55569.73,synthetic_demo
+9,3,Data Engineer,Bachelor,Small,CA,Full-time,"SQL, Power BI, Cloud",99978.79,synthetic_demo
+10,2,BI Analyst,PhD,Medium,IN,Full-time,"SQL, Power BI",44782.99,synthetic_demo
+5,3,ML Engineer,Master,Small,GB,Contract,"Python, SQL, Cloud",96256.35,synthetic_demo
+11,2,Data Scientist,Diploma,Large,GB,Contract,"Python, SQL",97951.83,synthetic_demo
+1,2,Python Developer,Master,Small,IN,Full-time,"SQL, Spark",23577.05,synthetic_demo
+12,2,Data Scientist,PhD,Large,DE,Part-time,"SQL, Power BI",71391.45,synthetic_demo
+6,2,Python Developer,Bachelor,Large,GB,Part-time,"SQL, Power BI",39300.74,synthetic_demo
+15,2,Python Developer,PhD,Large,DE,Contract,"SQL, Spark",120012.48,synthetic_demo
+1,3,Data Scientist,Master,Large,GB,Full-time,"Python, SQL, Cloud",68701.51,synthetic_demo
+3,3,Data Scientist,PhD,Large,DE,Contract,"SQL, Spark, Cloud",102317.86,synthetic_demo
+12,2,Python Developer,Bachelor,Large,GB,Contract,"SQL, Spark",80852.73,synthetic_demo
+15,3,Data Scientist,PhD,Large,US,Full-time,"Python, Git, Cloud",175466.13,synthetic_demo
+12,3,Data Engineer,Bachelor,Large,IN,Full-time,"Python, ML, Cloud",48841.71,synthetic_demo
+15,2,Data Scientist,Bachelor,Medium,GB,Full-time,"Python, ML",115180.81,synthetic_demo
+15,2,Data Scientist,Diploma,Medium,US,Full-time,"SQL, Spark",135187.96,synthetic_demo
+0,3,ML Engineer,PhD,Large,CA,Full-time,"Python, TensorFlow, Cloud",103825.25,synthetic_demo
+2,2,Data Engineer,Bachelor,Medium,GB,Full-time,"SQL, Power BI",79693.54,synthetic_demo
+11,2,Python Developer,Bachelor,Large,IN,Full-time,"SQL, Spark",42177.21,synthetic_demo
+14,2,BI Analyst,Diploma,Large,CA,Full-time,"SQL, Power BI",100701.38,synthetic_demo
+11,2,BI Analyst,PhD,Large,US,Full-time,"SQL, Spark",129724.0,synthetic_demo
+15,3,ML Engineer,Master,Small,US,Full-time,"Python, SQL, Cloud",164697.85,synthetic_demo
+6,2,Data Analyst,Bachelor,Medium,DE,Full-time,"Python, ML",70973.44,synthetic_demo
+0,3,Python Developer,Diploma,Small,GB,Part-time,"SQL, Power BI, Cloud",14448.61,synthetic_demo
+1,2,Data Scientist,PhD,Medium,CA,Contract,"Python, SQL",79858.86,synthetic_demo
+7,3,Data Engineer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",126210.19,synthetic_demo
+0,2,ML Engineer,Bachelor,Large,GB,Full-time,"Python, SQL",83150.93,synthetic_demo
+3,2,Python Developer,PhD,Small,GB,Full-time,"Python, Git",65453.38,synthetic_demo
+4,3,Python Developer,Diploma,Large,US,Full-time,"SQL, Spark, Cloud",90242.69,synthetic_demo
+15,2,BI Analyst,Bachelor,Large,DE,Contract,"Python, SQL",100232.43,synthetic_demo
+6,2,Data Scientist,Master,Large,IN,Full-time,"Python, TensorFlow",55783.2,synthetic_demo
+15,2,BI Analyst,Bachelor,Medium,GB,Full-time,"Python, TensorFlow",91632.85,synthetic_demo
+10,3,BI Analyst,Diploma,Large,US,Contract,"Python, Git, Cloud",122418.93,synthetic_demo
+8,3,Data Scientist,Bachelor,Small,GB,Full-time,"Python, Git, Cloud",87775.39,synthetic_demo
+4,3,ML Engineer,PhD,Medium,CA,Full-time,"SQL, Spark, Cloud",104879.15,synthetic_demo
+13,2,Data Analyst,Diploma,Small,GB,Full-time,"SQL, Spark",76883.73,synthetic_demo
+9,3,Data Scientist,Master,Large,IN,Full-time,"SQL, Power BI, Cloud",40057.31,synthetic_demo
+6,2,Python Developer,PhD,Medium,US,Full-time,"Python, ML",106886.81,synthetic_demo
+11,2,Python Developer,PhD,Large,DE,Full-time,"Python, ML",101667.23,synthetic_demo
+9,2,Data Scientist,Bachelor,Medium,US,Contract,"Python, SQL",116982.46,synthetic_demo
+8,2,Python Developer,Master,Medium,DE,Full-time,"Python, ML",81138.4,synthetic_demo
+6,2,Data Engineer,Bachelor,Large,DE,Full-time,"Python, TensorFlow",87482.11,synthetic_demo
+10,2,Data Scientist,Diploma,Large,US,Contract,"Python, SQL",135168.82,synthetic_demo
+9,3,Python Developer,Diploma,Small,GB,Full-time,"Python, TensorFlow, Cloud",60981.18,synthetic_demo
+4,2,BI Analyst,PhD,Medium,DE,Full-time,"Python, ML",59867.45,synthetic_demo
+10,2,BI Analyst,Master,Large,CA,Part-time,"Python, TensorFlow",63745.38,synthetic_demo
+3,2,Data Scientist,Bachelor,Small,CA,Full-time,"SQL, Power BI",68761.3,synthetic_demo
+4,3,BI Analyst,Diploma,Large,IN,Contract,"Python, ML, Cloud",33072.96,synthetic_demo
+11,3,Python Developer,Bachelor,Small,US,Full-time,"SQL, Power BI, Cloud",97682.34,synthetic_demo
+14,2,Data Engineer,Master,Medium,DE,Full-time,"SQL, Power BI",118058.02,synthetic_demo
+10,2,Data Engineer,Diploma,Medium,DE,Part-time,"Python, SQL",44105.53,synthetic_demo
+15,2,Data Analyst,Master,Small,GB,Full-time,"Python, SQL",98433.16,synthetic_demo
+6,2,Data Engineer,Bachelor,Small,DE,Contract,"Python, Git",97704.9,synthetic_demo
+12,2,Data Engineer,PhD,Small,CA,Full-time,"Python, Git",120883.26,synthetic_demo
+13,2,Python Developer,Master,Large,DE,Part-time,"SQL, Spark",70475.09,synthetic_demo
+11,2,Data Engineer,Diploma,Medium,DE,Full-time,"Python, TensorFlow",90811.11,synthetic_demo
+4,2,BI Analyst,PhD,Medium,DE,Full-time,"Python, TensorFlow",65521.95,synthetic_demo
+7,3,Data Engineer,Bachelor,Medium,GB,Full-time,"Python, TensorFlow, Cloud",93756.14,synthetic_demo
+6,2,Data Analyst,Master,Large,US,Full-time,"Python, TensorFlow",101143.59,synthetic_demo
+7,2,Data Analyst,PhD,Small,GB,Full-time,"Python, Git",68575.2,synthetic_demo
+0,3,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, Git, Cloud",63098.94,synthetic_demo
+12,2,Python Developer,Diploma,Small,GB,Full-time,"Python, Git",76395.56,synthetic_demo
+14,3,Python Developer,Master,Small,IN,Full-time,"Python, SQL, Cloud",41683.42,synthetic_demo
+14,3,ML Engineer,Bachelor,Large,CA,Full-time,"Python, ML, Cloud",141258.65,synthetic_demo
+1,2,BI Analyst,Diploma,Large,GB,Full-time,"SQL, Power BI",65320.04,synthetic_demo
+12,3,Data Engineer,Diploma,Medium,IN,Full-time,"Python, ML, Cloud",37771.45,synthetic_demo
+3,2,Data Scientist,Master,Large,IN,Full-time,"Python, Git",49564.09,synthetic_demo
+2,2,ML Engineer,Bachelor,Medium,IN,Full-time,"Python, Git",33466.04,synthetic_demo
+10,2,Data Scientist,PhD,Small,US,Full-time,"Python, SQL",128584.45,synthetic_demo
+12,2,Python Developer,PhD,Small,GB,Full-time,"SQL, Spark",83085.6,synthetic_demo
+14,2,ML Engineer,Bachelor,Small,DE,Contract,"Python, ML",113541.17,synthetic_demo
+8,3,ML Engineer,Diploma,Large,DE,Full-time,"Python, SQL, Cloud",93983.5,synthetic_demo
+6,2,Data Scientist,Master,Medium,IN,Full-time,"Python, ML",42626.7,synthetic_demo
+11,2,Data Scientist,Bachelor,Large,GB,Full-time,"Python, TensorFlow",106533.97,synthetic_demo
+1,2,Data Scientist,Diploma,Small,GB,Full-time,"Python, ML",71940.44,synthetic_demo
+6,2,Data Engineer,PhD,Medium,US,Full-time,"Python, Git",123693.11,synthetic_demo
+0,2,ML Engineer,Bachelor,Medium,CA,Full-time,"SQL, Spark",66433.75,synthetic_demo
+8,2,ML Engineer,PhD,Small,CA,Contract,"SQL, Spark",126898.98,synthetic_demo
+3,2,Data Scientist,Master,Large,DE,Full-time,"SQL, Power BI",85684.24,synthetic_demo
+10,2,ML Engineer,PhD,Small,IN,Contract,"Python, SQL",43513.63,synthetic_demo
+5,2,Data Scientist,Bachelor,Small,IN,Contract,"Python, ML",28386.15,synthetic_demo
+5,2,Data Analyst,Master,Medium,GB,Full-time,"Python, Git",58968.83,synthetic_demo
+0,2,Data Scientist,Bachelor,Small,GB,Full-time,"SQL, Power BI",57191.38,synthetic_demo
+6,2,Data Scientist,Master,Large,GB,Full-time,"SQL, Power BI",83937.22,synthetic_demo
+5,2,Data Analyst,Master,Medium,DE,Full-time,"SQL, Power BI",67794.72,synthetic_demo
+1,3,Data Scientist,Master,Large,DE,Full-time,"SQL, Power BI, Cloud",76404.34,synthetic_demo
+3,2,Data Engineer,PhD,Small,IN,Contract,"SQL, Power BI",42654.41,synthetic_demo
+14,2,Data Analyst,Master,Medium,GB,Contract,"SQL, Spark",99097.94,synthetic_demo
+6,2,Data Analyst,Bachelor,Medium,CA,Full-time,"SQL, Spark",63828.78,synthetic_demo
+6,2,Python Developer,Diploma,Small,US,Full-time,"Python, ML",90247.5,synthetic_demo
+4,2,Data Analyst,Diploma,Large,US,Full-time,"Python, SQL",79026.01,synthetic_demo
+12,2,ML Engineer,PhD,Large,GB,Full-time,"SQL, Power BI",118622.07,synthetic_demo
+3,2,ML Engineer,PhD,Large,DE,Contract,"Python, TensorFlow",102316.2,synthetic_demo
+2,3,Data Analyst,Bachelor,Large,US,Full-time,"SQL, Spark, Cloud",71789.49,synthetic_demo
+2,2,Python Developer,Diploma,Medium,GB,Full-time,"Python, Git",42176.16,synthetic_demo
+15,2,Data Scientist,PhD,Large,IN,Full-time,"Python, ML",47045.76,synthetic_demo
+6,2,Data Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI",91982.95,synthetic_demo
+9,3,ML Engineer,Bachelor,Medium,CA,Full-time,"SQL, Power BI, Cloud",94136.17,synthetic_demo
+13,2,Data Analyst,Bachelor,Large,DE,Full-time,"Python, Git",96784.32,synthetic_demo
+3,3,BI Analyst,Diploma,Large,US,Full-time,"Python, Git, Cloud",95161.6,synthetic_demo
+1,3,Python Developer,Bachelor,Small,US,Full-time,"Python, ML, Cloud",80725.61,synthetic_demo
+5,2,BI Analyst,PhD,Medium,DE,Full-time,"Python, Git",84360.65,synthetic_demo
+9,2,ML Engineer,Master,Medium,IN,Full-time,"Python, Git",44334.6,synthetic_demo
+10,3,ML Engineer,Diploma,Large,GB,Contract,"Python, ML, Cloud",97863.83,synthetic_demo
+13,2,BI Analyst,Bachelor,Small,GB,Full-time,"Python, TensorFlow",94816.59,synthetic_demo
+11,2,Python Developer,Bachelor,Large,IN,Contract,"SQL, Spark",46940.77,synthetic_demo
+15,2,ML Engineer,Bachelor,Medium,CA,Full-time,"Python, SQL",125644.46,synthetic_demo
+9,2,ML Engineer,Bachelor,Medium,IN,Full-time,"SQL, Spark",29050.38,synthetic_demo
+2,2,ML Engineer,Bachelor,Medium,GB,Full-time,"Python, TensorFlow",78228.07,synthetic_demo
+13,2,ML Engineer,Master,Medium,IN,Full-time,"Python, SQL",51079.21,synthetic_demo
+6,3,Data Engineer,Bachelor,Medium,DE,Full-time,"SQL, Spark, Cloud",78610.27,synthetic_demo
+10,3,ML Engineer,PhD,Medium,DE,Full-time,"Python, ML, Cloud",123855.28,synthetic_demo
+2,3,Data Scientist,Bachelor,Large,CA,Full-time,"SQL, Spark, Cloud",82215.54,synthetic_demo
+9,2,Python Developer,Master,Large,DE,Full-time,"Python, ML",92214.01,synthetic_demo
+3,3,Data Analyst,PhD,Large,CA,Full-time,"Python, TensorFlow, Cloud",74280.91,synthetic_demo
+6,3,Data Scientist,Diploma,Large,IN,Full-time,"SQL, Spark, Cloud",40091.83,synthetic_demo
+1,2,ML Engineer,Bachelor,Medium,CA,Full-time,"Python, ML",76802.23,synthetic_demo
+4,3,Data Analyst,PhD,Large,IN,Full-time,"Python, SQL, Cloud",33344.81,synthetic_demo
+10,3,Data Engineer,Bachelor,Small,GB,Full-time,"Python, TensorFlow, Cloud",101689.59,synthetic_demo
+15,3,BI Analyst,Master,Small,IN,Full-time,"Python, TensorFlow, Cloud",41773.81,synthetic_demo
+9,2,Data Analyst,Diploma,Medium,IN,Full-time,"Python, ML",26198.46,synthetic_demo
+1,2,BI Analyst,Master,Medium,GB,Full-time,"Python, TensorFlow",54688.54,synthetic_demo
+1,3,Data Analyst,Bachelor,Medium,CA,Full-time,"SQL, Power BI, Cloud",56529.26,synthetic_demo
+12,3,Data Analyst,Bachelor,Large,DE,Full-time,"Python, Git, Cloud",81254.82,synthetic_demo
+12,2,Data Engineer,Master,Large,GB,Full-time,"Python, ML",115349.06,synthetic_demo
+0,3,Data Analyst,Bachelor,Large,CA,Full-time,"SQL, Spark, Cloud",53223.91,synthetic_demo
+12,3,Data Analyst,PhD,Medium,IN,Full-time,"Python, SQL, Cloud",48158.98,synthetic_demo
+4,2,ML Engineer,Bachelor,Medium,GB,Full-time,"Python, ML",89745.96,synthetic_demo
+2,2,Data Engineer,PhD,Small,CA,Full-time,"Python, SQL",82070.4,synthetic_demo
+12,3,ML Engineer,Bachelor,Large,IN,Full-time,"Python, SQL, Cloud",50553.57,synthetic_demo
+8,2,Data Analyst,Diploma,Small,GB,Full-time,"Python, Git",62114.29,synthetic_demo
+8,3,Python Developer,Master,Large,DE,Full-time,"SQL, Power BI, Cloud",90547.37,synthetic_demo
+3,2,Data Analyst,Bachelor,Medium,GB,Full-time,"Python, TensorFlow",57177.25,synthetic_demo
+8,3,Python Developer,Diploma,Medium,US,Full-time,"Python, Git, Cloud",92492.05,synthetic_demo
+2,2,Python Developer,PhD,Large,DE,Full-time,"SQL, Spark",69366.59,synthetic_demo
+12,2,Data Analyst,Diploma,Medium,GB,Full-time,"Python, Git",95763.01,synthetic_demo
+2,2,Data Scientist,Diploma,Small,IN,Full-time,"Python, ML",34980.44,synthetic_demo
+9,2,BI Analyst,Bachelor,Small,DE,Full-time,"Python, ML",72692.92,synthetic_demo
+12,3,Data Analyst,Diploma,Large,US,Full-time,"SQL, Spark, Cloud",105736.15,synthetic_demo
+10,2,Data Engineer,Master,Large,US,Full-time,"Python, Git",142140.48,synthetic_demo
+13,2,Data Scientist,Bachelor,Small,IN,Full-time,"SQL, Spark",45613.83,synthetic_demo
+11,3,ML Engineer,Bachelor,Small,IN,Full-time,"SQL, Spark, Cloud",37949.91,synthetic_demo
+14,2,Python Developer,Bachelor,Large,US,Full-time,"Python, ML",114850.33,synthetic_demo
+7,3,ML Engineer,PhD,Medium,IN,Full-time,"Python, SQL, Cloud",46167.24,synthetic_demo
+2,3,Python Developer,Diploma,Small,IN,Full-time,"Python, Git, Cloud",30373.99,synthetic_demo
+14,2,Data Scientist,Diploma,Large,DE,Part-time,"Python, Git",51678.76,synthetic_demo
+15,2,Data Engineer,Master,Small,GB,Full-time,"SQL, Power BI",111304.01,synthetic_demo
+6,2,Data Analyst,Bachelor,Medium,CA,Full-time,"SQL, Spark",66708.45,synthetic_demo
+11,3,Data Analyst,PhD,Large,GB,Part-time,"Python, ML, Cloud",60493.04,synthetic_demo
+1,2,Data Engineer,PhD,Medium,DE,Full-time,"Python, TensorFlow",90531.91,synthetic_demo
+2,3,BI Analyst,PhD,Large,US,Full-time,"Python, ML, Cloud",101191.93,synthetic_demo
+12,2,Data Scientist,Bachelor,Medium,CA,Full-time,"Python, Git",92720.14,synthetic_demo
+6,2,Data Scientist,Bachelor,Small,IN,Full-time,"Python, SQL",32919.18,synthetic_demo
+14,3,Data Scientist,Bachelor,Large,DE,Full-time,"Python, ML, Cloud",121353.84,synthetic_demo
+13,3,BI Analyst,Master,Medium,US,Full-time,"Python, SQL, Cloud",128949.27,synthetic_demo
+6,3,ML Engineer,Master,Medium,CA,Contract,"SQL, Spark, Cloud",108226.97,synthetic_demo
+0,3,ML Engineer,Diploma,Small,DE,Full-time,"SQL, Power BI, Cloud",57217.59,synthetic_demo
+11,2,Data Analyst,Master,Large,DE,Full-time,"SQL, Spark",98539.16,synthetic_demo
+0,2,Python Developer,Master,Medium,DE,Full-time,"Python, Git",68373.36,synthetic_demo
+12,3,Python Developer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",111918.03,synthetic_demo
+5,2,BI Analyst,Diploma,Small,US,Contract,"Python, ML",84931.32,synthetic_demo
+15,2,ML Engineer,PhD,Small,DE,Contract,"Python, TensorFlow",126268.93,synthetic_demo
+5,2,BI Analyst,Master,Medium,IN,Full-time,"SQL, Spark",29596.86,synthetic_demo
+8,2,Python Developer,Diploma,Small,US,Full-time,"SQL, Power BI",99019.69,synthetic_demo
+0,2,Data Scientist,Bachelor,Medium,CA,Full-time,"Python, TensorFlow",76798.86,synthetic_demo
+6,3,Python Developer,PhD,Medium,DE,Full-time,"SQL, Spark, Cloud",93009.02,synthetic_demo
+12,2,Data Engineer,Master,Large,DE,Full-time,"Python, ML",122850.68,synthetic_demo
+2,2,Data Engineer,Bachelor,Small,IN,Full-time,"Python, SQL",22944.15,synthetic_demo
+0,3,BI Analyst,Diploma,Large,IN,Full-time,"Python, TensorFlow, Cloud",24389.78,synthetic_demo
+5,2,ML Engineer,Bachelor,Large,CA,Full-time,"Python, TensorFlow",102541.63,synthetic_demo
+0,2,Data Engineer,PhD,Medium,GB,Full-time,"Python, ML",67730.85,synthetic_demo
+5,2,Data Engineer,Bachelor,Small,DE,Full-time,"SQL, Spark",72879.16,synthetic_demo
+13,3,ML Engineer,Diploma,Medium,DE,Full-time,"Python, Git, Cloud",116669.02,synthetic_demo
+0,2,Data Analyst,Bachelor,Large,CA,Full-time,"Python, Git",60796.37,synthetic_demo
+10,3,Data Scientist,Diploma,Large,GB,Full-time,"SQL, Spark, Cloud",91017.97,synthetic_demo
+0,3,Data Analyst,Bachelor,Medium,US,Full-time,"SQL, Power BI, Cloud",36822.16,synthetic_demo
+6,2,Data Analyst,Diploma,Large,US,Full-time,"SQL, Power BI",81402.2,synthetic_demo
+13,3,Python Developer,Bachelor,Small,US,Full-time,"Python, TensorFlow, Cloud",130145.05,synthetic_demo
+1,2,Python Developer,Diploma,Medium,DE,Full-time,"Python, Git",57888.34,synthetic_demo
+14,2,Data Analyst,Bachelor,Small,IN,Contract,"SQL, Power BI",38628.79,synthetic_demo
+11,2,Data Engineer,Diploma,Large,GB,Part-time,"Python, ML",60535.87,synthetic_demo
+11,3,Python Developer,Bachelor,Medium,IN,Contract,"Python, Git, Cloud",30642.28,synthetic_demo
+5,2,ML Engineer,PhD,Large,GB,Contract,"Python, TensorFlow",100878.03,synthetic_demo
+14,3,Data Engineer,Master,Medium,DE,Full-time,"Python, TensorFlow, Cloud",118899.24,synthetic_demo
+5,3,Python Developer,PhD,Medium,US,Full-time,"Python, ML, Cloud",99190.38,synthetic_demo
+15,2,ML Engineer,PhD,Medium,GB,Full-time,"Python, SQL",135897.78,synthetic_demo
+13,3,Data Scientist,Master,Large,GB,Part-time,"SQL, Spark, Cloud",77229.99,synthetic_demo
+13,3,BI Analyst,PhD,Large,GB,Full-time,"Python, TensorFlow, Cloud",99504.16,synthetic_demo
+5,3,Data Scientist,Master,Medium,CA,Full-time,"Python, Git, Cloud",94988.45,synthetic_demo
+10,2,Python Developer,Bachelor,Large,US,Full-time,"Python, Git",123149.07,synthetic_demo
+0,3,Python Developer,Diploma,Medium,CA,Full-time,"Python, TensorFlow, Cloud",57103.24,synthetic_demo
+0,2,BI Analyst,Bachelor,Small,GB,Contract,"Python, ML",41566.61,synthetic_demo
+10,3,BI Analyst,Bachelor,Medium,IN,Full-time,"Python, SQL, Cloud",41571.27,synthetic_demo
+7,3,Python Developer,Bachelor,Medium,US,Part-time,"SQL, Spark, Cloud",52418.66,synthetic_demo
+7,3,Data Scientist,Master,Large,GB,Full-time,"Python, Git, Cloud",106492.36,synthetic_demo
+12,2,Data Scientist,Diploma,Medium,CA,Full-time,"SQL, Power BI",91839.9,synthetic_demo
+6,2,Data Analyst,Master,Large,US,Full-time,"Python, SQL",91703.64,synthetic_demo
+9,2,Data Engineer,Bachelor,Large,CA,Full-time,"SQL, Power BI",114568.59,synthetic_demo
+4,3,Python Developer,Master,Medium,IN,Full-time,"Python, ML, Cloud",36649.13,synthetic_demo
+6,2,Data Analyst,Bachelor,Medium,US,Full-time,"Python, SQL",80188.95,synthetic_demo
+5,3,Python Developer,Diploma,Small,CA,Contract,"Python, TensorFlow, Cloud",62876.01,synthetic_demo
+0,2,Data Engineer,Diploma,Large,GB,Full-time,"Python, ML",77095.36,synthetic_demo
+5,2,Data Analyst,Master,Medium,CA,Part-time,"SQL, Spark",30694.63,synthetic_demo
+7,3,Python Developer,Bachelor,Small,IN,Full-time,"Python, ML, Cloud",43251.42,synthetic_demo
+10,2,Data Analyst,Diploma,Medium,IN,Full-time,"Python, TensorFlow",15663.89,synthetic_demo
+4,3,Python Developer,Master,Small,IN,Full-time,"Python, Git, Cloud",30067.19,synthetic_demo
+15,3,BI Analyst,Bachelor,Medium,US,Full-time,"Python, TensorFlow, Cloud",131375.9,synthetic_demo
+1,2,Data Engineer,PhD,Medium,CA,Full-time,"SQL, Power BI",72561.33,synthetic_demo
+9,3,Python Developer,Master,Large,GB,Full-time,"SQL, Spark, Cloud",98693.7,synthetic_demo
+4,3,Data Engineer,PhD,Medium,IN,Full-time,"Python, SQL, Cloud",34763.15,synthetic_demo
+7,2,Python Developer,Master,Small,GB,Full-time,"SQL, Power BI",71995.15,synthetic_demo
+13,2,Python Developer,Diploma,Medium,DE,Full-time,"Python, TensorFlow",103177.94,synthetic_demo
+6,2,Python Developer,PhD,Small,GB,Full-time,"Python, SQL",86870.96,synthetic_demo
+15,3,BI Analyst,Bachelor,Large,CA,Part-time,"Python, SQL, Cloud",75207.64,synthetic_demo
+10,2,Data Analyst,Master,Small,DE,Part-time,"Python, Git",40542.67,synthetic_demo
+6,2,Data Scientist,Diploma,Small,CA,Full-time,"Python, Git",96068.84,synthetic_demo
+4,2,Data Scientist,Master,Medium,IN,Full-time,"Python, Git",38968.63,synthetic_demo
+7,2,BI Analyst,PhD,Small,CA,Full-time,"Python, ML",92749.96,synthetic_demo
+5,3,BI Analyst,Master,Medium,US,Full-time,"Python, Git, Cloud",88485.29,synthetic_demo
+12,2,BI Analyst,Master,Large,US,Full-time,"Python, ML",126409.07,synthetic_demo
+6,2,Data Engineer,Master,Large,GB,Full-time,"Python, SQL",92323.97,synthetic_demo
+11,2,Data Scientist,Bachelor,Medium,CA,Contract,"SQL, Power BI",104267.38,synthetic_demo
+12,3,Python Developer,Diploma,Large,US,Full-time,"SQL, Spark, Cloud",131307.3,synthetic_demo
+0,2,Data Scientist,Master,Small,DE,Contract,"SQL, Power BI",61854.54,synthetic_demo
+2,2,Data Analyst,Bachelor,Medium,US,Contract,"Python, SQL",63762.48,synthetic_demo
+1,3,Data Scientist,Diploma,Medium,US,Full-time,"SQL, Power BI, Cloud",79531.96,synthetic_demo
+6,3,Data Engineer,Diploma,Small,CA,Full-time,"SQL, Power BI, Cloud",78864.23,synthetic_demo
+5,2,BI Analyst,Bachelor,Small,DE,Full-time,"SQL, Spark",48906.68,synthetic_demo
+14,2,Data Engineer,PhD,Medium,DE,Full-time,"SQL, Spark",121859.86,synthetic_demo
+9,3,BI Analyst,Diploma,Small,IN,Contract,"SQL, Power BI, Cloud",38349.16,synthetic_demo
+1,2,Data Analyst,Bachelor,Large,US,Full-time,"Python, ML",74850.78,synthetic_demo
+8,2,Python Developer,Master,Medium,DE,Full-time,"Python, SQL",58517.71,synthetic_demo
+6,2,BI Analyst,Bachelor,Medium,IN,Contract,"SQL, Spark",36113.36,synthetic_demo
+9,2,Data Analyst,PhD,Small,US,Full-time,"Python, SQL",109422.38,synthetic_demo
+10,2,Python Developer,Bachelor,Medium,US,Contract,"Python, TensorFlow",111995.47,synthetic_demo
+12,2,Data Analyst,Master,Medium,CA,Full-time,"Python, TensorFlow",100590.05,synthetic_demo
+15,3,Python Developer,Bachelor,Medium,GB,Full-time,"SQL, Spark, Cloud",95022.03,synthetic_demo
+10,2,Data Analyst,PhD,Medium,US,Full-time,"Python, Git",113381.51,synthetic_demo
+12,2,BI Analyst,Bachelor,Large,IN,Full-time,"SQL, Power BI",52741.48,synthetic_demo
+9,3,Data Engineer,Diploma,Small,GB,Full-time,"SQL, Power BI, Cloud",92126.29,synthetic_demo
+7,2,BI Analyst,Master,Medium,DE,Contract,"Python, TensorFlow",81905.14,synthetic_demo
+14,2,BI Analyst,Master,Large,IN,Full-time,"Python, ML",57231.81,synthetic_demo
+8,2,Data Scientist,Bachelor,Small,US,Full-time,"Python, Git",121161.58,synthetic_demo
+12,2,Data Analyst,Diploma,Large,US,Full-time,"SQL, Spark",116411.24,synthetic_demo
+11,2,Python Developer,Master,Medium,CA,Full-time,"Python, TensorFlow",95313.72,synthetic_demo
+5,2,Data Engineer,PhD,Medium,US,Part-time,"Python, ML",54784.42,synthetic_demo
+6,3,Python Developer,Master,Large,CA,Part-time,"SQL, Spark, Cloud",47561.5,synthetic_demo
+9,3,ML Engineer,Master,Small,IN,Full-time,"SQL, Spark, Cloud",41541.38,synthetic_demo
+11,2,Data Scientist,Master,Large,IN,Full-time,"Python, TensorFlow",59554.05,synthetic_demo
+12,2,BI Analyst,Bachelor,Medium,DE,Full-time,"Python, ML",82558.77,synthetic_demo
+9,2,Data Scientist,Bachelor,Large,GB,Full-time,"Python, Git",94762.76,synthetic_demo
+8,2,Data Analyst,PhD,Medium,IN,Full-time,"Python, ML",35611.36,synthetic_demo
+12,3,Data Engineer,Master,Large,US,Full-time,"SQL, Spark, Cloud",155309.44,synthetic_demo
+9,3,Python Developer,Master,Large,IN,Full-time,"SQL, Power BI, Cloud",41356.43,synthetic_demo
+15,2,ML Engineer,Bachelor,Small,DE,Full-time,"Python, ML",124586.63,synthetic_demo
+10,2,Data Engineer,Diploma,Small,US,Full-time,"Python, SQL",108232.82,synthetic_demo
+8,2,Python Developer,Diploma,Large,CA,Full-time,"Python, ML",72854.06,synthetic_demo
+15,2,BI Analyst,Bachelor,Medium,CA,Full-time,"Python, Git",102183.81,synthetic_demo
+15,2,Data Analyst,Diploma,Large,CA,Contract,"Python, TensorFlow",99618.42,synthetic_demo
+1,2,Python Developer,Bachelor,Small,CA,Full-time,"Python, SQL",39894.64,synthetic_demo
+11,2,ML Engineer,PhD,Medium,GB,Full-time,"SQL, Spark",116352.76,synthetic_demo
+9,2,ML Engineer,PhD,Small,GB,Full-time,"Python, Git",109500.22,synthetic_demo
+4,2,Data Analyst,Bachelor,Large,GB,Contract,"Python, ML",59261.08,synthetic_demo
+4,3,Data Scientist,Diploma,Small,DE,Full-time,"SQL, Power BI, Cloud",71010.5,synthetic_demo
+1,2,BI Analyst,Diploma,Medium,US,Full-time,"SQL, Spark",59274.4,synthetic_demo
+8,2,ML Engineer,Bachelor,Medium,GB,Full-time,"SQL, Power BI",77234.11,synthetic_demo
+13,2,ML Engineer,Master,Small,IN,Full-time,"Python, Git",64904.35,synthetic_demo
+7,2,Data Scientist,Master,Medium,US,Full-time,"SQL, Spark",108366.65,synthetic_demo
+8,2,ML Engineer,PhD,Small,DE,Full-time,"SQL, Power BI",99047.22,synthetic_demo
+2,2,Data Engineer,Bachelor,Small,CA,Full-time,"Python, TensorFlow",65597.31,synthetic_demo
+10,2,Data Engineer,Bachelor,Small,GB,Full-time,"Python, SQL",87929.74,synthetic_demo
+3,3,ML Engineer,PhD,Large,IN,Full-time,"Python, SQL, Cloud",41340.83,synthetic_demo
+6,3,ML Engineer,Master,Large,CA,Full-time,"Python, SQL, Cloud",106836.24,synthetic_demo
+1,3,ML Engineer,PhD,Small,IN,Full-time,"Python, Git, Cloud",48036.62,synthetic_demo
+12,2,BI Analyst,Master,Large,US,Full-time,"Python, ML",129346.96,synthetic_demo
+11,2,Python Developer,Master,Small,US,Full-time,"SQL, Power BI",115709.71,synthetic_demo
+5,3,Python Developer,PhD,Large,GB,Full-time,"SQL, Spark, Cloud",92719.14,synthetic_demo
+6,2,BI Analyst,Diploma,Small,GB,Full-time,"SQL, Power BI",82426.21,synthetic_demo
+5,3,Data Scientist,PhD,Large,IN,Full-time,"Python, Git, Cloud",36226.05,synthetic_demo
+7,2,Data Analyst,Bachelor,Small,CA,Full-time,"Python, SQL",62455.76,synthetic_demo
+11,2,Python Developer,Master,Large,DE,Full-time,"Python, Git",113506.15,synthetic_demo
+5,2,Data Analyst,Master,Large,GB,Full-time,"SQL, Spark",87689.71,synthetic_demo
+5,2,Python Developer,Master,Medium,IN,Full-time,"Python, SQL",38057.47,synthetic_demo
+4,3,Python Developer,Diploma,Large,US,Contract,"Python, SQL, Cloud",85311.42,synthetic_demo
+7,2,Python Developer,PhD,Medium,US,Full-time,"SQL, Spark",100404.57,synthetic_demo
+12,2,BI Analyst,Master,Small,GB,Contract,"Python, Git",100563.74,synthetic_demo
+12,3,Data Analyst,PhD,Medium,GB,Full-time,"SQL, Power BI, Cloud",84664.56,synthetic_demo
+12,2,Python Developer,PhD,Large,GB,Full-time,"Python, SQL",113394.34,synthetic_demo
+10,2,Python Developer,Master,Large,GB,Full-time,"Python, TensorFlow",87878.94,synthetic_demo
+13,2,BI Analyst,Master,Medium,US,Full-time,"Python, Git",121863.76,synthetic_demo
+12,3,Python Developer,Diploma,Small,IN,Full-time,"Python, TensorFlow, Cloud",41911.57,synthetic_demo
+11,2,BI Analyst,,Large,GB,Full-time,"Python, ML",105517.78,synthetic_demo
+2,2,ML Engineer,,Medium,IN,Full-time,"Python, ML",43335.23,synthetic_demo
+13,2,Python Developer,,Large,DE,Full-time,"Python, TensorFlow",109868.76,synthetic_demo
+3,2,Python Developer,,Small,CA,Full-time,"Python, Git",54380.63,synthetic_demo
+7,2,Data Engineer,,Medium,US,Full-time,"Python, SQL",131146.23,synthetic_demo
+9,2,BI Analyst,,Large,GB,Full-time,"SQL, Spark",91210.78,synthetic_demo
+0,2,Data Engineer,Master,Medium,DE,Full-time,"Python, ML",60933.7,synthetic_demo
